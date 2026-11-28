@@ -1,0 +1,42 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-11-29",
+ "status": "已读取：X（李厂长、木子、黄白、Zara）、YouTube RSS（李厂长、木子、Zara）、B站 RSSHub（李厂长、木子、黄白）、小红书（木子、黄白）、GitHub（huangbai-AI、Zara）、Zara Substack。读取失败：小红书「李厂长来了」页面解析出错，本期未读到（李厂长内容已由 X、B站覆盖）。Zara GitHub 仓库名单本期只读到当前列表，无上期基线可比，未判定新仓库；follow-builders 的发布为机器人提交，不计。YouTube 暂未出现李厂长 11-28 新片。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "李厂长来了：黄仁勋离职11天回归，4个教训",
+   "summary": "李厂长 11-28 发布新视频，复盘黄仁勋离职仅11天就回归的风波，总结出4个普通人值得学的教训（标题与简介所述；未转录视频）。X、B站同步发布，YouTube RSS 暂未出现。",
+   "url": "https://x.com/limingxuanalex/status/2126513803026436441",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "李厂长来了",
+     "platform": "X",
+     "published": "2026-11-28",
+     "url": "https://x.com/limingxuanalex/status/2126513803026436441"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "B站",
+     "published": "2026-11-28",
+     "url": "https://www.bilibili.com/video/BV1jT1xzYE7K"
+    }
+   ]
+  },
+  {
+   "title": "黄白：15分钟教程｜个人网站从设计到发布",
+   "summary": "黄白 11-27 发布新教程，标题称 15 分钟讲完个人网站从设计到发布的流程（仅据标题，未看视频）。",
+   "url": "https://www.bilibili.com/video/BV1qK1xzPEyA",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白AIGC",
+     "platform": "B站",
+     "published": "2026-11-27",
+     "url": "https://www.bilibili.com/video/BV1qK1xzPEyA"
+    }
+   ]
+  }
+ ]
+}
