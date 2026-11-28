@@ -1,0 +1,48 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-11-29",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源；微博、Reddit、Product Hunt、知乎官方接口受限，已改用 tophub、arctic-shift、官方 Atom 等备用渠道，各源均读到数据；AP、Guardian 直连受限改读其他来源；产品、AI 和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "洛杉矶曼哈顿海滩近海 M5.0 地震，官方称无重大损失",
+   "summary": "USGS 记录：当地时间 2026-11-28 09:30（北京时间 11-29 01:30），曼哈顿海滩西南约 5 公里发生矩震级 5.0 地震，震源深度约 12.8 公里，「你感觉到了吗」上报约 2.7 万份，PAGER 灾损预警为绿色。据 NBC LA 转载的洛杉矶市长声明，无关键基础设施重大受损，洛杉矶国际机场个别窗户破碎、天花板松脱但航班未受影响；其后发生数十次余震，最大 M4.5。LA Times 称为洛杉矶—橙县地区 2014 年以来最强地震。",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "USGS",
+     "platform": "USGS",
+     "published": "2026-11-28",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"
+    },
+    {
+     "author": "NBC Los Angeles",
+     "platform": "NBC LA",
+     "published": "2026-11-28",
+     "url": "https://www.nbclosangeles.com/news/earthquakes/live-updates-manhattan-beach-earthquake-aftershocks-shake-la/3975757/"
+    }
+   ]
+  },
+  {
+   "title": "据媒体实测：电视开机广告禁令施行后 10 个品牌中仅小米仍有开机广告，小米客服称属互联网电视",
+   "summary": "广电总局第 17、18 号令自 2026-11-27 起施行，要求有线电视和 IPTV 运营方不得播放开机广告。据 IT之家转述华商报大风新闻 11-28 商场实测，TCL、海信、华为、小米等 10 个品牌中仅小米仍有开机广告；小米客服称其属 OTT（直接走公网的智能电视），用户提供有线与 Wi-Fi MAC 地址后可申请关闭，暂无通过系统更新取消的计划；海信客服称可手动或由后台远程关闭。实测为媒体抽样，OTT 是否受规章约束为媒体解读，未见广电总局表态。",
+   "url": "https://www.ithome.com/1/034/011.htm",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "IT之家",
+     "platform": "IT之家",
+     "published": "2026-11-28",
+     "url": "https://www.ithome.com/1/034/011.htm"
+    },
+    {
+     "author": "澎湃新闻",
+     "platform": "澎湃新闻",
+     "published": "2026-11-28",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34582682"
+    }
+   ]
+  }
+ ]
+}
