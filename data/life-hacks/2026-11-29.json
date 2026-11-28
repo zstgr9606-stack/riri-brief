@@ -1,0 +1,48 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-11-29",
+ "status": "已检查 8 个 Reddit 生活版块、HN、X 和 YouTube 今日上传搜索；Reddit 官方接口 403、RSS 404/429，已改用 arctic-shift；HN、X、YouTube 无合格生活技巧帖；按新鲜度门槛只收 2 条。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "臭氧机除味：网友说立竿见影，美国 EPA 说安全浓度下除不掉多数异味、高浓度还会生成醛类",
+   "summary": "r/CleaningTips 有人问房子十年散不掉的怪味，热评首推臭氧发生器见效快，也提醒开机时人要离开、会伤宠物和植物。EPA 说明写明：不超过健康标准的臭氧对许多致味化学物无效；臭氧与地毯化学物反应会产生醛类，空气中有机物总量反而上升；吸入会伤肺。高浓度臭氧有时用于无人空间除味，但残留副产物了解很少。",
+   "url": "https://www.reddit.com/r/CleaningTips/comments/1y7czd1/odor_in_house_for_10_years_what_are_my_options/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/CleaningTips 楼主及评论",
+     "platform": "Reddit",
+     "published": "2026-11-28",
+     "url": "https://www.reddit.com/r/CleaningTips/comments/1y7czd1/odor_in_house_for_10_years_what_are_my_options/"
+    },
+    {
+     "author": "U.S. EPA",
+     "platform": "官方说明",
+     "published": "",
+     "url": "https://www.epa.gov/indoor-air-quality-iaq/ozone-generators-are-sold-air-cleaners"
+    }
+   ]
+  },
+  {
+   "title": "显卡限帧能省电降噪，但「不限帧会坏卡」是误传",
+   "summary": "r/YouShouldKnow 楼主建议在 NVIDIA/AMD 软件里给老游戏设最高帧率，减少发热和风扇噪音，并称不限可能伤硬件；高赞反驳显卡按满载设计，限帧主要为省电，另有人说 VSync 会加输入延迟，也有游戏会无视限帧。NVIDIA 官方说明写明 Max Frame Rate 可省电、降低系统延迟，配合 Optimal Power 电源模式会降低 GPU 频率。",
+   "url": "https://www.reddit.com/r/YouShouldKnow/comments/1y7e0qe/ysk_cap_frame_rates_on_gpus/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/YouShouldKnow 楼主及评论",
+     "platform": "Reddit",
+     "published": "2026-11-28",
+     "url": "https://www.reddit.com/r/YouShouldKnow/comments/1y7e0qe/ysk_cap_frame_rates_on_gpus/"
+    },
+    {
+     "author": "NVIDIA",
+     "platform": "官方说明",
+     "published": "",
+     "url": "https://nvidia.custhelp.com/app/answers/detail/a_id/4958/~/max-frame-rate:-cap-frame-rates,-save-power,-and-more"
+    }
+   ]
+  }
+ ]
+}
