@@ -1,0 +1,28 @@
+{
+ "bot": "Startup News",
+ "date": "2026-11-30",
+ "status": "已检查 X、Reddit、Hacker News、Product Hunt、YouTube、Indie Hackers；周末窗口内仅 1 条达到热度门槛且有具体做法和结果",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Magic Pages 创始人自述：账单页调研后做好了 €1/月邮箱，因欧盟 NIS2 注册要求决定暂不出售",
+   "summary": "Ghost 托管商 Magic Pages（奥地利）创始人称，11 月中在客户账单页做小调查，23 位客户表示愿为自有域名邮箱付 €1–3/月，于是用开源 Stalwart 在 Hetzner 上搭好并测试通过；随后他查到 NIS2 把公开电子通信服务（含邮箱）列为不论规模都适用，且这类服务须在每个提供服务的成员国分别注册，而其客户分布在 25 个欧盟国家，因此暂不上线。他称 23 人的需求只够大致覆盖基础设施成本。法规结论为作者自己的解读（称已请奥地利商会复核），法条原文未独立核对。",
+   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Jannis Fedoruk-Betschki",
+     "platform": "个人博客",
+     "published": "2026-11-29",
+     "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+    },
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "2026-11-29",
+     "url": "https://news.ycombinator.com/item?id=50690685"
+    }
+   ]
+  }
+ ]
+}
