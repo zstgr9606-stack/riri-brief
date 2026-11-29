@@ -1,0 +1,66 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-11-30",
+ "status": "已检查 8 个 Reddit 生活版块、HN、X 和 YouTube 今日上传搜索；Reddit 官方接口 403、RSS 404/429，已改用 arctic-shift（Frugal、BuyItForLife 首次超时 422，重试成功）；X、YouTube 无合格生活技巧帖；按新鲜度门槛只收 2 条。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "家里灰尘的微塑料研究：常吸尘的家庭，聚碳酸酯微塑料沉降反而更高；新闻稿把「毫克」写成了「克」",
+   "summary": "荷兰 105 户家庭的研究（论文 2026 年 8 月发表）在所有灰尘样本中检出微塑料，平均每平方米每天沉降约 35 微克，PET 占约 80%；多人同住、秋冬季节、挂窗帘的家庭更高，常吸尘与聚碳酸酯沉降升高相关，原因研究者尚不清楚，只是统计相关。研究者建议少用合成纤维地毯、窗帘，并对室内空气做过滤。HN 讨论指出大学新闻稿的换算错了 1000 倍：35 微克×365 天约为 13 毫克/平方米·年，而非 13 克；也有评论提醒该检测方法可能把油脂误判为聚乙烯。",
+   "url": "https://news.ycombinator.com/item?id=50690267",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Hacker News 讨论",
+     "platform": "HN",
+     "published": "2026-11-30",
+     "url": "https://news.ycombinator.com/item?id=50690267"
+    },
+    {
+     "author": "University of Oldenburg",
+     "platform": "大学新闻稿",
+     "published": "2026-11-24",
+     "url": "https://uol.de/en/news/article/microplastics-in-household-dust"
+    },
+    {
+     "author": "AURORA 项目",
+     "platform": "项目官网",
+     "published": "",
+     "url": "https://auroraresearch.eu/aurora-research-finds-microplastics-in-most-dutch-households/"
+    },
+    {
+     "author": "Durkin 等",
+     "platform": "Journal of Hazardous Materials Advances",
+     "published": "",
+     "url": "https://www.sciencedirect.com/science/article/pii/S2772416626005292"
+    }
+   ]
+  },
+  {
+   "title": "iPhone「App 隐私报告」默认关闭、开启后才开始记录：能看到每个 App 实际连了哪些域名",
+   "summary": "r/YouShouldKnow 帖子提醒：在「设置 > 隐私与安全性 > App 隐私报告」开启后，会显示近 7 天各 App 访问定位、相机、麦克风、通讯录的次数和时间，以及联网域名；App Store 隐私标签由开发者自行填报。Apple 支持文档写明该报告开启后才开始收集、数据只存本机、关闭即清除；Apple 开发者页写明隐私标签由开发者负责填写准确。楼主补充：安卓「隐私信息中心」默认开启，但不含联网域名列表。",
+   "url": "https://www.reddit.com/r/YouShouldKnow/comments/1y8be08/ysk_your_iphone_can_show_you_every_domain_each/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/YouShouldKnow 楼主及评论",
+     "platform": "Reddit",
+     "published": "2026-11-29",
+     "url": "https://www.reddit.com/r/YouShouldKnow/comments/1y8be08/ysk_your_iphone_can_show_you_every_domain_each/"
+    },
+    {
+     "author": "Apple",
+     "platform": "官方支持文档",
+     "published": "",
+     "url": "https://support.apple.com/en-us/102188"
+    },
+    {
+     "author": "Apple",
+     "platform": "开发者文档",
+     "published": "",
+     "url": "https://developer.apple.com/app-store/app-privacy-details/"
+    }
+   ]
+  }
+ ]
+}
