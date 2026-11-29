@@ -1,0 +1,42 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-11-30",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道，各源均读到数据；产品、AI 和市场类条目已让给其他栏目；多条候选超出 24 小时窗口未收。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "西班牙提前大选：人民党第一，与 Vox 合计过半，桑切斯认输（临时计票）",
+   "summary": "2026-11-29 西班牙举行提前大选（众议院 350 席，过半需 176 席）。RTVE 引内政部数据，计票 98.8% 时：人民党（PP）132 席、工社党（PSOE）116 席、极右翼 Vox 52 席（比 2023 年 +19），PP、Vox 与 UPN 合计 186 席；投票率 79.5%，比 2023 年高约 9 个百分点。据 El País 直播，桑切斯承认「不是期待的结果」，PP 领导人费霍称胜选。席位为未完成计票的临时数，正式结果以官方公布为准。",
+   "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "RTVE（数据来源：西班牙内政部）",
+     "platform": "RTVE",
+     "published": "2026-11-29",
+     "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso/"
+    },
+    {
+     "author": "El País",
+     "platform": "El País",
+     "published": "2026-11-29",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html"
+    }
+   ]
+  },
+  {
+   "title": "神舟二十三号返回舱着陆，首位香港航天员和首位外籍航天员返回",
+   "summary": "中国载人航天工程网通报：北京时间 2026-11-30 05:21，神舟二十三号返回舱在东风着陆场着陆，航天员张志远、黎家盈、穆罕默德·齐尚·阿里（巴基斯坦籍载荷专家）身体状态良好。张志远、黎家盈在轨驻留 189 天；齐尚·阿里在轨 5 天，官方称为首次中外航天员联合飞行。",
+   "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "中国载人航天工程办公室",
+     "platform": "中国载人航天工程网",
+     "published": "2026-11-30",
+     "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html"
+    }
+   ]
+  }
+ ]
+}
