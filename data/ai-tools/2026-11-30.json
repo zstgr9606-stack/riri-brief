@@ -1,0 +1,102 @@
+{
+ "bot": "AI Tools",
+ "date": "2026-11-30",
+ "status": "已查 Hacker News Show HN（近 7 天）、X、GitHub、Product Hunt Atom 源；There's An AI For That 三条路子返回 403/401，Product Hunt 官网 403 且 Atom 源无票数（productlist.info 滞后未用），本期未收 PH 条目；Futurepedia 未筛出可核实的 7 天内新品。热度为 11/30 06:30 左右（北京时间）采集。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "f*ck_data_brokers 用一个零依赖 Python 文件替个人给 600 多家注册数据经纪商写删除函，还会读回信、催没回的",
+   "summary": "被数据经纪商（收集并转卖个人姓名、住址、电话的公司）挂在网上的人，逐家申请删除很耗时；兼职做隐私清理的开发者 gary23w 做了这个免费开源脚本：输入姓名、邮箱、城市和所在地（不要住址、生日、证件），它拉取政府登记的经纪商名单，按所在地隐私法每次写 20 封删除函，用你自己的邮箱发出，粘贴回信后还会判断推托类型并写好回复。11 月 30 日查看时，Hacker News 帖子 258 分、56 条评论，GitHub 约 1.9k 星（星标不等于用户）；暂无公开的使用或收入数据。README 同时推广作者的付费代办服务，属于「免费工具 + 付费托管」并存的做法（我的推断：开源可作获客入口）。",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "label": "关注度 11/30 观察，功能作者自报，暂无成果数据",
+   "sources": [
+    {
+     "author": "gary23w",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+     "author": "gary23w",
+     "platform": "Hacker News",
+     "published": "2026-11-27",
+     "url": "https://news.ycombinator.com/item?id=50658191"
+    }
+   ]
+  },
+  {
+   "title": "DragDropMath 让学生拖动符号化简式子、解方程，只允许正确的一步，老师可把题目编进链接分享",
+   "summary": "常在代数变换上出错的学生，可以在物理学家 ziofill（HN 用户名）做的静态网站上拖动式子里的符号，错误移动做不出来、正确的会顺势完成；无广告、无追踪、无账号，进度存在浏览器，老师自建的题组直接编码在链接里，作者称免费、MIT 开源。11 月 30 日查看时，Hacker News 帖子 175 分、50 条评论；暂无公开的使用或收入数据。我的推断：把「错的做不出来」当交互约束、用链接代替账号和后端，是教育小工具可复用的做法。",
+   "url": "https://dragdropmath.com/",
+   "label": "关注度 11/30 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "ziofill",
+     "platform": "Hacker News",
+     "published": "2026-11-28",
+     "url": "https://news.ycombinator.com/item?id=50669673"
+    }
+   ]
+  },
+  {
+   "title": "Olumino 把 Markdown 笔记直接变成闪卡，按 FSRS-7 记忆算法排复习，还支持日语假名读音",
+   "summary": "嫌 Anki 难用、Mochi 太简单的背诵用户，可以在计算机专业学生 Wiyseful（HN 用户名）业余做的 Olumino 里写笔记、转成卡片，滑动回答后由 FSRS-7（按回忆表现计算下次复习时间的算法）安排几分钟到几个月后再复习，可导入导出 Anki、Quizlet、表格、Markdown 和 PDF，老师还能建班级看谁本周学过；官网称学习功能免费，跨设备同步需 Olumino Plus（每月 8 美元）。11 月 30 日查看时，Hacker News 帖子 126 分、69 条评论；暂无公开的使用或收入数据。",
+   "url": "https://olumino.app",
+   "label": "关注度 11/30 观察，定价官网自报，暂无成果数据",
+   "sources": [
+    {
+     "author": "Olumino",
+     "platform": "官网",
+     "published": "",
+     "url": "https://olumino.app"
+    },
+    {
+     "author": "Wiyseful",
+     "platform": "Hacker News",
+     "published": "2026-11-26",
+     "url": "https://news.ycombinator.com/item?id=50651099"
+    }
+   ]
+  },
+  {
+   "title": "SimDrop 把正在运行的 iOS 模拟器挂进 macOS 访达侧边栏，拖文件就能放进模拟器的下载和相册",
+   "summary": "iOS 开发者往模拟器传文件得翻 CoreSimulator 目录或跑 simctl，rxliuli 做的 SimDrop 让每台启动的模拟器出现在访达「位置」里，带 Downloads 和 Photos and Videos 两个文件夹，关机即消失，终端也能访问；限制是默认拖动为移动（按住 Option 才复制），且只支持 macOS 15+ 和模拟器，免费、GPL-3.0 开源。11 月 30 日查看时，Hacker News 帖子 64 分、21 条评论，GitHub 63 星；暂无公开的使用或收入数据。",
+   "url": "https://github.com/rxliuli/sim-drop",
+   "label": "关注度 11/30 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "rxliuli",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/rxliuli/sim-drop"
+    },
+    {
+     "author": "rxliuli",
+     "platform": "Hacker News",
+     "published": "2026-11-27",
+     "url": "https://news.ycombinator.com/item?id=50657070"
+    }
+   ]
+  },
+  {
+   "title": "Pippin 让你离开电脑时用手机回复 Claude Code、Codex 等编程智能体，扫二维码进房间，无需账号",
+   "summary": "让编程智能体（能自己跑命令、改代码的 AI 助手）长时间干活的开发者离开桌前就没法回答它的提问；开发者 Chris（HN 用户 cwbuilds）做的 Pippin 只需对智能体说「connect me to pippin.chat」或运行 npx -y pippin-chat，扫描它给出的二维码，就能在手机上收发消息、点「批准」让它开 PR，官网称免费、无需账号、端到端加密（作者自报，未独立核实）。11 月 30 日查看时，Hacker News 帖子 48 分、32 条评论；暂无公开的使用或收入数据。",
+   "url": "https://pippin.chat",
+   "label": "关注度 11/30 观察，功能作者自报，暂无成果数据",
+   "sources": [
+    {
+     "author": "Pippin",
+     "platform": "官网",
+     "published": "",
+     "url": "https://pippin.chat"
+    },
+    {
+     "author": "cwbuilds",
+     "platform": "Hacker News",
+     "published": "2026-11-29",
+     "url": "https://news.ycombinator.com/item?id=50680411"
+    }
+   ]
+  }
+ ]
+}
