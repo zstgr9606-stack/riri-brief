@@ -1,0 +1,48 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-11-30",
+ "status": "已检查 X（4 人）、YouTube RSS（3 个频道）、B站（3 个）、小红书（3 个）、GitHub（黄白、Zara）、Zara Substack；均读取成功，黄白、木子本期无新内容。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "李厂长来了：黄仁勋离职11天回归，4个教训（YouTube 新视频，B站、小红书已于11-28先发）",
+   "summary": "复盘黄仁勋离职仅11天就回归的风波，总结4个普通人值得学习的教训。YouTube 繁体版 11-29 发布；B站和小红书简体版 11-28 已发布；X 11-29 发帖介绍该视频。",
+   "url": "https://www.youtube.com/watch?v=s6ipyvV2kNE",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "李厂长来了",
+     "platform": "YouTube",
+     "published": "2026-11-29",
+     "url": "https://www.youtube.com/watch?v=s6ipyvV2kNE"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "B站",
+     "published": "2026-11-28",
+     "url": "https://www.bilibili.com/video/BV1jT1xzYE7K"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "X",
+     "published": "2026-11-29",
+     "url": "https://x.com/limingxuanalex/status/2126891935831052493"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang 在 X 发起提问：拖延做口播视频的原因",
+   "summary": "Zara 问大家是否想做口播视频却一直拖延，原因包括在意自己上镜样子、没有好的拍摄环境和光线、认为需要专业设备。仅为提问，未给出产品或教程。",
+   "url": "https://x.com/zarazhangrui/status/2127090614806393265",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-11-29",
+     "url": "https://x.com/zarazhangrui/status/2127090614806393265"
+    }
+   ]
+  }
+ ]
+}
