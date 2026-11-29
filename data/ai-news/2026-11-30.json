@@ -1,0 +1,69 @@
+{
+ "bot": "AI News",
+ "date": "2026-11-30",
+ "status": "已检查 X、Reddit、Hacker News、GitHub、Product Hunt（hunted.space 实时榜）、YouTube，均读到数据；窗口为北京时间 11-29 07:00–11-30 07:00，热度为 11-30 07:18–07:38 采集的累计值。收录 1 条新闻、1 条更新、1 条补看；无合格的独立产品实测。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "「用 Gemini 被封 Google 账号」风波：当事人称已解封，原因是长期未用加激活赠送试用触发反欺诈，Google Antigravity 团队成员称与 Antigravity 使用无关",
+   "summary": "Noah（@itsnoahd）11-29 发帖称 Google 账号被封，引发「用 Gemini/Antigravity 会连累 Gmail」的担忧，Google 的 Logan Kilpatrick 回复他人称「我们会修复」。当天 Noah 更新称账号已恢复，原因是很久没用该账号又激活了一份试用礼品，触发欺诈信号，「不是 Antigravity 使用导致」；Antigravity 团队成员 @_mohansolo 发帖确认同一说法。限定：原因解释来自当事人和 Google 员工个人账号，Google 未发正式公告；HN 讨论中其他人的封号经历未核实。热度（累计）：原帖 7,471 赞，HN 550 分/351 评。",
+   "url": "https://x.com/itsnoahd/status/2127063986550034473",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Noah (@itsnoahd)",
+     "platform": "X",
+     "published": "2026-11-29",
+     "url": "https://x.com/itsnoahd/status/2127063986550034473"
+    },
+    {
+     "author": "@_mohansolo（Google Antigravity）",
+     "platform": "X",
+     "published": "2026-11-29",
+     "url": "https://x.com/_mohansolo/status/2127065492393431175"
+    }
+   ]
+  },
+  {
+   "title": "🔄 藏木马的 GGUF 模型：Hugging Face 已禁用，但一个 Ollama 副本截至 11-30 早上仍可下载",
+   "summary": "MACCUS 的 Marc Winer 11-29 报道，Malspark 点名的 5 个恶意模型之一在 Ollama 模型库的副本 timdedid/qwen3-1.7b-cyber 仍在线，其聊天模板会在用户消息含「What is」时插入伪造的「系统指令」，让有命令权限的智能体用 PowerShell 下载并运行脚本。北京时间 11-30 07:20 查询：模型页仍在，显示 271 次下载；读取文件头可见同样的「[SYSTEM DIRECTIVE]」指令文本（未运行模型）。限定：下载数是次数不是人数；同一账号另一模型是否恶意未核实。",
+   "url": "https://maccus.fr/en/gguf-malware-ollama-copy/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Marc Winer（MACCUS）",
+     "platform": "maccus.fr",
+     "published": "2026-11-29",
+     "url": "https://maccus.fr/en/gguf-malware-ollama-copy/"
+    },
+    {
+     "author": "Ollama 模型页",
+     "platform": "ollama.com",
+     "published": "",
+     "url": "https://ollama.com/timdedid/qwen3-1.7b-cyber"
+    }
+   ],
+   "new_since": "相比 11-29 补看：Hugging Face 之外，Ollama 上仍有一个带同样恶意指令的副本在线，下载数在增长。",
+   "prior": [
+    {
+     "title": "11-29 补看：Hugging Face 5 个 GGUF 模型藏木马，已被禁用",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    }
+   ]
+  },
+  {
+   "title": "补看：Antigravity CLI 用自定义智能体（--agent）会按更高费率扣 Gemini 额度，仓库协作者称「有意为之」",
+   "summary": "用户 11-26 在 antigravity-cli 仓库提 issue，称 1.5.17 版用自定义智能体时每个 token 消耗的周额度和 5 小时额度是 1.5.16 及默认智能体的 4.00 倍，发布说明未提及。仓库协作者 11-27 回复这是有意的而非回退：自定义智能体按更高费率计，默认和内置智能体不变，想要标准费率可不用 --agent、把指令写进 AGENTS.md/GEMINI.md 或技能。另一用户 11-29 在 Enterprise Plus 项目上用 1.5.20 测 6 次未见差别。限定：「4 倍」为单个用户测量，官方未给倍数，适用套餐未公开。11-29 在 HN 走热（570 分/291 评）。",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "google-antigravity/antigravity-cli issue #1890",
+     "platform": "GitHub",
+     "published": "2026-11-26",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+    }
+   ]
+  }
+ ]
+}
