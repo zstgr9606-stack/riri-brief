@@ -154,19 +154,6 @@
   function activeButton() {
     return rail.querySelector('button[aria-pressed="true"]');
   }
-  function revealSelection() {
-    const selected = activeButton();
-    if (!mobile.matches || !selected) return;
-    const item = selected.getBoundingClientRect();
-    const bounds = rail.getBoundingClientRect();
-    if (item.left < bounds.left) rail.scrollLeft += item.left - bounds.left - 10;
-    if (item.right > bounds.right) rail.scrollLeft += item.right - bounds.right + 10;
-  }
-  rail.addEventListener('click', revealSelection);
-  window.addEventListener('resize', revealSelection);
-  document.getElementById('m-date').addEventListener('change', revealSelection);
-  revealSelection();
-
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const hint = document.createElement('div');
   hint.className = 'swipe-hint';
@@ -314,6 +301,20 @@
     parent.append(...children);
   }
   sortChildren(filters);
+  // Edge labels mirror the existing circular swipe order.
+  const tabs = [...filters.querySelectorAll('button[data-slug]:not([data-slug="all"])')];
+  function edgeLabel(tab) {
+    const label = document.createElement('span');
+    label.className = 'edge-label';
+    label.textContent = tab.textContent;
+    label.setAttribute('aria-hidden', 'true');
+    label.addEventListener('click', () => tab.click());
+    return label;
+  }
+  const leading = tabs.slice(-2).map(edgeLabel);
+  const trailing = tabs.slice(0, 2).map(edgeLabel);
+  filters.prepend(...leading);
+  filters.append(...trailing);
   const today = document.querySelector('#rel-row button[data-date]')?.dataset.date;
   if (today && !new URLSearchParams(location.search).get('date') && date.value !== today) {
     date.value = today;
@@ -329,12 +330,25 @@
     ['creator-watch', 'Creators']
   ]);
   function updateFilterLabels() {
+    for (const [i, tab] of [...tabs.slice(-2), ...tabs.slice(0, 2)].entries()) {
+      [...leading, ...trailing][i].textContent = mobileLabels.get(tab.dataset.slug) || columnNames.get(tab.dataset.slug);
+    }
     for (const button of filters.querySelectorAll('button[data-slug]')) {
       const slug = button.dataset.slug;
       const fullName = columnNames.get(slug);
       if (fullName) button.textContent = (phone.matches && mobileLabels.get(slug)) || fullName;
     }
   }
+  function centerSelection(animate = false) {
+    if (!phone.matches) return;
+    const selected = filters.querySelector('button[data-slug][aria-pressed="true"]');
+    if (!selected) return;
+    const box = selected.getBoundingClientRect();
+    const rail = filters.getBoundingClientRect();
+    const left = filters.scrollLeft + box.left - rail.left + (box.width - rail.width) / 2;
+    filters.scrollTo({left, behavior: animate && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'instant'});
+  }
+  window.addEventListener('resize', () => centerSelection());
   function selectMobileColumn() {
     if (phone.matches && filters.querySelector('[data-slug="all"][aria-pressed="true"]')) {
       filters.querySelector('button[data-slug]:not([data-slug="all"])')?.click();
@@ -347,6 +361,7 @@
   });
   const css = document.createElement('style');
   css.textContent = `
+    #filters .edge-label {display:none}
     .wrap #filters {
       --tab-blue:#214c63;
       display:flex; flex-wrap:nowrap; gap:0; align-items:stretch;
@@ -368,11 +383,18 @@
       .col .col-h h2.name {font-size:clamp(1.25rem,5.65vw,1.55rem)}
       .col .col-h .badge {padding-inline:0;white-space:nowrap;flex-shrink:0;font-size:.73rem}
       .wrap #filters {
-        display:grid; grid-auto-flow:column; grid-auto-columns:max(23%,84px);
+        --tab-size:max(25%,100px);
+        display:grid; grid-auto-flow:column; grid-auto-columns:var(--tab-size);
+        background:linear-gradient(white,white) center 4px / var(--tab-size) 100% no-repeat,var(--tab-blue);
+        isolation:isolate;
         width:calc(100% + 32px); max-width:none; margin:0 -16px; scrollbar-width:none;
       }
       .wrap #filters button[data-slug="all"] {display:none}
-      .wrap #filters button[data-slug] {font-size:15px;min-width:0;padding:0 2px}
+      .wrap #filters button[data-slug],.wrap #filters .edge-label {font-size:15px;min-width:0;padding:0 2px}
+      .wrap #filters .edge-label {display:grid;place-items:center;white-space:nowrap;font-weight:600;border:0;margin:0;background:transparent;cursor:pointer}
+      .wrap #filters button[data-slug],.wrap #filters button[data-slug][aria-pressed=true],.wrap #filters .edge-label {
+        background:transparent;color:white;mix-blend-mode:difference;box-shadow:none
+      }
       .reading-pane {overflow-x:hidden}
       .swipe-outgoing {position:fixed;z-index:4;pointer-events:none;box-sizing:border-box;overflow:hidden}
       .swipe-hint:not([hidden]) {display:block;position:fixed;left:0;z-index:2;pointer-events:none;
@@ -969,11 +991,21 @@
     }
   }
 
+  let centeredSlug = '';
   function render() {
     observer.disconnect();
     updateFilterLabels();
     if (phone.matches) {
-      filters.querySelector('[aria-pressed="true"]')?.scrollIntoView({block:'nearest', inline:'nearest'});
+      const slug = filters.querySelector('[aria-pressed="true"]')?.dataset.slug;
+      const boundary = centeredSlug === tabs[0].dataset.slug && slug === tabs.at(-1).dataset.slug
+        ? trailing[0] : centeredSlug === tabs.at(-1).dataset.slug && slug === tabs[0].dataset.slug ? leading[1] : null;
+      if (boundary) {
+        const box = boundary.getBoundingClientRect();
+        const rail = filters.getBoundingClientRect();
+        filters.scrollTo({left:filters.scrollLeft + box.left - rail.left + (box.width - rail.width) / 2, behavior:'instant'});
+      }
+      centerSelection(Boolean(centeredSlug && centeredSlug !== slug));
+      centeredSlug = slug;
     }
     const all = filters.querySelector('[aria-pressed="true"]')?.dataset.slug === 'all';
     const overview = all && !phone.matches;
