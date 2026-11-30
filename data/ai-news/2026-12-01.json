@@ -1,0 +1,83 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-01",
+ "status": "已检查 X、Reddit、Hacker News、GitHub、Product Hunt（hunted.space 实时榜）、YouTube，均读到数据；窗口为北京时间 11-30 07:20–12-01 07:20，热度为 12-01 07:18–07:30 采集的累计值。收录 3 条新闻、1 条更新；无合格的独立产品实测。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Claude 新版 Projects 进入 Team/Enterprise 测试，符合条件的 Team 组织 12-09 起默认开启",
+   "summary": "Claude 官方 11-30 宣布新版 Projects 在 Team 和 Enterprise 版进入 beta，可把 RFP 应答、代码迁移等大任务拆成多条线程并行处理。官方更新日志写明由组织 owner 在 Organization settings 开启；符合条件的 Team 组织 12-09 起默认开启，除非 owner 选择「Keep disabled」。该功能 9-17 已先向部分 Pro/Max 用户开放。限定：并行拆分效果为官方自述，未见独立实测。热度（累计）：X 原帖 3,997 赞。",
+   "url": "https://support.claude.com/en/articles/12138966-release-notes",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "Claude 更新日志",
+     "published": "2026-11-30",
+     "url": "https://support.claude.com/en/articles/12138966-release-notes"
+    },
+    {
+     "author": "Claude (@claudeai)",
+     "platform": "X",
+     "published": "2026-11-30",
+     "url": "https://x.com/claudeai/status/2127510153205608636"
+    }
+   ]
+  },
+  {
+   "title": "🔄 更新：Google 官方回应封号风波：该案是防盗号系统误判，违规使用 Gemini/Antigravity 只停用该服务",
+   "summary": "@NewsFromGoogle 11-30 发文称，@itsnoahd 账号被封是自动防盗号/防滥用系统的误判，与 Gemini 或 Antigravity 使用无关；违反 Gemini/Antigravity 使用政策时，标准做法是先警告再停用该服务，不影响 Google 账号其他部分；将扩大短信验证让用户自行解封，称次日开始推送；账号临时锁定期间不删除邮件、照片和文件。限定：「误判罕见」「先警告」为官方自述。热度（累计）：15,203 赞 / 1,625 转。",
+   "url": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Google (@NewsFromGoogle)",
+     "platform": "X",
+     "published": "2026-11-30",
+     "url": "https://x.com/NewsFromGoogle/status/2127222026578563134"
+    }
+   ],
+   "new_since": "相比上期新增：Google 发布官方说明，确认该案为误判，并说明违规处理只停用对应服务、扩大短信验证解封。",
+   "prior": [
+    {
+     "title": "11-30「用 Gemini 被封 Google 账号」风波：当事人称已解封",
+     "url": "https://x.com/itsnoahd/status/2127063986550034473"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic CEO 长文：下一代模型预训练推迟至少六周（11 月→1 月），并提出五条 AI 立法原则",
+   "summary": "Dario Amodei 发表《We Must Pace the Frontier, Part 2》，提出五条前沿 AI 立法原则：风险评估、测试与审计、嵌入式评估员、防止完全递归自我改进（RSI）的速度上限、为前沿进度控速。文中称 Anthropic 已把下一代模型预训练推迟至少六周，以提升模型权重安全和对齐质量；试行前沿模型训练完成后 14 天内不用于提升 AI 能力的研究；此前也因滥用分类器未达标推迟部分模型发布。限定：文中称这些措施多为实验，而非永久承诺。热度（累计）：X 原帖 13,721 赞，HN 310 分 / 586 评。",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Dario Amodei",
+     "platform": "个人网站",
+     "published": "",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+     "author": "Dario Amodei (@DarioAmodei)",
+     "platform": "X",
+     "published": "2026-11-30",
+     "url": "https://x.com/DarioAmodei/status/2127395811915145423"
+    }
+   ]
+  },
+  {
+   "title": "Codex Cloud 可调用浏览器和桌面来开发、测试功能或复现 bug（官方自报）",
+   "summary": "@OpenAIDevs 11-30 发帖称，Codex Cloud 现在能使用浏览器和桌面来构建和测试功能、复现 bug；用户可通过私有预览链接试用应用或用 SSH 连接；可在无仓库的 Default 环境开始，或创建带 GitHub/GitLab 仓库的环境。限定：采集时官方 changelog 尚无对应条目，适用套餐与计费未写明。热度（累计，发帖约 40 分钟后）：393 赞。",
+   "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI Developers (@OpenAIDevs)",
+     "platform": "X",
+     "published": "2026-11-30",
+     "url": "https://x.com/OpenAIDevs/status/2127535412822659537"
+    }
+   ]
+  }
+ ]
+}
