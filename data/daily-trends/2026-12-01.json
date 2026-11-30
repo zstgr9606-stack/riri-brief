@@ -1,0 +1,89 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-01",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道，各源均读到数据；GitHub Trending 与上期基本相同；产品、AI 和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "商务部、海关总署：12 月 29 日起对部分腿式机器人及关节、软件、技术实施出口管制",
+   "summary": "商务部、海关总署 2026-11-30 发布 2026 年第 63 号公告，经国务院批准，对满足任一指标的足式/轮足机器人（如含电池总重≥80 kg、足式最大速度≥20 km/h、续航≥15 km、具备电台或卫星通讯能力等）及专用一体化关节（扭矩>200 N·m 且扭矩密度>100 N·m/kg）实施出口管制，并覆盖专用于所有类型腿式机器人的操作系统、虚拟仿真、数据采集与模型训练系统，以及灵巧手、多模态感知融合、任务决策等技术；出口须申请许可，自 2026-12-29 起实施。商务部发言人称相关物项可用于侦察、排爆等军事领域，军民两用属性明显，符合规定的申请将予批准。不能拼接成受控物项的单足或双足机器人不在整机条目内。",
+   "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "商务部 海关总署",
+     "platform": "商务部官网",
+     "published": "2026-11-30",
+     "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+    },
+    {
+     "author": "商务部新闻发言人",
+     "platform": "商务部官网",
+     "published": "2026-11-30",
+     "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html"
+    }
+   ]
+  },
+  {
+   "title": "美众议院监督委员会报告：CIA 在肯尼迪遇刺前掌握奥斯瓦尔德约 180 页材料，三名高官向调查方作虚假或误导陈述",
+   "summary": "众议院监督与政府改革委员会 2026-11-30 发布 73 页工作人员报告《What We Know Now》，依据第 14176 号行政令解密的 JFK 档案称：CIA 在 1959–1963 年积累了至少 180 页 Oswald 相关信息，20 多名 CIA 人员起草或签发过相关报告；Helms、Angleton、Joannides 三人向官方调查作了虚假或误导陈述。报告建议国会谴责 CIA，并要求立即解密 Angleton 任内的内部研究。据《卫报》，报告称其并非正式调查、不试图破案，也不指控 CIA 参与刺杀。报告为委员会工作人员报告，未经全院表决。",
+   "url": "https://oversight.house.gov/wp-content/uploads/2026/11/Task-Force-JFK-Report.pdf",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "House Committee on Oversight and Government Reform",
+     "platform": "oversight.house.gov",
+     "published": "2026-11-30",
+     "url": "https://oversight.house.gov/wp-content/uploads/2026/11/Task-Force-JFK-Report.pdf"
+    },
+    {
+     "author": "David Smith",
+     "platform": "The Guardian",
+     "published": "2026-11-30",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report"
+    }
+   ]
+  },
+  {
+   "title": "🔄 据 Politico 报道：西班牙首相桑切斯辞去工社党领导人，不就任议员",
+   "summary": "据 Politico Europe，桑切斯 2026-11-30 在工社党（PSOE）领导层会议后宣布辞去党总书记，并辞去社会党国际主席，不就任议员；临时领导班子将运作到 2027 年 5 月全国地方选举之后，再召开特别党代会。人民党领导人费霍预计出任下任首相。正式组阁安排尚未公布。",
+   "url": "https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Politico Europe",
+     "platform": "Politico Europe",
+     "published": "2026-11-30",
+     "url": "https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/"
+    }
+   ],
+   "new_since": "相比 11-30 期（大选临时计票）新增：桑切斯宣布辞去工社党总书记和社会党国际主席、不就任议员，党内由临时班子过渡。",
+   "prior": [
+    {
+     "title": "11-30 西班牙提前大选临时计票",
+     "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso/"
+    }
+   ]
+  },
+  {
+   "title": "墨西哥恰帕斯州 M6.8 深源地震，初步通报暂无伤亡",
+   "summary": "USGS 记录北京时间 2026-11-30 21:36（当地 11-30）墨西哥恰帕斯州 Nueva Palestina 东南 4 km 发生 M6.8 地震，震源深约 139 km。据 CNN，总统辛鲍姆称已启动检查程序、暂无直接损失，当地官员称暂无伤亡；墨西哥城有震感，瓦哈卡州一座国营炼油厂暂停运行。伤亡与损失为震后初步通报。",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "USGS",
+     "platform": "USGS",
+     "published": "2026-11-30",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
+    },
+    {
+     "author": "CNN",
+     "platform": "CNN",
+     "published": "2026-11-30",
+     "url": "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl"
+    }
+   ]
+  }
+ ]
+}
