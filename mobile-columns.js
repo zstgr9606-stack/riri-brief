@@ -339,14 +339,51 @@
       if (fullName) button.textContent = (phone.matches && mobileLabels.get(slug)) || fullName;
     }
   }
-  function centerSelection(animate = false) {
+  const stripLabels = [...leading, ...tabs, ...trailing];
+  let locked = false;
+  let markerX = 0;
+  let slideFrame = 0;
+  function paintMarker() {
     if (!phone.matches) return;
-    const selected = filters.querySelector('button[data-slug][aria-pressed="true"]');
+    filters.style.setProperty('--marker-x', markerX + 'px');
+    const left = filters.getBoundingClientRect().left + markerX;
+    for (const label of stripLabels) {
+      const rect = label.getBoundingClientRect();
+      label.dataset.ink = label.textContent;
+      label.style.setProperty('--clip-left', Math.max(0, left - rect.left) + 'px');
+      label.style.setProperty('--clip-right', Math.max(0, rect.left - left) + 'px');
+    }
+  }
+  filters.addEventListener('scroll', paintMarker, {passive:true});
+  function centerSelection(animate = false) {
+    cancelAnimationFrame(slideFrame);
+    if (!phone.matches) return;
+    const selected = activeTab();
     if (!selected) return;
-    const box = selected.getBoundingClientRect();
+    const rect = selected.getBoundingClientRect();
     const rail = filters.getBoundingClientRect();
-    const left = filters.scrollLeft + box.left - rail.left + (box.width - rail.width) / 2;
-    filters.scrollTo({left, behavior: animate && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'instant'});
+    const middle = (rail.width - rect.width) / 2;
+    const index = tabs.indexOf(selected);
+    const distance = index * rect.width;
+    if (distance >= middle) locked = true;
+    const targetX = locked ? middle : distance;
+    const fromX = markerX;
+    const fromScroll = filters.scrollLeft;
+    const targetScroll = fromScroll + rect.left - rail.left - targetX;
+    const started = performance.now();
+    const smooth = animate && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function frame(now) {
+      const progress = smooth ? Math.min(1, (now - started) / 220) : 1;
+      const t = 1 - (1 - progress) ** 3;
+      markerX = fromX + t * (targetX - fromX);
+      filters.scrollLeft = fromScroll + t * (targetScroll - fromScroll);
+      paintMarker();
+      if (progress < 1) slideFrame = requestAnimationFrame(frame);
+    }
+    frame(started);
+  }
+  function activeTab() {
+    return filters.querySelector('button[data-slug][aria-pressed="true"]');
   }
   window.addEventListener('resize', () => centerSelection());
   function selectMobileColumn() {
@@ -385,7 +422,7 @@
       .wrap #filters {
         --tab-size:max(25%,100px);
         display:grid; grid-auto-flow:column; grid-auto-columns:var(--tab-size);
-        background:linear-gradient(white,white) center 4px / var(--tab-size) 100% no-repeat,var(--tab-blue);
+        background:linear-gradient(white,white) var(--marker-x,0px) 4px / var(--tab-size) 100% no-repeat,var(--tab-blue);
         isolation:isolate;
         width:calc(100% + 32px); max-width:none; margin:0 -16px; scrollbar-width:none;
       }
@@ -393,7 +430,12 @@
       .wrap #filters button[data-slug],.wrap #filters .edge-label {font-size:15px;min-width:0;padding:0 2px}
       .wrap #filters .edge-label {display:grid;place-items:center;white-space:nowrap;font-weight:600;border:0;margin:0;background:transparent;cursor:pointer}
       .wrap #filters button[data-slug],.wrap #filters button[data-slug][aria-pressed=true],.wrap #filters .edge-label {
-        background:transparent;color:white;mix-blend-mode:difference;box-shadow:none
+        position:relative;background:transparent;color:white;box-shadow:none
+      }
+      .wrap #filters [data-ink]::after {
+        content:attr(data-ink);position:absolute;inset:0;display:grid;place-items:center;
+        color:var(--tab-blue);clip-path:inset(0 var(--clip-right,100%) 0 var(--clip-left,0px));
+        pointer-events:none
       }
       .reading-pane {overflow-x:hidden}
       .swipe-outgoing {position:fixed;z-index:4;pointer-events:none;box-sizing:border-box;overflow:hidden}
