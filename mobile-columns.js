@@ -845,18 +845,31 @@
     compactSources(article, full, review || title, controls);
   }
 
-  const limited = /(?:\b(?:403|404|429|5\d\d|failed|unavailable|blocked|partial)\b|失败|未能|受限|读不到|不完整|未完成|无法|超时|被拦|防火墙|需登录|未直读|未读到|播放数未|小红书未读)/i;
+  const limited = /(?:\b(?:401|403|404|406|422|429|5\d\d|failed|unavailable|blocked|partial)\b|失败|未能|受限|读不到|不完整|未完成|无法|超时|被拦|防火墙|需登录|未直读|未读到|播放数未|小红书未读|未核实|未核到|未覆盖|无票数)/i;
   function statusLabel(note) {
-    const clauses = note.split(/[；;，,。！!：（()）]/);
-    const affected = clauses.filter(part => limited.test(part) && !/无异常|没有失败|无失败|未发现异常/.test(part));
-    if (!affected.length) return '采集说明';
-    const names = new Set();
-    // Only name a source when the clause containing it actually reports a limitation.
-    const named = /Reddit|Product Hunt|YouTube|GitHub|Hacker News|RSS|微博|雪球|知识星球|小红书|Ridley|Dobelli|JAMA|AEA|Patreon|Substack|LessWrong/gi;
-    for (const part of affected) {
-      for (const match of part.matchAll(named)) names.add(match[0]);
+    let recovered = false;
+    let switched = false;
+    for (const sentence of note.split(/[；;。！!\n]/)) {
+      const report = sentence.replace(/无异常|没有失败|无失败|未发现异常/g, '');
+      const fallback = /(?:已?改用|改读|经镜像读取|备用渠道)/.exec(report);
+      const success = /(?:各源|各来源|所有来源|全部来源)均?读到数据|重试成功|备用渠道读取成功/.exec(report);
+      if (!limited.test(report)) continue;
+      if (!fallback) return '部分来源未核实';
+      const tail = report.slice(fallback.index);
+      if (success && success.index >= fallback.index &&
+          !limited.test(report.slice(success.index + success[0].length)) &&
+          !/未覆盖|无票数|未核实|仍无法|仍未能/.test(report)) {
+        recovered = true;
+      } else if (/改读其他来源/.test(tail) && !limited.test(tail)) {
+        recovered = true;
+      } else if (limited.test(tail)) {
+        return '部分来源未核实';
+      } else {
+        switched = true;
+      }
     }
-    return '部分来源受限' + (names.size ? ' · ' + [...names].join('、') : '');
+    if (switched) return '已改用备用渠道';
+    return recovered ? '已通过备用渠道读取' : '采集说明';
   }
 
   function foldCorrections(col) {
@@ -1084,7 +1097,7 @@
         state.className = 'brief-state';
         if (!issue) state.textContent = '待更新';
         else if (isWeekly && issue.date !== date.value) state.textContent = '最近一期 ' + issue.date.slice(5);
-        else if (issue.status && /失败|未能|受限|读不到|不完整|未完成|部分|无法|超时|failed|partial|unavailable/i.test(issue.status)) state.textContent = '采集受限';
+        else if (issue.status && statusLabel(issue.status) !== '采集说明') state.textContent = '本期 0 条 · ' + statusLabel(issue.status);
         else if (!issue.status) state.textContent = '本期 0 条 · 状态未说明';
         else state.textContent = '本期无新增';
         const link = action(state.textContent, 'column-state', slug);
