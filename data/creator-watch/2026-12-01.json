@@ -1,0 +1,22 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-01",
+ "status": "已检查 X（4 位）、YouTube RSS（3 个频道）、小红书（3 个主页）、GitHub、Zara Substack，无其他新内容；B站：李厂长、黄白已读，木子（13416784）本次公共 RSSHub 全部实例失败（风控/503/验证页），未读到，不代表没有更新。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "黄白：「小豆」一周使用体验，3 个场景实测（小红书）",
+   "summary": "黄白 11-30 在小红书发布视频，标题为「小豆」一周使用体验，给出 3 个场景的实测。小红书访客只能读到标题和时间，具体内容未读取；单条笔记链接被屏蔽，链接指向其主页。",
+   "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "小红书",
+     "published": "2026-11-30",
+     "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86"
+    }
+   ]
+  }
+ ]
+}
