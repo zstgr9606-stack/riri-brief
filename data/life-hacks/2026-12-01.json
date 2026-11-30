@@ -1,0 +1,74 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-01",
+ "status": "已检查 8 个 Reddit 生活版块、HN、X 和 YouTube 今日上传搜索；Reddit 官方接口 403、RSS 404/429，已改用 arctic-shift（organization、YouShouldKnow 首次 422，重试成功）；HN、X、YouTube 无合格生活技巧帖；按新鲜度门槛收 3 条。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "涤纶运动衣「洗完不臭、一出汗又臭」：实验显示涤纶比棉难洗掉体味油性分子，运动专用洗衣液只小幅有用",
+   "summary": "r/CleaningTips 楼主的涤纶健身衣换了几瓶运动专用洗衣液仍一出汗就返味；高赞回复认为涤纶吸附体油，建议含酶洗衣液或改穿棉（网友经验）。阿尔伯塔大学 2020 年实验（往布上滴气味分子、实验室洗涤机，作者说明不完全等同家用洗衣机）：普通洗衣液洗一次，棉上 2-壬烯醛去除 94.2%，涤纶仅 59.0%；运动款洗衣液只在涤纶散发到空气中的非极性气味上小幅显著更好，洗涤剂的影响远小于面料和洗涤次数。实验只比较了两款汰渍。",
+   "url": "https://www.reddit.com/r/CleaningTips/comments/1y8yxaq/my_5_gym_shirts_now_need_their_own_14_detergent/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/CleaningTips 楼主及评论",
+     "platform": "Reddit",
+     "published": "2026-11-30",
+     "url": "https://www.reddit.com/r/CleaningTips/comments/1y8yxaq/my_5_gym_shirts_now_need_their_own_14_detergent/"
+    },
+    {
+     "author": "Abdul-Bari, McQueen 等（University of Alberta）",
+     "platform": "Textile Research Journal 作者稿",
+     "published": "2020-03-25",
+     "url": "https://ualberta.scholaris.ca/server/api/core/bitstreams/3bb7359b-2f43-4483-90a0-eeae84935a3b/content"
+    }
+   ]
+  },
+  {
+   "title": "iPhone「引导式访问」可把屏幕锁在单张照片上，需在选项里关闭「触摸」才滑不走",
+   "summary": "r/YouShouldKnow 教程：设置 > 辅助功能 > 引导式访问开启并设密码，打开照片后连按三下侧边按钮，在选项里关闭触摸再开始，对方就无法滑到其他照片；结束时再连按三下并输入密码。评论里有人反映仍能滑动，另有人指出是没关触摸。Apple 支持文档确认关闭触摸可忽略所有屏幕触摸，并写明会话期间车祸检测和紧急呼叫不可用；iOS 18 及更早版本暂停会话为连按两下。",
+   "url": "https://www.reddit.com/r/YouShouldKnow/comments/1y9ayxt/ysk_you_can_lock_your_iphone_to_a_single_photo/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/YouShouldKnow 楼主及评论",
+     "platform": "Reddit",
+     "published": "2026-11-30",
+     "url": "https://www.reddit.com/r/YouShouldKnow/comments/1y9ayxt/ysk_you_can_lock_your_iphone_to_a_single_photo/"
+    },
+    {
+     "author": "Apple",
+     "platform": "官方支持文档",
+     "published": "2026-07-24",
+     "url": "https://support.apple.com/en-us/111795"
+    }
+   ]
+  },
+  {
+   "title": "铝箔团擦水龙头水垢获 3000 赞，评论争论会不会划伤；汉斯格雅官方不建议研磨工具和含醋产品，推荐柠檬酸",
+   "summary": "r/CleaningTips 一张擦亮的花洒照片获约 3090 分，楼主称用铝箔团擦掉了水垢。评论分两派：一方认为铬远比铝硬，只要水垢中没有砂粒就不会划伤；另一方指出不少「镀铬」件是塑料喷涂，容易擦花，也有人表示无效（均为网友经验）。汉斯格雅官网建议用柠檬酸类温和清洁剂喷在软布上擦拭，不用百洁布、刷子，不建议含醋等产品；Franke 则允许醋水除垢，但同样反对研磨工具。铝箔是否算研磨，厂家未正面说明。",
+   "url": "https://www.reddit.com/r/CleaningTips/comments/1y95ajf/grateful_to_whoever_suggested_using_aluminium/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/CleaningTips 楼主及评论",
+     "platform": "Reddit",
+     "published": "2026-11-30",
+     "url": "https://www.reddit.com/r/CleaningTips/comments/1y95ajf/grateful_to_whoever_suggested_using_aluminium/"
+    },
+    {
+     "author": "hansgrohe",
+     "platform": "官网护理指南",
+     "published": "",
+     "url": "https://www.hansgrohe.com/bath/guide/care-and-service/care-tips-for-faucets"
+    },
+    {
+     "author": "Franke",
+     "platform": "官网护理指南",
+     "published": "",
+     "url": "https://www.franke.com/us/en/home-solutions/support/resources/how-to-clean/how-to-clean-your-tap-surfaces.html"
+    }
+   ]
+  }
+ ]
+}
