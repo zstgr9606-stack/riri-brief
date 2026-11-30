@@ -76,6 +76,18 @@
   const title = masthead.querySelector('h1').cloneNode(true);
   title.className = 'mobile-masthead';
   dateBar.prepend(title);
+  const dateLabel = mobileDate.closest('label');
+  function placeDateArrows() {
+    if (mobile.matches) {
+      dateLabel.before(previous);
+      dateLabel.after(next);
+    } else {
+      editionNav.prepend(previous);
+      editionNav.append(next);
+    }
+  }
+  placeDateArrows();
+  mobile.addEventListener('change', placeDateArrows);
   const style = document.createElement('style');
   style.textContent = `
     .reading-pane { display: contents; }
@@ -356,7 +368,7 @@
       .col .col-h h2.name {font-size:clamp(1.25rem,5.65vw,1.55rem)}
       .col .col-h .badge {padding-inline:0;white-space:nowrap;flex-shrink:0;font-size:.73rem}
       .wrap #filters {
-        display:grid; grid-auto-flow:column; grid-auto-columns:max(25%,92px);
+        display:grid; grid-auto-flow:column; grid-auto-columns:max(23%,84px);
         width:calc(100% + 32px); max-width:none; margin:0 -16px; scrollbar-width:none;
       }
       .wrap #filters button[data-slug="all"] {display:none}
@@ -500,6 +512,17 @@
     .col-h .info-toggle {font:inherit;font-size:1rem;color:var(--muted);border:0;background:none;
       padding:0;min-width:32px;min-height:36px;cursor:pointer}
     .col-h .info-toggle[aria-expanded=true] {color:var(--accent)}
+    .recent-issues {grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:12px 16px;border-top:1px solid var(--rule)}
+    .recent-issues a {font-size:.9rem;text-underline-offset:3px}
+    .coverage-note {margin:5px 12px;color:var(--muted);font-size:.84rem}
+    @media(max-width:700px) {
+      .wrap .m-bar {display:grid;grid-template-columns:minmax(0,1fr) 44px auto 44px;gap:0}
+      .wrap .m-bar .mobile-masthead {overflow-wrap:anywhere}
+      .m-bar .nav-btn,.col-h .info-toggle,.source-bar .more-sources {min-width:44px;min-height:44px}
+      .m-bar .nav-btn {display:grid;place-items:center;background:transparent;color:var(--ink);border:0;padding:0}
+      .m-bar .nav-btn:disabled {opacity:.35}
+      .coverage-note {margin-inline:0}
+    }
     .share-address {width:100%;font:inherit}
     .collection-status,.correction-note {margin:0;padding:0;color:var(--muted);font-size:.86rem}
     .collection-status summary,.correction-note summary {cursor:pointer;padding:8px 10px}
@@ -791,6 +814,14 @@
     button.className = 'info-toggle';
     button.textContent = 'ⓘ';
     button.title = statusLabel(note);
+    const empty = col.querySelector('.state-nostatus,.empty') && !col.querySelector('.item');
+    const limitedCoverage = button.title !== '采集说明';
+    if (!col.querySelector('.brief-state') && (limitedCoverage || empty)) {
+      const preview = document.createElement('p');
+      preview.className = 'coverage-note';
+      preview.textContent = limitedCoverage ? button.title : note;
+      node.before(preview);
+    }
     button.setAttribute('aria-label', '栏目采集说明 · ' + (columnNames.get(col.dataset.slug) || col.dataset.slug));
     button.setAttribute('aria-expanded', 'false');
     node.hidden = true;
@@ -948,7 +979,10 @@
     const overview = all && !phone.matches;
     feed.classList.toggle('desktop-overview', overview);
     sortChildren(feed);
-    for (const col of feed.children) {
+    const recent = document.createElement('nav');
+    recent.className = 'recent-issues';
+    recent.setAttribute('aria-label', '非日更栏目最近一期');
+    for (const col of Array.from(feed.children)) {
       const slug = col.dataset.slug;
       const head = col.querySelector('.col-h');
       const name = head.firstElementChild;
@@ -956,6 +990,14 @@
       const issue = latest(slug, date.value);
       const schedule = scheduleOn(slug, date.value);
       const isWeekly = weekly.has(slug) || Boolean(schedule);
+      if (overview && isWeekly && issue && issue.date < date.value) {
+        const archive = document.createElement('a');
+        archive.href = '?date=' + encodeURIComponent(issue.date) + '&col=' + encodeURIComponent(slug);
+        archive.textContent = columnNames.get(slug) + ' · 最近一期 ' + issue.date.slice(5);
+        recent.append(archive);
+        col.remove();
+        continue;
+      }
       const badge = head.querySelector('.badge');
       if (schedule && badge) badge.textContent = schedule + (issue ? ' · ' + issue.date.slice(5) : '');
       const articles = Array.from(col.querySelectorAll('.item'));
@@ -1003,6 +1045,7 @@
         col.append(action('查看全部 ' + count + ' 条', 'column-more', slug));
       }
     }
+    if (recent.childElementCount) feed.append(recent);
     restorePosition();
     observer.observe(feed, { childList: true });
   }
