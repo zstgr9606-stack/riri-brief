@@ -1,0 +1,110 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-02",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据；知乎、Reddit、微博、Product Hunt 官方接口受限，已改用 tophub、arctic-shift、官方 Atom 等备用渠道；GitHub Trending 与上期相同（数据未更新）；产品、AI 和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "加拿大政府：联邦网络数周内遭使用 AI 工具的攻击者入侵，部分公共网页可能临时下线",
+   "summary": "加拿大财政委员会秘书处首席信息官办公室 2026-11-30（渥太华时间）声明，过去数周在政府网络内发现疑似由使用 AI 工具的恶意行为者造成的未授权活动；打补丁期间部分对外网页和服务可能临时下线，信息受影响者将被通知。声明称底层手法和漏洞多为已知，AI 让攻击者更快发现和利用。据 BBC，外长阿南德称出口许可系统 NEXCOL 于 11-25 发现被入侵，三天后恢复。政府未说明攻击者身份、是否有数据被盗，也未解释如何判定使用了 AI。",
+   "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Treasury Board of Canada Secretariat",
+     "platform": "canada.ca",
+     "published": "2026-11-30",
+     "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html"
+    },
+    {
+     "author": "BBC",
+     "platform": "BBC",
+     "published": "2026-12-01",
+     "url": "https://www.bbc.com/news/articles/cqpv9dyxm4e3o"
+    }
+   ]
+  },
+  {
+   "title": "金正恩对中国进行国事访问，12 月 1 日与习近平会谈",
+   "summary": "据新华社/外交部通稿，2026-12-01 下午习近平在人民大会堂同来华进行国事访问的金正恩会谈，提出推进跨境基础设施建设、便利人员和物资往来；金正恩称这是时隔半年访华，将把发展朝中关系作为对外关系的第一战略事业，并提到新鸭绿江大桥已开通。天安门广场鸣放礼炮 21 响。部分外媒所称「首次国事访问」「四十多年来最高礼遇」未核实。",
+   "url": "https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261201_12070971.shtml",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "中华人民共和国外交部",
+     "platform": "外交部官网",
+     "published": "2026-12-01",
+     "url": "https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261201_12070971.shtml"
+    },
+    {
+     "author": "新华社",
+     "platform": "人民网",
+     "published": "2026-12-01",
+     "url": "http://politics.people.com.cn/n1/2026/1201/c1024-40843945.html"
+    }
+   ]
+  },
+  {
+   "title": "🔄 黄仁勋赴美众议院闭门作证，书面陈述称英伟达遵守出口管制",
+   "summary": "黄仁勋 2026-12-01 在众议院外交委员会和中共问题特别委员会闭门问询前提交书面陈述，称其相信英伟达遵守所有适用的出口管制和国家安全法律、未向其认为会转运至中国的客户出售受限芯片、据其所知 Megaspeed 未把芯片转运中国、未向 Alice Huang 提供敏感或机密信息，并承认婚外情、表示道歉。以上为当事人自述，不是调查结论；问询闭门，问答内容未公开。",
+   "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/2026.12.01-Statement-of-Jensen-Huang.pdf",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Jensen Huang",
+     "platform": "The Hill（PDF）",
+     "published": "2026-12-01",
+     "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/2026.12.01-Statement-of-Jensen-Huang.pdf"
+    }
+   ],
+   "new_since": "相比 11-24 期（董事会恢复其职务）新增：黄仁勋赴众议院两委员会闭门问询，并提交书面陈述就出口管制、Megaspeed 和个人关系作出表态。",
+   "prior": [
+    {
+     "title": "11-24 英伟达董事会恢复黄仁勋职务",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    }
+   ]
+  },
+  {
+   "title": "🔄 美国 11-13 全国停飞：承包商 L3Harris 称原因为两类路由器不兼容",
+   "summary": "FAA 通信网承包商 L3Harris 2026-11-30 声明，11-13 网络中断的原因是两种网络路由器不兼容，并在一条电信线路由铜缆改光纤后加剧，引发消息「洪泛」压垮网络；已采取临时措施防止复发，并请路由器厂商提供软件修改作为长期方案。据 CRN，FAA 局长 Bedford 12-01 在众议院称这是「设计缺陷」，HPE 称未被要求提供软件更新。承包商、FAA、HPE 说法不一致，FAA 根因分析仍为初步结论。",
+   "url": "https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "L3Harris",
+     "platform": "L3Harris 官网",
+     "published": "2026-11-30",
+     "url": "https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop"
+    },
+    {
+     "author": "CRN",
+     "platform": "CRN",
+     "published": "2026-12-01",
+     "url": "https://www.crn.com/news/networking/2026/l3harris-technologies-incompatibility-between-two-different-network-routers-caused-faa-air-groundstop-network-shutdown"
+    }
+   ],
+   "new_since": "相比 11-15 期（交通部长称一台路由器堵塞网络）新增：承包商 L3Harris 首次公布原因为两类路由器不兼容并请厂商出软件修改；FAA 局长在众议院称其为设计缺陷。",
+   "prior": [
+    {
+     "title": "11-15 FAA 全国停飞查明原因（AP）",
+     "url": "https://apnews.com/article/flights-halted-airports-faa-f81b0904331dafad6133f291e5f531a8"
+    }
+   ]
+  },
+  {
+   "title": "据 TIME 报道：美参院民主党以 38:12 选舒默继续领导党团，明年出任多数党领袖",
+   "summary": "据 TIME 引参院消息源，2026-12-01 民主党现任及候任参议员闭门投票，舒默以 38 票对 12 票击败挑战者 Van Hollen，将出任新一届参议院多数党领袖；Welch、Markey 等公开表示投给 Van Hollen。票数来自匿名消息源，党团未公布正式计票。",
+   "url": "https://time.com/article/2026/12/01/senate-majority-leader-schumer-van-hollen-vote-democrats/",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Chantelle Lee",
+     "platform": "TIME",
+     "published": "2026-12-01",
+     "url": "https://time.com/article/2026/12/01/senate-majority-leader-schumer-van-hollen-vote-democrats/"
+    }
+   ]
+  }
+ ]
+}
