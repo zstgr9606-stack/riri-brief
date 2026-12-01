@@ -1,0 +1,36 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-02",
+ "status": "部分信源读取失败：HN Algolia 接口返回异常未取到数据；Taleb/Naval/Deutsch/Ridley/Duke/Sutherland/Bhogal 等 X 账号及逐人搜索本期未覆盖；已查 ACX、Commoncog、Experimental History、Marginal Revolution、Free Press、fs.blog、LessWrong，窗口内（11-28 起）思想者新内容仅 Cowen 一条，另收 LessWrong 一条。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Anna Salamon：「Christopher Alexander 准则」——有些系统里，一部分变得更像它自己，会帮到其他部分（LessWrong）",
+   "summary": "作者认为，健康的生物体、好的对话、运转良好的经济有一个共同性质：某一部分更接近它“想成为的样子”，通常也会帮助其他部分和整体；这说明“对”常常“同时出于多个理由”，与“一切都只是权衡”相反。例子：肝脏变好会带动整体健康，好的对话里追问自己的兴趣也会让对方更感兴趣；反例是癌症肿瘤和脱离现实结构的电车难题。作者自称这是概念命名，“更好”的含义尚无形式化定义，完整论证留待之后的长文；非实证研究。",
+   "url": "https://www.lesswrong.com/posts/6p4caACH4WQHqNDpG/the-christopher-alexander-criterion",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Anna Salamon",
+     "platform": "LessWrong",
+     "published": "2026-12-01",
+     "url": "https://www.lesswrong.com/posts/6p4caACH4WQHqNDpG/the-christopher-alexander-criterion"
+    }
+   ]
+  },
+  {
+   "title": "Tyler Cowen 转引 NBER 新论文：远程办公对初创公司的生产率收益高于老牌公司（转述摘要，未读论文全文）",
+   "summary": "据论文摘要（Gupta、Gupta、Simintzi），用疫情前职业“可远程程度”做工具变量，发现远程办公的生产率收益在初创公司更高；摘要给出的两条可能渠道是招聘范围扩大（远程初创公司招聘率明显更高）和股权激励对齐。老牌公司采用远程做法则遇到困难。只读到摘要经 Cowen 转引，未读论文正文，样本与效应大小未核实。",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Tyler Cowen（转引 NBER 工作论文摘要）",
+     "platform": "Marginal Revolution",
+     "published": "2026-12-01",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html"
+    }
+   ]
+  }
+ ]
+}
