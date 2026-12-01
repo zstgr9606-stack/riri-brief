@@ -1,0 +1,54 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-02",
+ "status": "已检查 X、Reddit、Hacker News、Product Hunt、YouTube、Indie Hackers；Reddit 官方接口与 RSS 读取失败，已改用 arctic-shift 备用渠道。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Buffer 创始人自述：付费客户一年从 69,164 增至 89,040，ARR 从 2,327 万涨到 2,921 万美元，近两个月每月净增约 100 万",
+   "summary": "Joel Gascoigne 在 Buffer 上线 16 周年帖中称，ARR（年度经常性收入）一年内从 2,327 万增至 2,921 万美元，近两个月每月新增约 100 万美元 ARR；2020–2023 年连续 4 年下滑，曾在 1,800–2,200 万美元徘徊 7 年，团队现 80 人。他在回复中称增长来自注册和新客户明显增多、流失率多年变化不大，并称 AI 推荐和用户把 Buffer 接入为 AI 助手的 connector 带来了加速。数字均为创始人自报，未经审计；AI 渠道的贡献占比未公开。",
+   "url": "https://x.com/joelgascoigne/status/2127632925399068854",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Joel Gascoigne",
+     "platform": "X",
+     "published": "2026-12-01",
+     "url": "https://x.com/joelgascoigne/status/2127632925399068854"
+    },
+    {
+     "author": "Joel Gascoigne",
+     "platform": "X",
+     "published": "2026-12-01",
+     "url": "https://x.com/joelgascoigne/status/2127649867183104247"
+    }
+   ]
+  },
+  {
+   "title": "电商 AI 客服初创自述：测评流量被当作「蒸馏」，黑五后一周 Claude 主模型被停用，靠多模型自动兜底未断服",
+   "summary": "作者称其公司为网店做 AI 客服代理，日均模型花费约 1,300 美元（近 1,000 美元用于 Claude Opus 5.5）。一周前推理服务商的信任与安全团队称其流量疑似「蒸馏」（用 Claude 输出训练自家模型），作者称那是上线前反复运行的脚本化测试对话；他称数小时内回复并提供日志、代码和通话，但一周无回音后该模型被停用。因每次调用都配有另一模型家族的兜底，请求自动切到 OpenAI GPT，商户未受影响，之后受影响部分被固定到仍可用的旧版 Claude。仅作者一方说法，Anthropic 未公开回应，停用真实原因未知。",
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "",
+     "platform": "个人博客",
+     "published": "2026-12-01",
+     "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+    },
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "2026-12-01",
+     "url": "https://news.ycombinator.com/item?id=50716345"
+    }
+   ],
+   "prior": [
+    {
+     "title": "11-24 Ask HN：被指蒸馏，如何自证",
+     "url": "https://news.ycombinator.com/item?id=50630809"
+    }
+   ]
+  }
+ ]
+}
