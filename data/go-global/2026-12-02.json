@@ -1,0 +1,62 @@
+{
+ "bot": "Go Global",
+ "date": "2026-12-02",
+ "status": "已检查 Reddit 七个板块（官方 JSON 与 RSS 均 403，改用 arctic-shift 分页全量 + 关键词补抓，SideProject 部分关键词查询 422；入选帖经 WebFetch 读原文）、Indie Hackers（curl 被 Cloudflare 403，改用 WebFetch 与搜索）、Hacker News Algolia、X（三轮搜索无可用案例）、Starter Story（无法确认近 7 天日期，跳过）、Lenny’s Newsletter（窗口内无跨市场案例）。本期 3 条：符合「写清市场差异、做法和结果」的案例不多，不凑数。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "作者称 AI 助手 Yomi 把网站翻成 68 种语言后，28 天 1.17 万次搜索展示、148 次点击；巴西用户搜的是「yomi ia」而不是「yomi ai」",
+   "summary": "加尔各答 5 名计算机系学生做的免费 AI 助手 Yomi AI（在常用聊天软件里发消息使用）把网站所有公开页翻成 68 种语言。作者 Arka Garai 在 2026-11-29 的 Indie Hackers 帖中贴出 Google Search Console 近 28 天数据：展示 11.7K、点击 148、611 个不同搜索词、来自 170 个国家，平均排名 9.7，点击率 1.3%；展示量印度约 3.7K、美国约 1.5K、巴西约 600，头部搜索词全是品牌名。评论区有人指出葡/西/法语把 AI 写作 IA，作者随后补数：巴西（后台默认时间范围，与 28 天口径不同）约 1K 展示、17 次点击，「yomi ia」174 次展示 5 次点击，远多于「yomi ai」的 12 次；非品牌词展示几乎都落在角色页和应用连接页，零点击；作者称葡语页标题已写「agente pessoal de IA」。下一步计划写回答真实问题的指南页、改标题、按语言核对是否带来真实注册。只有展示和点击，没有注册或付费口径；单个免费产品，数字仅作者自报。",
+   "url": "https://www.indiehackers.com/post/we-translated-our-site-into-68-languages-as-five-students-heres-what-28-days-of-google-data-showed-udhFE4yMhBbVGNyn7HXX",
+   "label": "作者自报|已读原文",
+   "sources": [
+    {
+     "author": "Arka Garai",
+     "platform": "Indie Hackers",
+     "published": "2026-11-29",
+     "url": "https://www.indiehackers.com/post/we-translated-our-site-into-68-languages-as-five-students-heres-what-28-days-of-google-data-showed-udhFE4yMhBbVGNyn7HXX"
+    }
+   ]
+  },
+  {
+   "title": "网友称：把在美国有效的 B2B 冷邮件直译成德语、法语后几乎零回复，改成正式称呼、直奔主题后「好得多」（未给数字）",
+   "summary": "r/SaaS 用户 Emirhan-_-- 在 2026-11-27 发帖称，同一封对美国创始人有效的外联邮件翻译成德语、法语后几乎没人回：「quick question」「just checking in」这类美式随意开头直译后显得咄咄逼人；德语 Sie/Du、法语 vous/tu（敬称/昵称）用错，第一句就结束对话；除非对方是很早期的消费类创业公司，正式、简短直接更有效。他在评论里补充：改成 60–75 词、去掉悬念式开头、直接说做什么；德语主要对小公司差别明显，柏林创业公司和大科技团队普遍用英语。德法公司网站依法在 Impressum / Mentions Légales（法定信息页）列出负责人，更容易找到决策人。一条 8 赞评论提醒在德国即使 B2B 冷邮件也可能违法。已读德国 UWG §7 原文：第 2 款第 2 项规定未经收件人事先明确同意的电子邮件广告一律构成不当骚扰，条文未区分 B2B/B2C；DDG §5 要求法人网站列出代表权人；法国部分未核实。作者没给回复率等数字，且在评论中推广自己的外联工具。",
+   "url": "https://www.reddit.com/r/SaaS/comments/1y6qxhr/selling_b2b_into_germany_and_france_vs_the_us_is/",
+   "label": "网友经验|已读原文",
+   "sources": [
+    {
+     "author": "Emirhan-_--",
+     "platform": "Reddit",
+     "published": "2026-11-27",
+     "url": "https://www.reddit.com/r/SaaS/comments/1y6qxhr/selling_b2b_into_germany_and_france_vs_the_us_is/"
+    },
+    {
+     "author": "德国联邦司法部",
+     "platform": "gesetze-im-internet.de（UWG §7）",
+     "published": "",
+     "url": "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
+    },
+    {
+     "author": "德国联邦司法部",
+     "platform": "gesetze-im-internet.de（DDG §5）",
+     "published": "",
+     "url": "https://www.gesetze-im-internet.de/ddg/__5.html"
+    }
+   ]
+  },
+  {
+   "title": "作者称替一家海外小品牌从零搭起美国业务，去年美国销售约 $7 万、今年预计约 $4.5 万；没签正式合同，现在品牌方要求转让作者注册的美国商标",
+   "summary": "r/ecommerce 匿名作者在 2026-12-01 发帖称，3 年前没签合同就替一家海外小制造商/品牌进入美国：自费搭 Shopify 独立站、平台店铺、达人外联、社媒、广告、履约和客服，并以自己名义申请美国商标。去年美国销售约 $70k，今年预计约 $45k；进货价为品牌原产地零售价的 8 折，运输进口和营销全自理、自定美国售价。半年前按口头约定买了美国本地印刷机准备本地生产，但原创图案授权合同一直没谈拢，机器闲置；新合同要求每件按 Shopify 全价（打折也按全价）收 18% 授权费，临签前品牌方又要求作者按申请成本转让美国商标，称作者只是经销商。作者在考虑谈收购、划底线还是退出。作者和品牌均匿名，品牌原产国和品类未写，只有作者单方说法，数字仅作者自报；今年销售下降原因帖内未说明。",
+   "url": "https://www.reddit.com/r/ecommerce/comments/1ya5w2q/built_an_overseas_brands_entire_us_presence_from/",
+   "label": "作者自报|已读原文",
+   "sources": [
+    {
+     "author": "Apart-Ad3599",
+     "platform": "Reddit",
+     "published": "2026-12-01",
+     "url": "https://www.reddit.com/r/ecommerce/comments/1ya5w2q/built_an_overseas_brands_entire_us_presence_from/"
+    }
+   ]
+  }
+ ]
+}
