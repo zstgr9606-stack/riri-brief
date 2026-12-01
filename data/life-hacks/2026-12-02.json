@@ -1,0 +1,48 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-02",
+ "status": "已检查 8 个 Reddit 生活版块、HN、X 和 YouTube 今日上传搜索；Reddit 官方接口 403、RSS 404/429，已改用 arctic-shift；HN、X、YouTube 无合格生活技巧帖；按新鲜度门槛收 2 条。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "5 美元电池款电动牙刷值不值：一位老牙医说用换电池款的病人牙龈炎偏多（个人观察）",
+   "summary": "r/Frugal 楼主推荐 5 美元电池款电动牙刷；高赞反驳称长期电池花费会超过 30 美元的充电款。一位自称 1983 年起执业的牙医说，用换电池款的病人牙龈炎比例偏高、用底座充电款的偏低，这只是门诊印象（网友经验）。Cochrane 2014 综述（56 项试验）显示电动牙刷整体比手动好：使用 3 个月以上牙菌斑少 21%、牙龈炎少 11%，过半研究用的是旋转摆动款，没有比较电池款和充电款。",
+   "url": "https://www.reddit.com/r/Frugal/comments/1y9z46x/electric_toothbrush_method_that_is_very_inexpensive/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/Frugal 楼主及评论",
+     "platform": "Reddit",
+     "published": "2026-12-01",
+     "url": "https://www.reddit.com/r/Frugal/comments/1y9z46x/electric_toothbrush_method_that_is_very_inexpensive/"
+    },
+    {
+     "author": "Cochrane Oral Health（Yaacob 等）",
+     "platform": "Cochrane",
+     "published": "",
+     "url": "https://www.cochrane.org/evidence/CD002281_poweredelectric-toothbrushes-compared-manual-toothbrushes-maintaining-oral-health"
+    }
+   ]
+  },
+  {
+   "title": "番茄酱把塑料饭盒染红：番茄红素和塑料都疏水所以洗不掉，装盒前抹层薄油能挡住",
+   "summary": "r/CleaningTips 求助塑料盒被番茄酱染橙（多名评论者认为原帖是 AI 生成）。前 Tupperware 销售建议新盒首次使用前、之后每次装放凉的食物前都喷一层油，已染上的回不去；一位职业厨师说只有洗碗机能去掉塑料里的味（网友经验）。BBC Science Focus 化学家解释：番茄红素和塑料都疏水，所以色素会附着在塑料上、肥皂水难洗；洗碗机高温反而可能把色渍压得更深，建议装前抹油，已染色的用漂白剂。",
+   "url": "https://www.reddit.com/r/CleaningTips/comments/1y9vah9/every_tupperware_i_own_is_stained_orange_from/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/CleaningTips 评论",
+     "platform": "Reddit",
+     "published": "2026-12-01",
+     "url": "https://www.reddit.com/r/CleaningTips/comments/1y9vah9/every_tupperware_i_own_is_stained_orange_from/"
+    },
+    {
+     "author": "Dr Emma Davies",
+     "platform": "BBC Science Focus",
+     "published": "",
+     "url": "https://www.sciencefocus.com/science/why-does-bolognese-sauce-stain-my-plastic-containers"
+    }
+   ]
+  }
+ ]
+}
