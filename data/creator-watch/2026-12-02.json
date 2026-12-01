@@ -1,0 +1,76 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-02",
+ "status": "已检查：X×5、YouTube×4、B站×3（木子、黄白经 rsshub.ktachibana.party）、小红书（黄白、李厂长）、GitHub（黄白、Marc Lou）、Zara Substack、Marc Lou 周报/Reddit/HN/Bluesky。读取失败：小红书木子（访客页 302 跳转，未读到）；GitHub API 限流，Zara 仓库列表未读（仅看到主页有 12-01 更新，未核实内容）、Marc Lou 仓库列表可读、最近无新仓库；Product Hunt @marclou 被 Cloudflare 拦截（403，未登录态），未读。李厂长、黄白、Zara 本期无新作品。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "木子不写代码：网易「叭哥说」+ UU 远程，手机/Mac 远程剪辑的语音输入工作流",
+   "summary": "木子在 X 分享自己的用法：做视频的主力机是家里的 Windows，外出用 Mac 通过 UU 远程连回去，在输入框按 fn 调用网易新出的免费 AI 语音工具「叭哥说」口述需求，它会自动清理口头语、分段，直接交给 Codex 去 C 盘找素材并粗剪。她自评体感比 Typeless 快，支持中译英、有历史记录可重试，称终身免费；帖内附 53 秒演示视频。",
+   "url": "https://x.com/ai_muzi/status/2127705595243340117",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "木子不写代码",
+     "platform": "X",
+     "published": "2026-12-01",
+     "url": "https://x.com/ai_muzi/status/2127705595243340117"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：TrustMRR 上周有 10 家创业公司被收购，称是历史新高",
+   "summary": "Marc 称 TrustMRR 上周完成 10 笔收购，创纪录；他正在做一个新功能，目标 2027 年前把这个数字提高到 3 倍，并称这可能是他迄今最有野心的创业项目。同文也发在 Bluesky。",
+   "url": "https://x.com/marclou/status/2127753339056332861",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-01",
+     "url": "https://x.com/marclou/status/2127753339056332861"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-01",
+     "url": "https://bsky.app/profile/marclou.bsky.social/post/3n3mdcdafch2i"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：我说 AI 杀死了 ShipFast，但我错了",
+   "summary": "Marc 称 Jonathan 的样板代码产品如今收入是自己 ShipFast 的 5 倍，原因是他转向「AI agent 优先」而 Marc 没有；他据此推断很多 SaaS 的衰落是因为创始人没跟上客户对 AI 的转向，并举 Postiz（@wickedguro，约 50 万美元月收入）作为采用 AI 后增长的例子。",
+   "url": "https://x.com/marclou/status/2127716325938049532",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-01",
+     "url": "https://x.com/marclou/status/2127716325938049532"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：买了一台约 8000 美元的双人桑拿房",
+   "summary": "Marc 说自己 2026 年 2 月在塞浦路斯安顿后开始升级生活，继家庭小健身房后买了桑拿，理由是长寿相关好处和强迫自己 20 分钟不看手机冥想；约 8000 美元，是他最大的一笔个人消费。随后一条回复称犹豫了 2 个月，被 @alexwestco 一句「直接买吧」说动。非 AI 内容，仅记录。",
+   "url": "https://x.com/marclou/status/2127730188205306164",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-01",
+     "url": "https://x.com/marclou/status/2127730188205306164"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-01",
+     "url": "https://bsky.app/profile/marclou.bsky.social/post/3n3m65rhac52e"
+    }
+   ]
+  }
+ ]
+}
