@@ -1,0 +1,88 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-02",
+ "status": "已检查 X、Reddit、Hacker News、GitHub、Product Hunt（hunted.space 实时榜）、YouTube，均读到数据；窗口为北京时间 12-01 07:13–12-02 07:13，热度为 12-02 07:14–07:22 采集的累计值。收录 3 条新闻、1 条补看；无合格的独立产品实测。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Requesty 30 天数据：Claude 默认 5 分钟缓存过期，编码 Agent 账单 23.1% 花在重建缓存（作者自报）",
+   "summary": "模型网关 Requesty 12-01 发文，统计 2026-10-24 至 11-22 经其网关的编码 Agent 流量：停顿后缓存过期、重建缓存占 Claude 账单 23.1%，GPT 为 9.3%，差距主要出在 5–30 分钟的停顿（15.2% vs 0.8%）。文中称最有效的做法是空闲 4.5 分钟时用 max_tokens:0 重发上一请求为缓存「保温」，净省约 8–9%；会话中途把热缓存切到 1 小时 TTL 反而整段按 2 倍价格重写。限定：比例来自 Requesty 自家流量，未见独立复核；Claude 缓存默认 5 分钟、5 分钟写入 1.25 倍、1 小时写入 2 倍已对照 Anthropic 文档核实，GPT 30 分钟下限未核 OpenAI 文档。热度（累计）：HN 308 分 / 134 评。",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Daniel Van den Berghe（Requesty）",
+     "platform": "Requesty 博客",
+     "published": "2026-12-01",
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    },
+    {
+     "author": "Anthropic",
+     "platform": "Claude 开发者文档",
+     "published": "",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+    }
+   ]
+  },
+  {
+   "title": "亚马逊发布开放权重模型 Ergo：1.1T 参数 MoE，Bedrock 定价每百万 token 输入 $1/输出 $3",
+   "summary": "亚马逊 12-01 发布 Ergo，面向编程和 Agent 任务；混合专家（MoE）架构，总参数 1.1T、每 token 激活 55B，上下文 1M、最多输出 128K。Amazon Bedrock 价格为每百万 token 输入 $1、缓存输入 $0.03、输出 $3，官方称 400+ token/秒、零数据留存；权重按免费的 Amazon Ergo Open-Weights License 提供，可商用但须遵守使用政策；官方称可接入 Claude Code、Codex、OpenCode 和 Kiro。限定：「美国开放权重模型 7 项编码基准第一」以官方自测为主（部分数据标注取自第三方榜单）；同表 DeepSWE 上 Kimi K3.1 Pro 77.9 高于 Ergo 74.2。热度（累计）：HN 767 分 / 330 评，r/LocalLLaMA 377 分。",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Amazon Frontier Model Research",
+     "platform": "About Amazon",
+     "published": "2026-12-01",
+     "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+     "author": "AWS (@awscloud)",
+     "platform": "X",
+     "published": "2026-12-01",
+     "url": "https://x.com/awscloud/status/2127853202699661765"
+    }
+   ]
+  },
+  {
+   "title": "Hetzner 推理 API 上线：欧洲机房、零数据留存，兼容 OpenAI/Anthropic 接口",
+   "summary": "Hetzner 12-01 宣布 Inference API 上线，提供 GLM 5.3、GLM 5.3 Flash、Kolibri 1 和嵌入模型 BGE M3，称零数据留存、模型只在自家欧洲机房运行，接口兼容 OpenAI 和 Anthropic 格式。官网价格（不含增值税，每百万 token 输入/输出）：GLM 5.3 €0.63/€2.52，GLM 5.3 Flash €0.10/€0.40，Kolibri 1 €0.07/€0.28，BGE M3 €0.01；支持提示缓存和自设用量上限。限定：价格为 12-02 采集时官网显示，税费按地区另计；模型质量和稳定性未见独立测试。热度（累计）：官方帖 1,003 赞 / 66 转，HN 526 分 / 174 评。",
+   "url": "https://www.hetzner.com/ai/inference-api/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Hetzner",
+     "platform": "官网",
+     "published": "",
+     "url": "https://www.hetzner.com/ai/inference-api/"
+    },
+    {
+     "author": "Hetzner (@Hetzner_Online)",
+     "platform": "X",
+     "published": "2026-12-01",
+     "url": "https://x.com/Hetzner_Online/status/2127681673684975730"
+    }
+   ]
+  },
+  {
+   "title": "🔁 补看：Cursor 改名 Grok Build、桌面端重写；12-07 起 @Cursor 标签改用 @Build",
+   "summary": "@build 于北京时间 12-01 02:30 宣布 Cursor 改名 Grok Build 并重写，称快 3–10 倍、内存更省。官方文章称 IDE、Agent 会话和第三方模型照旧可用，新 Agents Window 开放公测，终端版 Grok Build TUI 可用 /import-claude 导入 Claude Code 设置；12-07 起在 Slack、GitHub、Linear、Jira 等处需用 @Build 代替 @Cursor。补看理由：发布略早于本期 24 小时窗口，但窗口内仍在热议，且 12-07 有标签切换截止点。限定：「快 3–10 倍」为官方自报，未见独立测速。热度（累计）：@build 原帖 36,483 赞 / 3,385 转，r/cursor 相关帖 521 分 / 221 评。",
+   "url": "https://grok.com/news/cursor-is-now-grok-build",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Grok Build",
+     "platform": "官方新闻页",
+     "published": "2026-11-30",
+     "url": "https://grok.com/news/cursor-is-now-grok-build"
+    },
+    {
+     "author": "Grok Build (@build)",
+     "platform": "X",
+     "published": "2026-11-30",
+     "url": "https://x.com/build/status/2127470300136964424"
+    }
+   ]
+  }
+ ]
+}
