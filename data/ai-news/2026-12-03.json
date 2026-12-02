@@ -1,0 +1,82 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-03",
+ "status": "已检查 X、Reddit、Hacker News、GitHub、Product Hunt（hunted.space 实时榜）、YouTube，均读到数据；窗口为北京时间 12-02 07:15–12-03 07:15，热度为 12-03 07:16–07:28 采集的累计值。收录 4 条新闻；无合格的独立产品实测。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "OpenAI：ChatGPT 主动助理 dots 开放给全球 Plus 用户，并扩展到欧盟、英国、瑞士",
+   "summary": "OpenAI 12-02 宣布 dots（可在对话之间持续工作的主动助理）面向全球 ChatGPT Plus 开放，并把各套餐的可用范围扩展到欧洲经济区、英国和瑞士；Plus、Pro、Business 可用，Enterprise 默认开启。同日新增 Activity 视图（查看 dot 正在做和已做的事），经用户批准可用 1Password 或 ChatGPT 密码管理器登录网站；美国 Plus/Pro 用户可用 ChatGPT Wallet 让 dot 代为结账（每笔需用户批准）。限定：发布说明写「支持的地区」、18 岁以上，未列具体国家；实际效果未见独立测评。热度（累计）：@OpenAI 原帖 13,312 赞 / 1,108 转，官方 YouTube 视频 63,141 播放。",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI",
+     "platform": "官方博客",
+     "published": "2026-12-02",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+     "author": "OpenAI",
+     "platform": "ChatGPT 发布说明",
+     "published": "2026-12-02",
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    }
+   ]
+  },
+  {
+   "title": "Google：Gemini「Tasks」后台任务免费开放到 190 个国家和地区，欧洲暂不可用",
+   "summary": "@GeminiApp 12-02 宣布 Tasks（让 Gemini 按指令在后台完成多步任务）免费扩展到 190 个国家和地区。Google 帮助中心写明：欧洲经济区、尼日利亚、瑞士、英国暂不可用；需 18 岁以上、个人 Google 账号并开启历史记录；最多同时运行 15 个任务；无订阅或 Google AI Plus 用户最多 10 个活跃定时，定时每天最多运行一次（Pro/Ultra 为 50 个且可精确到时刻）。限定：「此前 11 月只在 6 国免费」来自 9to5Google 报道，未读到 Google 原公告；「数亿用户」为官方自报。热度（累计）：@GeminiApp 原帖 1,549 赞 / 108 转。",
+   "url": "https://x.com/GeminiApp/status/2128202754875441383",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Google Gemini (@GeminiApp)",
+     "platform": "X",
+     "published": "2026-12-02",
+     "url": "https://x.com/GeminiApp/status/2128202754875441383"
+    },
+    {
+     "author": "Google",
+     "platform": "Gemini 帮助中心",
+     "published": "",
+     "url": "https://support.google.com/gemini/answer/17094507?hl=en"
+    }
+   ]
+  },
+  {
+   "title": "Google 发布实时语音模型 Gemini 4 Live 与 Gemini 4 Live Translate，已上 AI Studio",
+   "summary": "Google 12-02 发布 Gemini 4 Live：首段语音延迟降到 0.39 秒（官方称比 Gemini 3.8 Live 快 3 倍多），可调思考档位，在 Tau-Voice v2（语音客服类 Agent 任务测试）上 79.6%（上代 65.1%）；Gemini 4 Live Translate 支持 70 多种语言，起始翻译延迟从 3 秒多降到 2 秒以内。开发者可在 Google AI Studio 和 Gemini Live API 使用 2,000 多种预设音色和自定义声音复刻；Gemini 4 Live 已上 Gemini 应用，Live Translate 正在上 Google 翻译和 Meet。限定：多数指标为 Google 自测；Artificial Analysis 独立测得 Tau-Voice 2.0 同为 79.6%（其榜单第 5），首音时间第 2。热度（累计）：@GoogleDeepMind 原帖 3,288 赞 / 275 转。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Google（Gemini Audio 团队）",
+     "platform": "Google 官方博客",
+     "published": "2026-12-02",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+     "author": "Artificial Analysis",
+     "platform": "X",
+     "published": "2026-12-02",
+     "url": "https://x.com/ArtificialAnlys/status/2128177998482588033"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 称内部 Claude 模型给出「不变子空间问题」反例，附 Lean 4 形式化证明（待独立审阅）",
+   "summary": "Anthropic 在 GitHub 仓库 anthropics/formal-math 新增 isp-hilbert-spaces 项目（北京时间 12-03 02:08 提交）：论文署名 Claude，构造了 ℓ² 上一个只有 {0} 和全空间两个闭不变子空间的有界算子，即对可分复希尔伯特空间上的不变子空间问题给出否定答案。README 称结果由内部 Claude 研究模型发现，论文和 Lean 4（机器证明语言）形式化也由其写成，Anthropic 研究员已阅读并确认论证。限定：README 写明 Lean 只检查证明，陈述是否与论文一致需人工核对；采集时未见独立数学家公开确认。热度（累计）：r/ClaudeAI 652 分 / 277 评，仓库 1.7k 星。",
+   "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
+    }
+   ]
+  }
+ ]
+}
