@@ -1,0 +1,103 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-03",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道；GitHub Trending 与上期相同（数据未更新）；产品、AI 和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "NSA：国家安全系统须立即加速迁移到后量子密码",
+   "summary": "美国国家安全局（NSA）2026-12-02 公告，要求国家安全系统的所有者、运营方和供应商立即加速迁移到后量子密码（PQC），优先落实 CNSA 2.0；公告称「Frontier SI companies」已向美国政府负责任地披露了影响部分现用密码系统安全的近期发现，并指出固件签名、硬件信任根难以后期更换。具体发现内容和涉及的算法未公开。",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "National Security Agency",
+     "platform": "nsa.gov",
+     "published": "2026-12-02",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+     "author": "Filippo Valsorda",
+     "platform": "个人博客",
+     "published": "",
+     "url": "https://words.filippo.io/nsa-advisory/"
+    }
+   ]
+  },
+  {
+   "title": "伯克希尔·哈撒韦：巴菲特 12 月 1 日去世，终年 96 岁",
+   "summary": "伯克希尔 2026-12-01（奥马哈时间）新闻稿称，荣誉董事长沃伦·巴菲特当天安详离世，享年 96 岁；董事长霍华德·巴菲特发表声明，公司将在下届股东大会上纪念他，并附 CEO 格雷格·阿贝尔的悼文。",
+   "url": "https://www.berkshirehathaway.com/dec0126.pdf",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Berkshire Hathaway",
+     "platform": "官方新闻稿",
+     "published": "2026-12-01",
+     "url": "https://www.berkshirehathaway.com/dec0126.pdf"
+    }
+   ]
+  },
+  {
+   "title": "转述：黄仁勋闭门问询超 11 小时，众议员称其已承认部分英伟达芯片流入中国",
+   "summary": "据 NBC，黄仁勋 2026-12-01 在众议院两委员会闭门问询超 11 小时，外交委员会主席 Mast 称最常听到「不记得」「不知道」，认为存在「故意视而不见」；英伟达总法律顾问 Teter 周三受询，黄仁勋周四将在参院银行委员会公开作证。据 TechSpot 引众议员 Meeks，黄仁勋「现在同意部分英伟达芯片已被转运到中国」。问询记录未公开，Bloomberg 原文未读。",
+   "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "NBC News",
+     "platform": "NBC News",
+     "published": "2026-12-01",
+     "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+    },
+    {
+     "author": "TechSpot",
+     "platform": "TechSpot",
+     "published": "2026-12-02",
+     "url": "https://www.techspot.com/news/114792-jensen-huang-finally-admits-nvidia-chips-smuggled-china.html"
+    }
+   ],
+   "new_since": "相比 12-02 期（黄仁勋书面陈述）新增：问询时长、议员对回答的评价、Meeks 称黄仁勋承认部分芯片被转运到中国、后续 Teter 受询与参院公开听证安排。",
+   "prior": [
+    {
+     "title": "12-02 黄仁勋书面陈述 PDF",
+     "url": "https://thehill.com/wp-content/uploads/sites/2/2026/12/2026.12.01-Statement-of-Jensen-Huang.pdf"
+    }
+   ]
+  },
+  {
+   "title": "据 NBC 报道：美国首例新生儿死于先天性麻疹",
+   "summary": "据 NBC，威斯康星州卫生部门 2026-12-01（美东）称一名新生儿死于先天性麻疹（母亲临产前两周内感染并传给婴儿），这是 2025 年初西得州疫情以来美国首例；今年另有 6 名儿童死于麻疹相关原因，CDC 尚未就孕妇感染发布全国警示。州卫生部门原始通报未读。",
+   "url": "https://www.nbcnews.com/health/health-news/wisconsin-congenital-measles-baby-death-pregnant-mother-rcna612255",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "NBC News",
+     "platform": "NBC News",
+     "published": "2026-12-01",
+     "url": "https://www.nbcnews.com/health/health-news/wisconsin-congenital-measles-baby-death-pregnant-mother-rcna612255"
+    }
+   ]
+  },
+  {
+   "title": "原湖南省委书记沈晓明接受中央纪委国家监委审查调查",
+   "summary": "中央纪委国家监委网站 2026-12-02 通报，十四届全国人大社会建设委员会副主任委员沈晓明涉嫌严重违纪违法，正接受纪律审查和监察调查。据中新网，他曾任上海副市长、教育部副部长、海南省委书记、湖南省委书记，2026 年 11 月任现职。",
+   "url": "https://www.news.cn/politics/20261202/3cc2039f69094d109a09d5421f47b418/c.html",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "新华网（来源：中央纪委国家监委网站）",
+     "platform": "新华网",
+     "published": "2026-12-02",
+     "url": "https://www.news.cn/politics/20261202/3cc2039f69094d109a09d5421f47b418/c.html"
+    },
+    {
+     "author": "中国新闻网",
+     "platform": "中新网",
+     "published": "2026-12-02",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741636.shtml"
+    }
+   ]
+  }
+ ]
+}
