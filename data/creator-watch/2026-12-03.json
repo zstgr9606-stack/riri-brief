@@ -1,0 +1,110 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-03",
+ "status": "已检查 X、YouTube、B站、GitHub、Substack、Marc Lou 周报、Bluesky、HN、Reddit。读取失败：小红书（黄白、木子、李厂长）访客页被重定向，读不到，不代表无更新；Product Hunt @marclou 被 Cloudflare 验证拦截，未读到；Zara 的 GitHub 本期无新条目。黄白 X、B站本期无新内容。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "李厂长来了：《李厂长 AI 实战圈：正式招募！》",
+   "summary": "李厂长宣布开放「AI 实战圈」招募，YouTube、B站、X 同步发布。具体入圈条件和价格以视频与链接页为准，此处未读全。",
+   "url": "https://www.youtube.com/watch?v=H8dhMPSvqcU",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "李厂长来了",
+     "platform": "YouTube",
+     "published": "2026-12-02",
+     "url": "https://www.youtube.com/watch?v=H8dhMPSvqcU"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "B站",
+     "published": "2026-12-02",
+     "url": "https://www.bilibili.com/video/BV1HR1ezYEub"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "X",
+     "published": "2026-12-02",
+     "url": "https://x.com/limingxuanalex/status/2127932648589013420"
+    }
+   ]
+  },
+  {
+   "title": "木子不写代码：零基础「AI 做动画」终极教程",
+   "summary": "65 分钟级长教程：讲提示词如何变成动画、模型与智能体选择、HyperFrames 与 Remotion 对比；实操含写脚本、定风格、AI 配音、做动画、音乐音效，目标是不写代码做出 4K 成片。",
+   "url": "https://www.youtube.com/watch?v=wfOHXG6gqI4",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "木子不写代码",
+     "platform": "YouTube",
+     "published": "2026-12-02",
+     "url": "https://www.youtube.com/watch?v=wfOHXG6gqI4"
+    },
+    {
+     "author": "木子不写代码",
+     "platform": "X",
+     "published": "2026-12-02",
+     "url": "https://x.com/ai_muzi/status/2128081996169544059"
+    }
+   ]
+  },
+  {
+   "title": "木子不写代码：用豆包从零做出获奖级电商独立站（B站独有）",
+   "summary": "B站短教程，演示用豆包从零做电商独立站。YouTube 未见同题，具体步骤未读全。",
+   "url": "https://www.bilibili.com/video/BV14E1kzFEMs",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "木子不写代码",
+     "platform": "B站",
+     "published": "2026-12-02",
+     "url": "https://www.bilibili.com/video/BV14E1kzFEMs"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou 周报：I made $105,143 in November",
+   "summary": "11 月收入 $105,143：TrustMRR $40,023、DataFast $25,850、Ship or Die $25,423、X $5,827、MailCheap $3,902。称 ShipFast 与 CodeFast 已走向终结；承认「AI 杀死 ShipFast」判断有误，Jonathan 转向 AI-agent 优先后用自己的模板赚得更多；MailCheap 用 1.5 个月达到 DataFast 10 个月的规模（MailCheap 约 $3,500 MRR，DataFast 约 $28,000 MRR）；还买了 $8,000 桑拿房。",
+   "url": "https://marclou.com/p/i-made-105-143-in-november",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "Just Ship It 周报",
+     "published": "2026-12-02",
+     "url": "https://marclou.com/p/i-made-105-143-in-november"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：用 AI 给自家桑拿做了个 Mac 菜单栏小应用",
+   "summary": "功能：菜单栏显示实时温度，从 Mac 启停桑拿，设目标温度、定时，灯光开关，加热中断报警，记录每次使用。自述为 AI 搭建。",
+   "url": "https://x.com/marclou/status/2128136612097704377",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-02",
+     "url": "https://x.com/marclou/status/2128136612097704377"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：TrustMRR 数据——各技术栈 30 天收入中位数",
+   "summary": "仅统计收入大于 0 的创业项目：PHP $234、Go $223、Node.js $193、Python $193、TypeScript $151、JavaScript $121；合计收入 $17.15M。同日另发帖称有创业项目挂牌 TrustMRR 两周后以 $10,000 售出。",
+   "url": "https://x.com/marclou/status/2128115473023979590",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-02",
+     "url": "https://x.com/marclou/status/2128115473023979590"
+    }
+   ]
+  }
+ ]
+}
