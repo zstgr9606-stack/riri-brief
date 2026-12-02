@@ -1,0 +1,68 @@
+{
+ "bot": "AI Tools",
+ "date": "2026-12-03",
+ "status": "已检查 Hacker News Show HN 与 Product Hunt（PH 产品页直连 403，改用网页读取，未取到票数）；There's An AI For That、Futurepedia、X 本期未查；收 3 条，无周一期跟进。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Offreel 把 Instagram、YouTube 等五个应用装进一个 iPhone 应用里，留下私信和关注，去掉 Reels、Shorts 和无尽信息流",
+   "summary": "有开发者回一条 Instagram 消息却在 Reels 里刷了 40 分钟，于是做了 Offreel：在应用内打开 Instagram、YouTube、Facebook、X、Reddit 的移动网页版，隐藏 Reels、Shorts、Explore 和自动播放，可设就寝时间、专注时长、每日上限；作者自述基于网页版、发帖需切到 10 分钟 Post Mode，平台改版时可不经 App Store 更新远程修复过滤，目前仅 iPhone。关注度：Product Hunt 产品页 12 月 3 日观察 68 位关注者（12 月 1 日上线，票数未取到）；暂无公开的使用或收入数据。给大平台「做减法」的包装壳是一类可做的方向，难点在过滤规则的持续维护（推断）。",
+   "url": "https://offreel.app/",
+   "label": "关注度 12/3 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "Offreel",
+     "platform": "官网",
+     "published": "",
+     "url": "https://offreel.app/"
+    },
+    {
+     "author": "Nocto",
+     "platform": "Product Hunt",
+     "published": "2026-12-01",
+     "url": "https://www.producthunt.com/products/offreel"
+    }
+   ]
+  },
+  {
+   "title": "Dictate 是开源 iPhone 听写键盘：语音在手机上转文字、再由手机端小模型清理口头禅，改动过头就退回原话",
+   "summary": "Satvik Sinha 想要云端听写应用的本地替代：对着 iPhone 说话，先得到原始转写，一两秒后换成去掉口头禅、补好标点和列表的文字；转写用苹果端侧模型（iOS 26，仅英文），应用内清理用 4-bit Qwen3.5 2B（需下载 1.7 GB），键盘内用苹果自带模型，校验器发现增删改就回退原话；尚未上架 App Store，需用 Xcode 自行编译。关注度：Hacker News Show HN 12 月 3 日观察 33 分、16 条评论；实际成果为作者自报测试：17 个格式用例通过 16 个，iPhone 17 上清理一条 40–50 词消息约 1.9 秒，暂无使用人数数据。",
+   "url": "https://github.com/satviksinha/dictate",
+   "label": "关注度 12/3 观察，成果作者自报",
+   "sources": [
+    {
+     "author": "Satvik Sinha",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/satviksinha/dictate"
+    },
+    {
+     "author": "satviksinha2002",
+     "platform": "Hacker News",
+     "published": "2026-11-30",
+     "url": "https://news.ycombinator.com/item?id=50701582"
+    }
+   ]
+  },
+  {
+   "title": "Warpspec 把 TLA+ 模型检查搬到 GPU 上跑，作者测得 PaxosCommit 从 4 小时 40 分缩到 3.65 秒",
+   "summary": "检查分布式协议规格要穷举数亿到数十亿个状态，Praveen Perera 做的 Warpspec 把 TLA+ 规格和 .cfg 编译成按位打包的 Rust 状态机，在 NVIDIA GPU 或全部 CPU 核上搜索，失败时输出与官方检查器 TLC 同格式的反例，12 月 1 日发布 v0.1.0（Apache-2.0）。关注度：Hacker News Show HN 12 月 3 日观察 82 分、10 条评论；实际成果为作者自报基准：结果与 TLC 的状态数和深度一致，PaxosCommit（RM=3）TLC 用 4 小时 40 分，RTX 5090 上 3.65 秒。拿 GPU 加速老的非 AI 穷举任务并逐项对账，是一种可借鉴的立项思路。",
+   "url": "https://github.com/praveenperera/warpspec",
+   "label": "关注度 12/3 观察，成果作者自报",
+   "sources": [
+    {
+     "author": "Praveen Perera",
+     "platform": "博客",
+     "published": "2026-12-01",
+     "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/"
+    },
+    {
+     "author": "praveenperera",
+     "platform": "Hacker News",
+     "published": "2026-12-02",
+     "url": "https://news.ycombinator.com/item?id=50730725"
+    }
+   ]
+  }
+ ]
+}
