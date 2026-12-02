@@ -1,0 +1,48 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-03",
+ "status": "已检查 8 个 Reddit 生活版块、HN、X 和 YouTube 今日上传搜索；Reddit 官方接口 403、RSS 404/429，已改用 arctic-shift（部分请求 422 超时，重试后成功）；HN、X、YouTube 无合格生活技巧帖；按新鲜度门槛收 2 条。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "苹果「遗产联系人」：不设的话家人可能拿不到你 iCloud 里的照片；设了也拿不到钥匙串里的密码",
+   "summary": "r/LifeProTips 高赞帖提醒：家人通常进不去逝者的手机和账户，iPhone 可在「设置 > 你的名字 > 登录与安全 > 遗产联系人」添加，对方凭访问密钥和死亡证明申请数据。Apple 官方支持页说明：可访问照片、信息、备忘录、文件、设备备份等，但 iCloud 钥匙串中的密码、通行密钥、付款信息以及购买的影音和订阅无法访问；需 iOS 15.2 / macOS 12.1 及以上，文件要求因国家或地区而异。评论中有人称 Bitwarden 可设置若干天未登录后由指定人获得访问权（网友经验，未核对）。",
+   "url": "https://www.reddit.com/r/LifeProTips/comments/1yar8p7/lpt_set_up_a_legacy_contact_on_your_phone_now_or/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "r/LifeProTips 楼主及评论",
+     "platform": "Reddit",
+     "published": "2026-12-02",
+     "url": "https://www.reddit.com/r/LifeProTips/comments/1yar8p7/lpt_set_up_a_legacy_contact_on_your_phone_now_or/"
+    },
+    {
+     "author": "Apple",
+     "platform": "Apple 支持",
+     "published": "2026-09-14",
+     "url": "https://support.apple.com/zh-cn/102631"
+    }
+   ]
+  },
+  {
+   "title": "鞋后跟往上滑磨脚：跑鞋最上面那个多出来的鞋眼，是用来系「跑者扣」锁住后跟的",
+   "summary": "r/LifeProTips 楼主称后跟滑动多年，在专业鞋店量出「后跟宽度」为双窄，换窄后跟鞋后明显改善；评论里有人说用最上面很少人用的鞋眼系跑者扣（heel lock）基本解决了起泡，楼主和另一位评论者则说这招只减轻一点（网友经验）。ASICS 官方博客给出的系法：系到倒数第二个鞋眼后，每根鞋带穿进同侧最上面的鞋眼形成小圈，再交叉穿过对侧小圈后拉紧打结。鞋本身明显偏大时这招作用有限。",
+   "url": "https://www.reddit.com/r/LifeProTips/comments/1yb1nhx/lpt_if_your_shoes_regularly_slide_up_and_down/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/LifeProTips 楼主及评论",
+     "platform": "Reddit",
+     "published": "2026-12-02",
+     "url": "https://www.reddit.com/r/LifeProTips/comments/1yb1nhx/lpt_if_your_shoes_regularly_slide_up_and_down/"
+    },
+    {
+     "author": "ASICS",
+     "platform": "ASICS 官方博客",
+     "published": "2021-03-18",
+     "url": "https://www.asics.com/us/en-us/blog/how-to-tie-your-laces/"
+    }
+   ]
+  }
+ ]
+}
