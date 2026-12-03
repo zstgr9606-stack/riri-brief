@@ -1,0 +1,76 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-04",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道；GitHub Trending 与上期相同（数据未更新）；国内榜单前列多为窗口外旧闻或娱乐；产品、AI 和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "据 DW 报道：黄仁勋参院公开作证，认为部分英伟达芯片经供应链「泄漏」流入中国",
+   "summary": "据 DW（综合路透、美联社、法新社），黄仁勋 2026-12-03（美东）在美国参院银行委员会公开听证中说「遗憾的是，我确实认为有装着我们芯片的电脑被走私」，称供应链中「存在泄漏源」；同时称不认为 Megaspeed（新加坡算力公司）在规避出口管制，并说他离任 CEO 期间特朗普与他联系过两次。听证视频与文字记录未读。",
+   "url": "https://www.dw.com/en/nvidias-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "DW",
+     "platform": "dw.com",
+     "published": "2026-12-03",
+     "url": "https://www.dw.com/en/nvidias-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631"
+    }
+   ],
+   "new_since": "相比 12-03 期（众议院闭门问询后的议员转述）：黄仁勋本人在参院公开听证中表态认为有含英伟达芯片的电脑被走私，并称供应链存在泄漏源。",
+   "prior": [
+    {
+     "title": "12-03 黄仁勋闭门问询超 11 小时（NBC 转述）",
+     "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+    }
+   ]
+  },
+  {
+   "title": "亚马逊、Anthropic、苹果等八家科技公司联合声明：支持加速迁移后量子密码",
+   "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文发布联合声明，「强烈支持」美国政府要求尽快迁移到 NIST 后量子密码（PQC）标准的指引，并表示将协助各机构和政府落实。Cloudflare 2026-12-03 另发文称 2027 年全部产品和内部基础设施完成后量子化，并将要求关键供应商使用 PQC。NSA 所说的「近期发现」具体内容仍未公开。",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI 等八家公司",
+     "platform": "openai.com",
+     "published": "2026-12-02",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+    },
+    {
+     "author": "Cloudflare",
+     "platform": "官方博客",
+     "published": "2026-12-03",
+     "url": "https://blog.cloudflare.com/project-quantum-leap/"
+    }
+   ],
+   "new_since": "相比 12-03 期（NSA 公告）：八家科技公司发布联合声明支持迁移；Cloudflare 公布 2027 年全面后量子化时间表。",
+   "prior": [
+    {
+     "title": "12-03 NSA 要求国家安全系统立即加速迁移后量子密码",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    }
+   ]
+  },
+  {
+   "title": "丹麦与法国签署核威慑合作框架",
+   "summary": "丹麦首相府与爱丽舍宫 2026-12-03 发布联合声明，马克龙与弗雷泽里克森商定核威慑合作框架，深化「前沿威慑」战略对话并开展两军新的具体合作；声明称合作在丹麦现行核武器政策框架内，是对北约核使命的补充。声明未包含法国对丹麦的明确核报复承诺。",
+   "url": "https://stm.dk/statsministeriet/publikationer/faelleserklaering-om-dansk-fransk-samarbejde-om-nuklear-afskraekkelse/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "丹麦首相府",
+     "platform": "stm.dk",
+     "published": "2026-12-03",
+     "url": "https://stm.dk/statsministeriet/publikationer/faelleserklaering-om-dansk-fransk-samarbejde-om-nuklear-afskraekkelse/"
+    },
+    {
+     "author": "Élysée",
+     "platform": "elysee.fr",
+     "published": "2026-12-03",
+     "url": "https://www.elysee.fr/emmanuel-macron/2026/12/03/declaration-conjointe-sur-le-renforcement-de-la-cooperation-franco-danoise-en-matiere-de-dissuasion-avancee"
+    }
+   ]
+  }
+ ]
+}
