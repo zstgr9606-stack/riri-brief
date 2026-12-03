@@ -1,0 +1,94 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-04",
+ "status": "已检查 X、Reddit、Hacker News、GitHub、Product Hunt（hunted.space 实时榜）、YouTube，均读到数据（YouTube 通过官方频道 RSS 和搜索结果页读取，yt-dlp 被要求登录）；窗口为北京时间 12-03 07:15–12-04 07:15，热度为 12-04 07:20–07:28 采集的累计值。收录 3 条新闻和 1 条补看；无合格的独立产品实测。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "OpenAI 与 SpaceX 达成新协议：OpenAI 模型留在 Grok Build（原 Cursor），GPT-6 家族（Astra、Sol 6.2）可选",
+   "summary": "@OpenAI 12-02（美国时间）称与 SpaceX 达成新协议，把包括 Astra 在内的 OpenAI 模型带到 Build（原 Cursor），并称这让其模型能继续留在开发者日常使用的工具里；@build 同时称整个 GPT 6 家族（Astra、Sol 6.2）现可在 Grok Build 使用，并承诺继续支持多家第三方模型。限定：协议条款、额度与计费是否变化均未公开；多条 X 帖转述 Reuters 称 OpenAI 8 月曾计划 11-12 起切断 Cursor，Reuters 原文未读。热度（累计）：@OpenAI 原帖 23,200 赞 / 1,449 转，@build 原帖 9,425 赞 / 656 转。",
+   "url": "https://x.com/OpenAI/status/2128275305320399293",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI (@OpenAI)",
+     "platform": "X",
+     "published": "2026-12-02",
+     "url": "https://x.com/OpenAI/status/2128275305320399293"
+    },
+    {
+     "author": "Grok Build (@build)",
+     "platform": "X",
+     "published": "2026-12-02",
+     "url": "https://x.com/build/status/2128274521883054094"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-02 补看：Cursor 改名 Grok Build",
+     "url": "https://grok.com/news/cursor-is-now-grok-build"
+    }
+   ]
+  },
+  {
+   "title": "Black Forest Labs 发布 FLUX 3.1 Image：1MP 图约 3 秒，API 每张 $0.015 起，新增蒙版局部编辑",
+   "summary": "Black Forest Labs 12-03 发布 FLUX 3.1 Image：生成 1MP 图约 3 秒、16MP 不到 15 秒；新增蒙版局部编辑（只改涂抹区域），可用 hex 色号或框选位置指定修改；Fast 模式每张 $0.015、Quality 模式每张 $0.030（按 1MP 计，含输入图）。Artificial Analysis（独立模型评测机构）称其在自家文生图榜（AA-Image-T2I v2.1）第 7、图像编辑榜第 8，均比 FLUX 3 升 14 位，价格最多降 69%，排名仍在 OpenAI 与微软 AI 的模型之后。限定：「全球最快」「质量超过 Nano Banana 2.1」为官方自报；AA 排名为盲测偏好排名，不验证速度。热度（累计）：AA 帖 121 赞 / 14 转，r/StableDiffusion 58 分 / 74 评。",
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Black Forest Labs",
+     "platform": "官方博客",
+     "published": "2026-12-03",
+     "url": "https://bfl.ai/blog/flux-3-1"
+    },
+    {
+     "author": "Artificial Analysis",
+     "platform": "X",
+     "published": "2026-12-03",
+     "url": "https://x.com/ArtificialAnlys/status/2128584872960888950"
+    }
+   ]
+  },
+  {
+   "title": "MiniMax 发布 M4：2.74T 参数 MoE、1M 上下文，API 已上线，权重「即将发布」",
+   "summary": "MiniMax 12-03 发布 M4：总参数 2.74T、每 token 激活 66B、1M 上下文，称新架构降低对 HBM（高带宽显存）的依赖、推理时的 KV 缓存可卸载到 SSD。GitHub README 写明「权重即将发布」，目前尚不能下载。OpenRouter 已上架，标价输入 $0.80、输出 $3.10（每百万 token）。限定：基准成绩为官方技术报告自报；X 上与 Opus 5.5、Gemini 4 Neon 的对比多来自提前获得内测资格的账号，不是独立评测。热度（累计）：@MiniMax_AI 原帖 7,356 赞 / 725 转，HN 369 分 / 133 评，r/LocalLLaMA 207 分 / 53 评。",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "MiniMax",
+     "platform": "GitHub",
+     "published": "2026-12-03",
+     "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+     "author": "MiniMax (@MiniMax_AI)",
+     "platform": "X",
+     "published": "2026-12-03",
+     "url": "https://x.com/MiniMax_AI/status/2128508504067436763"
+    }
+   ]
+  },
+  {
+   "title": "补看：Claude 上 Apple Watch，可在手腕上直接语音对话，所有套餐可用",
+   "summary": "@claudeai 12-03 宣布 Claude 上 Apple Watch：可从手腕发起语音对话或接着最近一次对话，所有套餐可用，更新 iPhone 上的 Claude App 即可。官方更新日志把该条日期标为 12-01，早于本期窗口，故列为补看；官方帖 12-03 才正式宣布，讨论集中在当天。限定：使用体验未见独立测评。热度（累计）：@claudeai 原帖 16,028 赞 / 825 转。",
+   "url": "https://x.com/claudeai/status/2128507514912407674",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Claude (@claudeai)",
+     "platform": "X",
+     "published": "2026-12-03",
+     "url": "https://x.com/claudeai/status/2128507514912407674"
+    },
+    {
+     "author": "Anthropic",
+     "platform": "Claude 更新日志",
+     "published": "2026-12-01",
+     "url": "https://support.claude.com/en/articles/12138966-release-notes"
+    }
+   ]
+  }
+ ]
+}
