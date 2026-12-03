@@ -1,0 +1,70 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-04",
+ "status": "已检查 X（5 人）、YouTube RSS（4 个频道）、B站（李厂长、黄白）、小红书（3 人）、GitHub（黄白、Marc Lou）、Zara Substack、Marc Lou 周报/Reddit/Hacker News/Bluesky。读取失败（不等于无更新）：B站木子 13416784（4 个 RSSHub 实例均返回 503/风控 -352）；Zara 的 GitHub atom 返回空内容；Product Hunt @marclou 未读取（我的电脑离线，登录过的浏览器不可用，没有尝试重新登录）。小红书为访客读取，笔记原链被屏蔽，只能链到主页。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "黄白：2 分钟看懂 AI 配音进阶玩法（小红书新视频）",
+   "summary": "黄白在小红书发布短视频《2分钟看懂，AI配音进阶玩法》，主题是 AI 配音的进阶用法；访客读取只能看到标题和日期，具体步骤未读到。B站暂未见同题视频。",
+   "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "小红书",
+     "published": "2026-12-03",
+     "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang：设计品味测试——你该活在哪个设计年代？",
+   "summary": "Zara 在 X 发帖，分享一个她做的小测验，用来判断你的设计品味更适合哪个设计年代，链接指向 zara.small.world/tastequiz。与她 11-24 的 YouTube 视频《How to create tasteful designs with AI》同属设计品味题材。",
+   "url": "https://x.com/zarazhangrui/status/2128364360297005093",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-03",
+     "url": "https://x.com/zarazhangrui/status/2128364360297005093"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：MailCheap.ai 新增一批功能",
+   "summary": "Marc 在 X 称刚给 MailCheap.ai（他的 beehiiv 替代产品）上线：邮件内视频、自动化中的标签与字段操作、多语言注册文案、团队 API Key、自定义共享地址、列表自动清理、未送达原因、GDPR 数据处理协议。另一条帖子称该产品月收入目标 $10K 的进度为 40%。",
+   "url": "https://x.com/marclou/status/2128479119419875580",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-03",
+     "url": "https://x.com/marclou/status/2128479119419875580"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-03",
+     "url": "https://bsky.app/profile/marclou.bsky.social"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：TrustMRR 黑客松进展——第一名已到 $30K 收入",
+   "summary": "Marc 在 X 更新其黑客松：榜首收入已到 $30K，@ErnestoSOFTWARE 超过 @indexsy 升至第二；他观察到前 5 名产品多为 $39–$99+ 的一次性买断。后续补充说明这是收入而非利润，他也没有审核这些产品是否符合参赛资格。",
+   "url": "https://x.com/marclou/status/2128514596285960463",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-03",
+     "url": "https://x.com/marclou/status/2128514596285960463"
+    }
+   ]
+  }
+ ]
+}
