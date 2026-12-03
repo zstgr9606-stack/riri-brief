@@ -1,0 +1,48 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-04",
+ "status": "已检查 8 个 Reddit 生活版块、HN、X 和 YouTube 今日上传搜索；Reddit 官方接口 403、RSS 404/429，已改用 arctic-shift；HN、X、YouTube 无合格生活技巧帖；按新鲜度门槛收 2 条。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "「不锈钢」只是不易留锈斑，不等于不生锈：浴室配件看 304/316 牌号，漂白水留过夜会在 304 水槽上蚀出小坑",
+   "summary": "r/BuyItForLife 讨论浴室不锈钢配件为何多年后表现不同：高赞热评称不锈钢只是锈迹能擦掉不留斑，并非不腐蚀；有人推荐 304、316 并提醒别用漂白水，也有人提醒牌号可能虚标、要先确认是真不锈钢。英国不锈钢协会（BSSA）称耐蚀性大致按 430→304→316 递增（316 加钼，抗氯离子），并报告家用漂白水洒在 304 水槽上未冲净过夜会产生点蚀，立即冲淡可避免。具体商品是否达标未核实。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1ybf0a2/stainless_steel_doesnt_always_mean_equally/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/BuyItForLife 楼主及评论",
+     "platform": "Reddit",
+     "published": "2026-12-03",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1ybf0a2/stainless_steel_doesnt_always_mean_equally/"
+    },
+    {
+     "author": "British Stainless Steel Association",
+     "platform": "BSSA",
+     "published": "",
+     "url": "https://bssa.org.uk/bssa_articles/selection-of-stainless-steels-for-handling-sodium-hypochlorite-naocl/"
+    },
+    {
+     "author": "British Stainless Steel Association",
+     "platform": "BSSA",
+     "published": "",
+     "url": "https://bssa.org.uk/bssa_articles/an-introduction-to-the-corrosion-resistance-of-stainless-steels/"
+    }
+   ]
+  },
+  {
+   "title": "卷饼、三明治做好先用锡纸或烘焙纸包几分钟再吃：热气让饼皮变软、吸进汁水；酥脆的东西别包久",
+   "summary": "r/Cooking 楼主发现同一家塔可店外带（锡纸包着、几分钟后吃）比堂食敞口更好吃，在家包锡纸也复现了。高赞热评称冷的潜艇三明治包烘焙纸几分钟，面包吸进油醋、馅料定型不外漏；另有评论解释锡纸锁住蒸汽让饼皮变软吸收油脂和酱汁，但酥脆食材包久会变软塌。属主观口感经验，未核实。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1ybo56d/wrapping_sandwiches_and_tacos_especially_tacos/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/Cooking 楼主及评论",
+     "platform": "Reddit",
+     "published": "2026-12-03",
+     "url": "https://www.reddit.com/r/Cooking/comments/1ybo56d/wrapping_sandwiches_and_tacos_especially_tacos/"
+    }
+   ]
+  }
+ ]
+}
