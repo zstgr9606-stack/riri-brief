@@ -1,0 +1,77 @@
+{
+ "bot": "Invest",
+ "date": "2026-12-04",
+ "status": "已检查硅谷居士、老雷、脑总、段永平、伯克希尔（窗口 12/03 06:30–12/04 06:30 北京时间）；伯克希尔官网已发布巴菲特去世官方新闻稿；脑总 YouTube 与知识星球无新投资内容，段永平镜像无新回复，雪球与小红书需登录未读，文学城 403 未读到；H&H 13F 无新申报。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "伯克希尔：官方公告巴菲特于 12 月 1 日安详离世，享年 96 岁，将在下届股东大会纪念他",
+   "summary": "伯克希尔·哈撒韦（Berkshire Hathaway，巴菲特执掌近 60 年的控股公司）官网 2026-12-01 新闻稿原文：「Warren E. Buffett, its Chairman Emeritus（荣誉董事长）, passed away peacefully today at the age of 96」。董事会主席 Howard Buffett（巴菲特之子）称：「As my father said in September 2026 at the time he retired as Chairman, the company is in excellent hands.」新闻稿附 CEO 格雷格·阿贝尔（Greg Abel）的悼文《Warren Buffett, The Great American》；公司称将在下届股东大会纪念巴菲特，并开放邮箱 rememberingwarren@brka.com 征集回忆。💬 上期老雷、段永平条目背景中的去世消息当时只读到媒体转述，本期已读到官方原文。",
+   "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Berkshire Hathaway",
+     "platform": "伯克希尔官网",
+     "published": "2026-12-01",
+     "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+    }
+   ],
+   "new_since": "相比上期新增：伯克希尔官网新闻稿原文已可读取（上期采集时官网未见）。"
+  },
+  {
+   "title": "老雷：BTC 当前价下方较大的筹码密集区（市场公允价格）在 30000 美元左右",
+   "summary": "老雷原话：「BTC 當前價下方較大的籌碼密集區（市場公允價格）在 30000 左右」。在回复网友时补充：「40000 附近的籌碼峰太小，不一定撐得住，具體還是要看價格到那附近有沒有出現抵抗，到時候再看」。💬 筹码密集区指历史成交量集中的价位区间，属于他的图形分析方法；他在另一条回复中强调「圖形分析也不是預言工具……重要的是方法，是推演的過程，而不是結論」。",
+   "url": "https://x.com/TheMarketMemo/status/2128517839141355561",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-03",
+     "url": "https://x.com/TheMarketMemo/status/2128517839141355561"
+    },
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-03",
+     "url": "https://x.com/TheMarketMemo/status/2128527837540085783"
+    }
+   ]
+  },
+  {
+   "title": "老雷：不懂前沿技术也没关系，会看图就够了——「做不到先知先覺，至少要做到後知先覺」",
+   "summary": "老雷原话：「我不懂黎曼猜想，也不懂量子加密技術，懂得看圖就夠了。做不到先知先覺，至少要做到後知先覺。」另一条回复中说：「在金融市場，沒有人是預言家……學會看圖，你就會知道市場的方向，跟隨方向即可。」💬 这是他引用他人帖子时的评语，强调跟随价格趋势而非预测。",
+   "url": "https://x.com/TheMarketMemo/status/2128504987680665749",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-03",
+     "url": "https://x.com/TheMarketMemo/status/2128504987680665749"
+    },
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-03",
+     "url": "https://x.com/TheMarketMemo/status/2128511853349540333"
+    }
+   ]
+  },
+  {
+   "title": "硅谷居士：VGT 是更易理解、更纯粹的科技板块 ETF，这是他重仓 VGT 而不碰纳指基金的原因",
+   "summary": "硅谷居士原话：「我认为VGT是更容易理解、更纯粹的科技板块ETF。这也是我重仓VGT而不碰纳指基金的原因。当然，中国的投资者无法购买和VGT完全对应的QDII ETF。对于他们而言，我就推荐纳指ETF，包括159501、159696和513100等。」💬 VGT 为先锋（Vanguard）信息技术板块 ETF；纳指基金跟踪纳斯达克 100 指数，含非科技公司；QDII 为国内投资海外市场的基金。这是他引用网友分析帖时的评语。",
+   "url": "https://x.com/SVScholar/status/2128328881920999886",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "硅谷居士",
+     "platform": "X",
+     "published": "2026-12-03",
+     "url": "https://x.com/SVScholar/status/2128328881920999886"
+    }
+   ]
+  }
+ ]
+}
