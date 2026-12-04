@@ -1,0 +1,54 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-05",
+ "status": "已检查 8 个 Reddit 版块及 HN、X、YouTube；Reddit 官方接口受限，改用 arctic-shift 存档读取；X、HN、YouTube 无合格内容",
+ "corrections": [],
+ "items": [
+  {
+   "title": "T 恤贵不等于耐穿：利兹大学测 47 件，£395 那件排第 28，前十名里 6 件不到 £15",
+   "summary": "利兹大学 LITAC 与 WRAP 测试 47 件英国 T 恤（30°C 洗加烘干 50 次，看起球、褪色、缩水和外观），价格与耐穿度不相关：前十名中 6 件不到 £15，£395 的排第 28，£4 的排第 15。Reddit 热评质疑转帖像 AI 写的总结，也有业内网友指出真丝等面料不耐洗不等于质量差。结论只限这批 T 恤和这套测试。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1yco4en/lab_tests_confirm_price_has_zero_correlation_with/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/BuyItForLife",
+     "published": "2026-12-04",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1yco4en/lab_tests_confirm_price_has_zero_correlation_with/"
+    },
+    {
+     "author": "WRAP",
+     "platform": "官方新闻稿",
+     "published": "2025-07-24",
+     "url": "https://www.wrap.ngo/media-centre/press-releases/price-irrelevant-when-it-comes-durability-your-t-shirt"
+    },
+    {
+     "author": "University of Leeds LITAC",
+     "platform": "大学网站",
+     "published": "2025-07-28",
+     "url": "https://litac.leeds.ac.uk/price-durability-study/"
+    }
+   ]
+  },
+  {
+   "title": "微波炉一开就跳闸、打火：可能只是门锁里的「监控开关」坏了，连带烧断保险丝",
+   "summary": "一位网友的微波炉一开就跳闸并打火，拆开发现门锁里的「监控开关」损坏导致保险丝熔断，换开关和保险丝约 7 美元修好。维修资料显示微波炉门锁有主、副、监控三个开关，并提醒高压电容断电后仍带电，有强烈电击风险。属网友个例，保修期内应报修，不熟悉电器维修的别拆。",
+   "url": "https://www.reddit.com/r/Frugal/comments/1ycvqej/microwave_died_fixed_it_with_about_7_in_parts_and/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/Frugal",
+     "published": "2026-12-05",
+     "url": "https://www.reddit.com/r/Frugal/comments/1ycvqej/microwave_died_fixed_it_with_about_7_in_parts_and/"
+    },
+    {
+     "author": "Encompass",
+     "platform": "维修资料",
+     "published": "",
+     "url": "https://solutions.encompass.com/tip/accessing-and-testing-microwave-door-switches/"
+    }
+   ]
+  }
+ ]
+}
