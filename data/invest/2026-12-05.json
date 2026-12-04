@@ -1,0 +1,90 @@
+{
+ "bot": "Invest",
+ "date": "2026-12-05",
+ "status": "已检查硅谷居士（X、Substack、文学城）、老雷（X、YouTube、Patreon 标题）、脑总（YouTube、知识星球公开页）、段永平（learnduan 镜像、H&H 13F）、伯克希尔（新闻页、EDGAR），共 5 条；知识星球无公开内容，雪球、小红书未直接读取；H&H 与伯克希尔无新申报。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "老雷：AI 现在有两种叙事，市场显然更相信「钱从哪里来」那一种",
+   "summary": "老雷原话：「關於 AI 目前有兩種聲音：第一種：AI 晶片、儲存供不應求，2027 年 AI 總投資額可能是 2026 年的 2.5 倍。另外一種聲音：錢從哪裡來？融資利率越來越高，債務違約風險越來越大。很顯然，目前市場更相信第二類敘事。」「2.5 倍」是他转述的一种市场说法，没有给出处。",
+   "url": "https://x.com/TheMarketMemo/status/2128894223038775347",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-05",
+     "url": "https://x.com/TheMarketMemo/status/2128894223038775347"
+    }
+   ]
+  },
+  {
+   "title": "老雷：SOXX 目前完全空头排列，最小阻力方向向下，图上至少 40% 筹码被套",
+   "summary": "老雷以 SOXX（iShares 半导体 ETF）讲看图方法：以上一个历史最高价为起点，在当前价下方/上方最大的筹码峰各画两条水平线，得到支撑区和阻力区；支撑总能挡住下跌并突破最大阻力位是牛市特征，反之是熊市特征。他说 SOXX 现在 20 日均线 < 60 日 < 120 日（MA 和 EMA 两种都看），「股價運行的最小阻力方向是：向下」；按 VRVP（View Range Volume Profile，可视范围成交量分布）指标，图面时间跨度内「至少 40% 的籌碼被套牢」。这是他的技术分析观点，不是预测保证。",
+   "url": "https://x.com/TheMarketMemo/status/2128920808047489486",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-05",
+     "url": "https://x.com/TheMarketMemo/status/2128920808047489486"
+    }
+   ]
+  },
+  {
+   "title": "硅谷居士：美股改为 23 小时交易影响不大",
+   "summary": "硅谷居士回答朋友提问：美股目前已有盘前盘后交易，从早上 4 点到晚上 8 点（美东）共 16 小时，「新規則加了7個小時而已」，所以「影响不大」；如果非要找区别，是「美国金融市场的自由度和吸引力更高了」。另一帖他调侃说这「肯定利好美国股市」，但股民身体健康可能变差。",
+   "url": "https://x.com/SVScholar/status/2128670134047002666",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "硅谷居士",
+     "platform": "X",
+     "published": "2026-12-04",
+     "url": "https://x.com/SVScholar/status/2128670134047002666"
+    },
+    {
+     "author": "硅谷居士",
+     "platform": "X",
+     "published": "2026-12-04",
+     "url": "https://x.com/SVScholar/status/2128672758527824184"
+    }
+   ]
+  },
+  {
+   "title": "脑总：新冷战是全球化之后阻力最小的方向（据视频标题和简介，视频未看）",
+   "summary": "脑总 MrBrain 新视频《一口气讲透新冷战：为什么它是全球化之后阻力最小的方向》。简介原话：「过去那套全球化走不下去了」，西方国家彼此矛盾不断，局势看似乱局，「本期我尝试用博弈论的方法分析清楚，为什么世界最终会步入阵营对立的冷战结构」。时间轴含地缘经济学、秦晖路线、刘仲敬路线等章节。只读了标题和简介，没看视频或字幕，具体论证未核实。",
+   "url": "https://www.youtube.com/watch?v=shI2ta3t9mg",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "脑总MrBrain",
+     "platform": "YouTube",
+     "published": "2026-12-04",
+     "url": "https://www.youtube.com/watch?v=shI2ta3t9mg"
+    }
+   ]
+  },
+  {
+   "title": "段永平：特斯拉辅助驾驶 V15「太牛了」，「今天第一次用V15，真的很好」（转述，经 learnduan 镜像读到，雪球原帖未直接读取）",
+   "summary": "段永平在雪球转发特斯拉官方帖时评论「V15太牛了！」（转发的帖子是特斯拉自己说的：覆盖 19 个市场、安全性约为人工驾驶的 7 倍、全球付费用户 170 万，这些数字为特斯拉自报），之后又发「今天第一次用V15，真的很好！」。这是个人使用感受，不涉及股票估值。",
+   "url": "https://xueqiu.com/1247347556/419840125",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "段永平",
+     "platform": "雪球（learnduan 镜像）",
+     "published": "2026-12-04",
+     "url": "https://xueqiu.com/1247347556/419840125"
+    },
+    {
+     "author": "段永平",
+     "platform": "雪球（learnduan 镜像）",
+     "published": "2026-12-04",
+     "url": "https://xueqiu.com/1247347556/419794474"
+    }
+   ]
+  }
+ ]
+}
