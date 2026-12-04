@@ -1,0 +1,40 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-05",
+ "status": "已检查 X、Reddit、Hacker News、Product Hunt、YouTube、Indie Hackers；Reddit 官方接口和 RSS 读取失败，改用 arctic-shift 取得数据",
+ "corrections": [],
+ "items": [
+  {
+   "title": "开发者自述：Vertex AI 夜间任务烧掉约 7.6 万加元，Google 早期异常告警晚到 9 小时 42 分，账单未减免并转催收",
+   "summary": "r/googlecloud 用户自述：9-28 夜跑 Gemini 2.5 Flash 批任务，C$36,302 创业赠金耗尽后，C$286 月预算的 50/80/100% 告警均未送达，首封异常告警晚到 9 小时 42 分；现金账单 C$72,496，已付 C$8,600，两个减免工单被拒，账号 11 月被停用并转催收。金额与客服往来均为作者单方说法，Google 未公开回应。Google 文档写明 AI 服务早期异常告警预期延迟 20–40 分钟、项目级异常走次日渠道；Google 10-30 博客称 spend caps（花费上限）转正式版，并承认标准账单需数小时结算。作者称 spend caps 只覆盖 6 个产品，未核对。原帖发于 12-02，12-04 在 Hacker News 走热（541 分/310 评）。",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "sheep1165",
+     "platform": "Reddit",
+     "published": "2026-12-02",
+     "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+    },
+    {
+     "author": "Google Cloud",
+     "platform": "官方文档",
+     "published": "",
+     "url": "https://docs.cloud.google.com/billing/docs/how-to/manage-anomalies"
+    },
+    {
+     "author": "Google Cloud",
+     "platform": "官方博客",
+     "published": "2026-10-30",
+     "url": "https://cloud.google.com/blog/topics/cost-management/google-cloud-spend-caps-now-generally-available"
+    },
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "2026-12-04",
+     "url": "https://news.ycombinator.com/item?id=50760520"
+    }
+   ]
+  }
+ ]
+}
