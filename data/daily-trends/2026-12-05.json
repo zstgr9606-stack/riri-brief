@@ -1,0 +1,76 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-05",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道；国内榜单前列多为娱乐或旧闻；产品、AI 和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "据 BBC 报道：俄罗斯萨罗夫核武研究中心爆炸致 5 人死亡，俄方称发生在非核区域",
+   "summary": "据 BBC，俄罗斯全俄实验物理研究所（VNIIEF，隶属 Rosatom，位于封闭城市萨罗夫，从事核武器研发）2026-12-03 晚发生爆炸，5 人死亡；中心称是常规弹药生产区的「火药装药」自爆，对人和环境没有威胁。BBC 转述 IAEA 称，俄方通报事故发生在涉及非核炸药的实验工作中，属工业安全事件、与外部影响无关；克宫确认有伤亡。萨罗夫为封闭城市，信息仅来自官方，未独立核实。",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "BBC",
+     "platform": "bbc.co.uk",
+     "published": "2026-12-04",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
+    }
+   ]
+  },
+  {
+   "title": "美国司法部：前国家安全顾问博尔顿因保留国防信息被判 6 个月监禁",
+   "summary": "美国司法部 2026-12-04 公布，博尔顿被马里兰联邦法院判处 6 个月监禁、罚款 225 万美元，罪名是 2019 年离开白宫后保留并传输国防信息（违反《间谍法》）。据 CNBC，他 6 月对 18 项指控中的 1 项认罪，按认罪协议放弃联邦养老金和医保，庭上表示道歉。",
+   "url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "美国司法部",
+     "platform": "justice.gov",
+     "published": "2026-12-04",
+     "url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act"
+    },
+    {
+     "author": "CNBC",
+     "platform": "cnbc.com",
+     "published": "2026-12-04",
+     "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
+    }
+   ]
+  },
+  {
+   "title": "Melurna 研究者称：8 家美国银行开户表单未提交就把哈希后的社保号等发给 X 和 Reddit",
+   "summary": "安全公司 Melurna 研究者测试 8 家美国银行/信用社在线开户页，发现未点提交时，浏览器已把姓名、邮箱、电话、社保号、驾照号等的哈希值发给 analytics.twitter.com（1 家）或 alb.reddit.com（7 家）。TechCrunch 用假社保号复现了 CIT Bank 的情况；Northwest Bank 称已暂停相关营销活动，Reddit 称禁止广告主传输敏感信息。X 或 Reddit 是否把这些访问关联到账户，研究者称未知。",
+   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Sam Jadali, Subham Chatterjee（Melurna）",
+     "platform": "melurna.com",
+     "published": "",
+     "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
+    },
+    {
+     "author": "Zack Whittaker（TechCrunch）",
+     "platform": "techcrunch.com",
+     "published": "2026-12-03",
+     "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+    }
+   ]
+  },
+  {
+   "title": "IARC 首次评估：吸食大麻「很可能对人类致癌」（2A 类）",
+   "summary": "世卫组织国际癌症研究机构（IARC）2026-12-04 发布第 390 号新闻稿，20 名专家工作组将吸食大麻（燃烧并吸入干燥大麻或大麻树脂）列为 2A 类「很可能对人类致癌」，依据是与睾丸生殖细胞肿瘤关联的有限人类证据和较强的机制证据；不包括口服、不燃烧的电子烟产品、大麻油/提取物和合成大麻素。IARC 分类评估的是能否致癌，而非特定用量下的风险大小；完整专著预计 12–16 个月后出版。",
+   "url": "https://www.iarc.who.int/pressrelease/iarc-monographs-evaluate-the-carcinogenicity-of-cannabis-smoking/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "IARC",
+     "platform": "iarc.who.int",
+     "published": "2026-12-04",
+     "url": "https://www.iarc.who.int/pressrelease/iarc-monographs-evaluate-the-carcinogenicity-of-cannabis-smoking/"
+    }
+   ]
+  }
+ ]
+}
