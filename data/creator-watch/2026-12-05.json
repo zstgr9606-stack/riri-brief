@@ -1,0 +1,64 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-05",
+ "status": "已检查 X（5 人）、YouTube RSS（4 个频道）、B站（李厂长、木子、黄白）、小红书（李厂长、黄白、木子）、GitHub（黄白、Marc Lou）、Zara Substack、Marc Lou 周报/Reddit/Hacker News/Bluesky。读取失败（不等于无更新）：Zara 的 GitHub atom 返回空内容；小红书木子主页本次读到的笔记列表为空；Product Hunt @marclou 未读取（我的电脑离线，登录过的浏览器不可用，没有尝试重新登录）。小红书为访客读取，笔记原链被屏蔽。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Zara Zhang：下周六在旧金山办「个人网站改版」快闪咖啡馆",
+   "summary": "Zara 在 X 发帖宣布下周六在旧金山办 pop-up cafe，面向想让自己的数字作品好看、但不是专业设计师的人，现场用她正在做的产品给个人网站做改版，不需要设计基础，提供糕点和咖啡，可随时来；随后补发「已找到合适的咖啡馆，活动确定举行」。",
+   "url": "https://x.com/zarazhangrui/status/2128939130004570338",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-04",
+     "url": "https://x.com/zarazhangrui/status/2128939130004570338"
+    }
+   ]
+  },
+  {
+   "title": "黄白：新开源项目「赛博颠勺模拟器」（GitHub）",
+   "summary": "黄白在 GitHub 新建仓库 cyber-wok-simulator，仓库简介为：赛博颠勺模拟器，3D 体感网页小游戏（荷包蛋 → 香煎鱼块 → 黄金蛋炒饭）。未读到 README，具体玩法未核实。",
+   "url": "https://github.com/huangbai-AI/cyber-wok-simulator",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-04",
+     "url": "https://github.com/huangbai-AI/cyber-wok-simulator"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：MailCheap.ai 上线一批更新（Bluesky）",
+   "summary": "Marc 在 Bluesky 发帖列出 MailCheap.ai 新上线的功能：邮件里放视频、自动化里的标签与字段动作、任意语言的订阅文案、团队 API key、自定义共享地址、常开的列表清理、未送达原因查看、GDPR 数据处理协议；另一帖称 MCP 已可供 ChatGPT 与 Claude 审批。同日还发帖称 MailCheap 的 $10K MRR 目标进度为 40%。",
+   "url": "https://bsky.app/profile/marclou.bsky.social/post/3n3rehaef6l2m",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-03",
+     "url": "https://bsky.app/profile/marclou.bsky.social/post/3n3rehaef6l2m"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：TrustMRR 在 Google 生成式 AI 中的出现次数",
+   "summary": "Marc 在 X 发帖展示 TrustMRR 被 Google 生成式 AI 引用/展示的次数统计（图片，具体数字未读到文字），并转引了 danielwaisberg 的帖子。",
+   "url": "https://x.com/marclou/status/2128852796900339911",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-04",
+     "url": "https://x.com/marclou/status/2128852796900339911"
+    }
+   ]
+  }
+ ]
+}
