@@ -1,0 +1,50 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-05",
+ "status": "已检查 RSS：ACX、Commoncog、Experimental History、Cal Newport、fs.blog、Marginal Revolution、LessWrong、Construction Physics（窗口 12-02 起）；collabfund.com/blog/feed 与 worksinprogress.co/feed 返回 404。X 账号（Taleb/Naval/Deutsch/Ridley/Duke/Sutherland/Bhogal/PG 等）、逐人 web 搜索、播客转录及 HN/Reddit 本期未覆盖；fs.blog 12-03 播客（Ron Johnson）、Cowen/ACX 其他文章未读全文，未收。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Scott Alexander：「软件的工程已完成」说反了——便宜的编程先扩散到小众个人用途，爆款要等其他技术条件成熟（回应 Freddie deBoer）",
+   "summary": "deBoer 认为 vibe-coding（用 AI 凭感觉写代码）让编程便宜了几个数量级，却没有出现成批的好软件或成功创业公司，说明该做的软件已经做完。Scott 部分同意：没有“革命性软件洪流”，但认为成本下降的结果是软件扩散到小众个人用途（他举了妻子针对自身 ADHD 写的烹饪应用、邻居的阅读教学应用、自己的文明游戏模组、Aella 的投票社交网站，均为个人自述案例）。他的论据：如果存在没人做的十亿美元软件，就等于硅谷把钱留在地上，不太可能；历史上新软件出现，通常因为底层技术刚到位（Facebook 2004 vs 1994、Uber 2009、Polymarket 2020、ChatGPT 2022，均出自文中），而不是前人偷懒。他预测下一批会依赖 2020 年代末才可行的条件，但也承认“能预测就已经是亿万富翁”。作者说明这是 Inkhaven 每日写作挑战下的短文，严谨度有限。",
+   "url": "https://www.astralcodexten.com/p/the-project-of-software-has-always",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Scott Alexander",
+     "platform": "Astral Codex Ten",
+     "published": "2026-12-03",
+     "url": "https://www.astralcodexten.com/p/the-project-of-software-has-always"
+    }
+   ]
+  },
+  {
+   "title": "kave（LessWrong 转载）：什么时候算“生活变好了”？Trammell & Jones 新论文——用人们愿意为“活得更久”付的钱来衡量，而不是实际 GDP",
+   "summary": "文章解读 Philip Trammell 与 Charles Jones 的论文（作者推荐读原文，本条只读到 kave 的解读）。核心论点：实际 GDP 按基准年价格加总，会被“进步最慢的部门”主导（例：食物生产越来越高效，花费转向弦乐四重奏，GDP 增速反而主要由四重奏部门决定，删掉四重奏 GDP 增长更快，但福利更低）。替代思路：假设人们理性、边际上花一块钱和存一块钱同样值，就可以从统计生命价值（VSL，人们为降低死亡风险愿付的价格）和折现率、利率推算终身效用的增长率＝（不再在意未来的速度 − 等待时资金的增长率）+ VSL 的增长。依赖“人们理性、选择能暴露偏好”的假设；本条未读到论文全文与最终数值结论。",
+   "url": "https://www.lesswrong.com/posts/wd5uoZAAg9kES8hbB/life-is-getting-better-when-you-d-pay-more-to-keep-it-1",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "kave",
+     "platform": "LessWrong（转载自其 Substack，原发 2026-05-03）",
+     "published": "2026-12-04",
+     "url": "https://www.lesswrong.com/posts/wd5uoZAAg9kES8hbB/life-is-getting-better-when-you-d-pay-more-to-keep-it-1"
+    }
+   ]
+  },
+  {
+   "title": "eleweek：写作卡壳时打「TK」占位，继续往下写（LessWrong 转载）",
+   "summary": "TK 是新闻业旧时的占位符，意为“to come”（待补）；用 K 而不是 C，是因为“TK”在英文里几乎不会自然出现，发布前搜索即可找出所有遗漏。做法：遇到卡点（缺论据、写不好开头、想不起图表出处、不确定某个解释）就写“TK: 说明”并立刻继续，把问题交给之后的自己，以保持写作动量，批评模式留到修改时。文中称 Substack 编辑器内置对 TK 的支持和发布提醒。这是作者经验建议，未提供对照实验。",
+   "url": "https://www.lesswrong.com/posts/KGNbmBaqENKB6izar/tk-a-writing-hack-for-creative-microblocks",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "eleweek",
+     "platform": "LessWrong（转载自 psychotechnology.substack.com）",
+     "published": "2026-12-04",
+     "url": "https://www.lesswrong.com/posts/KGNbmBaqENKB6izar/tk-a-writing-hack-for-creative-microblocks"
+    }
+   ]
+  }
+ ]
+}
