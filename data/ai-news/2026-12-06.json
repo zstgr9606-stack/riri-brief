@@ -1,0 +1,76 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-06",
+ "status": "已检查 X、Reddit、Hacker News、GitHub、Product Hunt（hunted.space）、YouTube（仅官方频道 RSS；全站搜索无发布时间，未用于 24 小时判定）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Andon Labs「MMM-Bench」：Claude、GPT、Gemini 各开 5 家真实公司跑 77 小时，15 家全部亏损（评测方自报）",
+   "summary": "Andon Labs 12-05 发布 Make Me a Million-Bench：Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon 各在 Pion 平台开 5 家公司，每家 $1,000 启动资金、约 3 天无人干预，自己选题、做产品、投广告、卖给真实客户。15 家无一盈利：Astra 平均亏 $89、0 单，因几乎不动而排第一；Fable 共 11 单、收入 $698、平均亏 $203；Neon 1 单、平均亏 $256。局限：每模型只 5 家、一轮，11-30 开张导致多家扎堆圣诞题材；数字为评测方自报，未见独立复现。",
+   "url": "https://andonlabs.com/evals/mmm-bench",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Andon Labs",
+     "platform": "官网",
+     "published": "",
+     "url": "https://andonlabs.com/evals/mmm-bench"
+    },
+    {
+     "author": "Andon Labs",
+     "platform": "X",
+     "published": "2026-12-05",
+     "url": "https://x.com/andonlabs/status/2129017340528660765"
+    }
+   ]
+  },
+  {
+   "title": "独立游戏开发者分享：用 Claude 在 Blender 里做场景、再搭调试回路（网友经验）",
+   "summary": "r/ClaudeAI 用户 schiehll 12-05 发帖称，其回合制战术游戏《The Backwave》预告片中除车辆、武器、人物外均由 Claude 制作：先给美术方向、在 Blender 里迭代，再让 Claude 在自建引擎里用实时光照复现 Cycles 渲染；还让 Claude 做了 macOS 调试包装应用（暂停时保存最近 30 秒画面，可在场景中点选留评论，把评论 id 交给 Claude 复现并修复），以及管理内存、并行跑多个会话的工具 Lanes。仅作者自述，工具未开源，所用 Claude 产品、模型和成本未说明。",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ydhog9/claude_is_helping_me_build_a_game_sharing_my/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "schiehll",
+     "platform": "Reddit r/ClaudeAI",
+     "published": "2026-12-05",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1ydhog9/claude_is_helping_me_build_a_game_sharing_my/"
+    }
+   ]
+  },
+  {
+   "title": "Grok Build 上线「后量子升级」项目模板：智能体审计代码库并开迁移 PR，付费团队送 $1,000 额度",
+   "summary": "Grok Build 12-04（美西）发博客：新 Project 模板由协调智能体按 NSA 12-02 建议的六项行动盘点加密用法，自动标记弱算法（P-384/P-521 以外的椭圆曲线、EdDSA、3072 位以下 RSA 等），出迁移计划，能直接改的部分开 PR 供团队审阅；Security Review 还会拦截削弱后量子保护的 PR。现有付费 Teams/Enterprise 组织用该模板可获一次性 $1,000 Grok 额度，仅限项目内使用。审计准确率、误报率未公布。",
+   "url": "https://grok.com/news/post-quantum-migration-with-grok-build",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Grok Build",
+     "platform": "官方博客",
+     "published": "2026-12-04",
+     "url": "https://grok.com/news/post-quantum-migration-with-grok-build"
+    },
+    {
+     "author": "Grok Build",
+     "platform": "X",
+     "published": "2026-12-05",
+     "url": "https://x.com/build/status/2129007832523792545"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT dots（主动助理）：帮长期跟踪某个课题的人盯更新，还会主动尝试推进——数学博主独立实测",
+   "summary": "测评者：博客 echo.ls 作者（未署名），12-04。场景：长期让 dot 监测几个数学问题的新进展。结果：12-04 下午 dot 未经要求发来 A(32,12,15) 常重码的 633 词构造，高于 Brouwer 表中的 630；dot 称以 12-02 新发表的 630 词种子为起点做替换搜索，在托管 JavaScript 环境用 CPU 约 12 秒找到；作者按其指引重建并独立验证了 ≥633 这一下界。原文局限：改进属“低垂果实”，只是下界而非最优；dot 是持久对话，无法排除早先的提示促成了这次行动；未见第三方复核。",
+   "url": "https://echo.ls/dots-cwc/",
+   "label": "AI 产品实测 · 独立实测",
+   "sources": [
+    {
+     "author": "echo.ls 博客作者（未署名）",
+     "platform": "个人博客",
+     "published": "2026-12-04",
+     "url": "https://echo.ls/dots-cwc/"
+    }
+   ]
+  }
+ ]
+}
