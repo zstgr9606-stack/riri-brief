@@ -1,0 +1,28 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-06",
+ "status": "已检查 X、Reddit、Hacker News、Product Hunt、YouTube、Indie Hackers；Reddit 官方接口受限，已改用 arctic-shift 读取；本期收录 1 条。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "博主拆解：X 上多条「自然走红」的 AI 发布由 Doomers AI 付费组织，其官网现标发布起价 20 万美元",
+   "summary": "开发者 Tornike Onoprishvili 12-05 发文称，TypeSafe AI、Tavus、Tacit、Truffle 在 X 上的「病毒式」发布都列在 Doomers AI 官网客户里；据其整理，打法是发布前两周把产品压成一个可核对的卖点，按中位播放量挑 80–100 个付费账号，创始人先发演示视频，15 分钟后第一波付费创作者引用转发、6 小时后第二波。Doomers AI 官网指南现写明「发布起价 200,000 美元」，并自称 TypeSafe AI 从 1,500 粉账号拿到 4,020 万次观看（机构自报）。「此前起价 10 万美元」出自 HN 网友评论，原评论未读；当事公司未见回应。",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Tornike Onoprishvili",
+     "platform": "个人博客",
+     "published": "2026-12-05",
+     "url": "https://tornikeo.com/your-attention-costs-100k/"
+    },
+    {
+     "author": "Doomers AI",
+     "platform": "官网指南",
+     "published": "",
+     "url": "https://doomers.ai/guides/ai-marketing-agency"
+    }
+   ]
+  }
+ ]
+}
