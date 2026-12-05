@@ -1,0 +1,34 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-06",
+ "status": "已检查 X（5 人）、YouTube RSS（4 个频道）、B站（李厂长、木子、黄白）、小红书李厂长、GitHub（黄白、Marc Lou）、Zara Substack、Marc Lou 周报/Reddit/Hacker News/Bluesky。读取失败（不等于无更新）：Zara 的 GitHub atom 返回空内容；小红书黄白、木子主页本次读到的笔记列表为空；Product Hunt @marclou 未读取（我的电脑离线，登录过的浏览器不可用，没有尝试重新登录）。小红书为访客读取，笔记原链被屏蔽。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "李厂长：「短时间用 AI 学会任何事｜五步打造 AI 学习系统」",
+   "summary": "李厂长结合科学研究和真实案例，讲 5 个步骤打造专属 AI 学习系统，让 ChatGPT、Claude、Gemini 从答题工具变成真正教会你知识的私人导师；方法不依赖特定模型，不需要编程，也不用搭建复杂工作流。YouTube、B站、X 同步，小红书同日发了「如何用AI快速学习（上/下）」两条。",
+   "url": "https://www.youtube.com/watch?v=ezpYYR1DMoE",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "李厂长来了",
+     "platform": "YouTube",
+     "published": "2026-12-05",
+     "url": "https://www.youtube.com/watch?v=ezpYYR1DMoE"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "B站",
+     "published": "2026-12-05",
+     "url": "https://www.bilibili.com/video/BV1Daksz1EkN"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "X",
+     "published": "2026-12-05",
+     "url": "https://x.com/limingxuanalex/status/2129207246043414600"
+    }
+   ]
+  }
+ ]
+}
