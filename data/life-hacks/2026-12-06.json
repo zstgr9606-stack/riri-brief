@@ -1,0 +1,74 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-06",
+ "status": "已检查 8 个 Reddit 版块（官方 JSON 403、RSS 失败，经 arctic-shift 读取）及 HN、X、YouTube；HN/X/YouTube 无合格内容",
+ "corrections": [],
+ "items": [
+  {
+   "title": "马桶反复长黑斑，热评第一句是「家里有人血糖高吗」——但没有研究证实这层关系",
+   "summary": "楼主换新马桶、加大排风扇后黑斑 10–20 天又长；最高赞热评称家人血糖控制后黑斑消失，反方认为霉可能藏在水箱或硬水垢里。尿糖是糖尿病常见表现（MedlinePlus），但 Healthline 指出没有研究直接关联马桶霉菌和糖尿病；可当作做一次血糖检查的提醒，不能代替诊断。",
+   "url": "https://www.reddit.com/r/CleaningTips/comments/1ydciio/black_mold_keeps_growing_inside_toilet_bowlseven/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "Reddit 网友",
+     "platform": "Reddit r/CleaningTips",
+     "published": "2026-12-05",
+     "url": "https://www.reddit.com/r/CleaningTips/comments/1ydciio/black_mold_keeps_growing_inside_toilet_bowlseven/"
+    },
+    {
+     "author": "Healthline",
+     "platform": "健康网站",
+     "published": "2021-05-27",
+     "url": "https://www.healthline.com/health/diabetes/mold-in-toilet-diabetes"
+    },
+    {
+     "author": "MedlinePlus",
+     "platform": "美国国家医学图书馆",
+     "published": "",
+     "url": "https://medlineplus.gov/lab-tests/glucose-in-urine-test/"
+    }
+   ]
+  },
+  {
+   "title": "一体成型纯不锈钢锅颜值高、导热差：网友劝买夹铝复合锅",
+   "summary": "有人想买约 370 美元、拿过设计奖的一体成型全不锈钢平底锅，高赞回复指出奖项来自艺术博物馆、纯不锈钢导热慢。America's Test Kitchen 说明不锈钢对温度反应迟钝，铝或铜夹层的全包复合锅传热更均匀。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1yd6sae/considering_this_skillet_as_a_do_all_option/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "Reddit 网友",
+     "platform": "Reddit r/BuyItForLife",
+     "published": "2026-12-05",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1yd6sae/considering_this_skillet_as_a_do_all_option/"
+    },
+    {
+     "author": "America's Test Kitchen",
+     "platform": "官网文章",
+     "published": "",
+     "url": "https://www.americastestkitchen.com/articles/6711-what-does-fully-clad-mean-and-why-does-it-matter"
+    }
+   ]
+  },
+  {
+   "title": "高压锅硅胶圈蒜味去不掉：网友进烤箱 148°C 烤 30 分钟",
+   "summary": "楼主泡醋、小苏打、假牙片都无效，把硅胶密封圈和冰格约 148°C 烤 30 分钟后大部分异味消失。Instant Pot 官方 FAQ 只列蒸、白醋/柠檬汁浸泡和洗碗机，未提烘烤；先确认硅胶耐温，属网友经验。",
+   "url": "https://www.reddit.com/r/LifeProTips/comments/1ydr9mj/lpt_removing_odors_from_silicone_kitchen_tools/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "Reddit 网友",
+     "platform": "Reddit r/LifeProTips",
+     "published": "2026-12-05",
+     "url": "https://www.reddit.com/r/LifeProTips/comments/1ydr9mj/lpt_removing_odors_from_silicone_kitchen_tools/"
+    },
+    {
+     "author": "Instant Pot",
+     "platform": "官方 FAQ",
+     "published": "",
+     "url": "https://help.focusglobalinc.com/IPSG/IPSG_Cleaning_and_Maintenance/359"
+    }
+   ]
+  }
+ ]
+}
