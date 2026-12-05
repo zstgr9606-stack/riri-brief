@@ -1,0 +1,100 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-06",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道；产品、AI 工具和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "沈海高速福鼎吉坑隧道货车起火致大巴 26 人死亡，国务院安委会挂牌督办",
+   "summary": "据宁德市通报和新华社，2026-12-05 零时许，一辆重型半挂车在沈海高速福鼎段吉坑隧道内轮胎起火（未发生碰撞），司机分离车头驶离，装载编织袋等塑料制品的挂车滞留燃烧，浓烟致 58 辆车被困；遇难的 26 人全部是紧随其后的一辆客运大巴的乘客，另有 10 人受伤（截至 12-05 19 时）。国务院安委会决定对事故查处挂牌督办，客车、货车驾驶员等 5 人已被公安机关控制，福建省已成立事故调查组。生还者称客车驾驶员未及时开门，此说法尚未经官方认定。",
+   "url": "https://www.news.cn/politics/20261205/959eacc97e344c908d957570a10bbddf/c.html",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "宁德市突发事件应急处置指挥部（新华网转载）",
+     "platform": "news.cn",
+     "published": "2026-12-05",
+     "url": "https://www.news.cn/politics/20261205/959eacc97e344c908d957570a10bbddf/c.html"
+    },
+    {
+     "author": "新华社",
+     "platform": "news.cn",
+     "published": "2026-12-05",
+     "url": "https://www.news.cn/politics/20261205/04dfee6e3a0a4621afc30e2f3b73c16f/c.html"
+    }
+   ]
+  },
+  {
+   "title": "美国陆军以行刑队枪决胡德堡枪击案凶手哈桑，为 1961 年以来美军首次执行死刑",
+   "summary": "美国陆军公告，2009 年在胡德堡基地枪杀 13 人的前陆军少校尼达尔·哈桑（56 岁）于 2026-12-05（美中部时间 13:17）在胡德堡被行刑队处决；陆军称这是 1945 年以来首次行刑队处决、1961 年以来美军首次执行死刑，特朗普于 10-02 批准了判决。",
+   "url": "https://pubt.io/view/859CEB4D268EDC5467913FB27C8F22BC5F43D2C5",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "美国陆军（Public 平台转载）",
+     "platform": "pubt.io",
+     "published": "2026-12-05",
+     "url": "https://pubt.io/view/859CEB4D268EDC5467913FB27C8F22BC5F43D2C5"
+    },
+    {
+     "author": "BBC",
+     "platform": "bbc.com",
+     "published": "2026-12-05",
+     "url": "https://www.bbc.com/news/articles/cv8e0507432jo"
+    }
+   ]
+  },
+  {
+   "title": "🔄 Anthropic 与 OpenAI 联合声明：未发布模型分别发现现有加密数学弱点，已报告美国政府",
+   "summary": "两家公司 2026-12-05 发联合声明，称近几个月测试未发布模型时分别发现部分保护互联网的密码学在数学上存在弱点，已向美国政府报告，政府 12-02 公告提到的就是这些发现；称不影响 NIST 后量子标准、对公众不构成即时威胁，两家已把自家系统迁移提前到 2027 年上半年，不公开方法和发现时间线。弱点涉及哪些算法未披露，无法独立核实。",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "anthropic.com",
+     "published": "2026-12-05",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    }
+   ],
+   "new_since": "相比 12-04 期：两家 AI 公司首次确认 NSA 12-02 公告所指的弱点由其未发布模型发现，并公布自家迁移时间表（2027 年上半年）。",
+   "prior": [
+    {
+     "title": "12-04 八家科技公司联合声明支持加速迁移后量子密码",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+    },
+    {
+     "title": "12-03 NSA 要求加速迁移后量子密码",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    }
+   ]
+  },
+  {
+   "title": "🔄 众议院公布黄仁勋闭门问询 253 页完整笔录；据报他称特朗普起初要求对华芯片销售分成 50%",
+   "summary": "众议院外交委员会和中共问题特别委员会 2026-12-04（美东）公布黄仁勋 12-01 宣誓问询的完整笔录，两位主席称其「故意视而不见」，并列出他说「不记得」138 次、「不知道」122 次。据 Newsweek 引述笔录，黄仁勋称 H200 对华销售的政府分成由特朗普起初要求 50%，他提出 15%，最终接受 25%；该数字为媒体转述，白宫未回应。",
+   "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "众议院外交委员会",
+     "platform": "foreignaffairs.house.gov",
+     "published": "2026-12-04",
+     "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
+    },
+    {
+     "author": "Hugh Cameron（Newsweek）",
+     "platform": "newsweek.com",
+     "published": "2026-12-05",
+     "url": "https://www.newsweek.com/trump-initially-demanded-50-of-nvidias-china-chip-sales-ceo-says-12796720"
+    }
+   ],
+   "new_since": "相比 12-04 期（参院公开作证）：众议院公布闭门问询完整笔录，媒体据此报道对华芯片分成谈判过程（50%→25%）。",
+   "prior": [
+    {
+     "title": "12-04 黄仁勋参院公开作证（DW）",
+     "url": "https://www.dw.com/en/nvidias-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631"
+    }
+   ]
+  }
+ ]
+}
