@@ -1,0 +1,48 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-07",
+ "status": "已检查 Reddit 8 个版块（官方接口 403，改用 arctic-shift 存档）及 HN、X、YouTube；今天 2 条过门槛",
+ "corrections": [],
+ "items": [
+  {
+   "title": "拖地水里倒一瓶盖消毒剂，多半只是在加香味：Pine-Sol 官方写明要按消毒浓度、地面保持湿润 10 分钟才算消毒",
+   "summary": "Reddit 楼主多年往整桶拖地水里倒一瓶盖 Pine-Sol，读瓶背才发现消毒要求地面湿润 10 分钟。Pine-Sol 官方 FAQ：日常清洁为 1/8 杯兑 1 加仑水；消毒须用原液，或浓缩款 1 杯兑半加仑水，保持湿润 10 分钟后冲洗，脏污表面需先清洁。热评另提醒浓烈香味清洁剂可能刺激哮喘。只核对了 Pine-Sol Original 一款，其他消毒剂以各自标签为准。",
+   "url": "https://www.reddit.com/r/CleaningTips/comments/1ye0phr/is_the_disinfectant_in_my_mop_water_doing_anything/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/CleaningTips",
+     "published": "2026-12-06",
+     "url": "https://www.reddit.com/r/CleaningTips/comments/1ye0phr/is_the_disinfectant_in_my_mop_water_doing_anything/"
+    },
+    {
+     "author": "Pine-Sol",
+     "platform": "官方 FAQ",
+     "published": "",
+     "url": "https://www.pinesol.com/faq/"
+    }
+   ]
+  },
+  {
+   "title": "牛仔裤总在裆部磨破：热评说含弹力纤维（氨纶）的更不耐磨，修裤店建议选棉含量至少 98%",
+   "summary": "Reddit 楼主的牛仔裤一年左右就在裆部磨破。热评建议选裆部有菱形插片（gusset）的款、别买太小、别穿得太低，并称含氨纶的牛仔布比 100% 棉磨得快；法国男装媒体 Bonnegueule 也称弹力布更不耐摩擦，引修裤店建议选棉含量至少 98%。属网友与行业经验，没有对比实测数据。",
+   "url": "https://www.reddit.com/r/Frugal/comments/1ye5ziw/is_there_a_way_to_prevent_a_crotch_blowout_in/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/Frugal",
+     "published": "2026-12-06",
+     "url": "https://www.reddit.com/r/Frugal/comments/1ye5ziw/is_there_a_way_to_prevent_a_crotch_blowout_in/"
+    },
+    {
+     "author": "Bonnegueule",
+     "platform": "媒体文章",
+     "published": "2022-11-16",
+     "url": "https://bonnegueule.fr/en/blogs/medias/pourquoi-votre-jean-se-dechire-entrejambe-reparation-denim-lavage-entretien"
+    }
+   ]
+  }
+ ]
+}
