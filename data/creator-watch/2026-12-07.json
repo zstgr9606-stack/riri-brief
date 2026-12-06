@@ -1,0 +1,22 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-07",
+ "status": "已检查 X（5 人）、YouTube RSS（4 个频道）、B站（李厂长、木子、黄白）、小红书（李厂长、黄白、木子）、GitHub（黄白、Marc Lou、Zara）、Zara Substack、Marc Lou 周报/Reddit/Hacker News/Bluesky。读取失败（不等于无更新）：Product Hunt @marclou 未读取（我的电脑离线，登录过的浏览器不可用，没有尝试重新登录）。小红书为访客读取，笔记原链被屏蔽。其余信源上次读取位置之后无新作品；GitHub 只有仓库推送（黄白 cyber-wok-simulator、Marc Lou mailcheap、Zara follow-builders），无发布说明，未单列；Marc Lou 12-06 的 X/Bluesky 帖子是魔兽世界、赤足鞋、跑步等生活内容，与 AI 无关，未收录。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Zara Zhang：做视频不需要 AI「生成」，只需要 AI「增强」",
+   "summary": "Zara 在 X 上回应自己 11-29 的提问（想做口播视频但在意镜头形象、环境灯光的人有多少）：她个人不需要 AI 生成画面，因为看起来假，只想要 AI 做「增强」——让不好的发型日也好看，在没有专业环境时把光线和背景处理好。",
+   "url": "https://x.com/zarazhangrui/status/2129636669037199598",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-07",
+     "url": "https://x.com/zarazhangrui/status/2129636669037199598"
+    }
+   ]
+  }
+ ]
+}
