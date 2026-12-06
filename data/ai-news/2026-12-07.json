@@ -1,0 +1,68 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-07",
+ "status": "6 个平台均已检查；周日官方账号近 24h 无新发布，本期 1 条新闻、1 条产品实测、1 条补看",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Axios 独家：NSA 审查未发布的前沿模型，政府曾要求实验室暂停破解加密相关的数学研究（媒体独家，匿名信源）",
+   "summary": "Axios 12-06 报道称，Anthropic、OpenAI 及程度较轻的 Google 曾告诉 NSA 和 CAISI（美国 AI 标准与创新中心），其在可能破解加密的数学上进展远超预期但尚未破解；特朗普政府随后要求实验室暂停这方面工作，是否都照做不清楚。报道还称 NSA 对未发布模型的审查和偶尔放慢发布比公开所知更多，政府“已拒绝或撤回数个模型”，未点名。单一媒体独家、匿名信源，未见厂商或 NSA 回应。",
+   "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Jim VandeHei / Axios",
+     "platform": "Axios",
+     "published": "2026-12-06",
+     "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
+    }
+   ],
+   "prior": [
+    {
+     "title": "Anthropic 与 OpenAI 联合声明：未发布模型发现现有加密数学弱点",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    }
+   ]
+  },
+  {
+   "title": "本地跑 Qwen4-35B-A3B 选哪个版本：给 24–48GB 显卡用户的选型参考——Reddit 用户四版本同题实测（含 Strata、Unsloth GGUF）",
+   "summary": "r/LocalLLaMA 用户 FantasticNature7590 在 RTX PRO 6000（96GB）上用同一套测试跑 BF16、FP8（vLLM）、Strata Balanced 和 Unsloth IQ4_XS（llama.cpp）。工具调用（BFCL 900 题）四版均在 65.2%–67.0%，测评者认为差距属噪声；差别在成本：Strata 峰值显存 26.2 GiB，但 0.2.27 版 32K 提示预填仅 3,353 tok/s（FP8 为 25,849），245K 提示首字 87.9 秒。其建议：48GB 以内用 IQ4_XS，24/32GB 卡用 Strata，96GB 加超长提示用 FP8。局限（原文自述）：Strata 测后已发新引擎、自称长提示快 1.5–4 倍，尚未重测速度；CAPTCHA 一栏未填结果；飞行和物理题每版只跑一次。",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yedmpg/which_qwen435ba3b_should_you_run_i_tested_bf16/",
+   "label": "AI 产品实测 · 独立实测",
+   "sources": [
+    {
+     "author": "FantasticNature7590",
+     "platform": "Reddit r/LocalLLaMA",
+     "published": "2026-12-06",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yedmpg/which_qwen435ba3b_should_you_run_i_tested_bf16/"
+    },
+    {
+     "author": "strata-engine",
+     "platform": "Hugging Face",
+     "published": "",
+     "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
+    }
+   ]
+  },
+  {
+   "title": "补看：微软论文 Freehand——只给模型一个 shell、自管记忆和计费表，11 组设置都胜过 Codex、Claude Code、Gemini CLI 自带框架（论文自报）",
+   "summary": "arXiv 2612.02442（12-01 发布，12-06 更新）提出 Freehand 智能体框架：约 200 词提示、一个 bash 工具、模型可自行编辑的上下文，以及上下文/成本/时间计量。论文称在 5 个领域、3 个前沿模型家族的 11 组设置中都高于各模型官方框架，平均高 5.1 分、成本低 49%；换成较弱模型时官方框架反而胜出。代码已开源。作者自建评测，未见独立复现；12-06 起在 Reddit 再次走热。",
+   "url": "https://arxiv.org/abs/2612.02442",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Zezi Zeng 等（Microsoft）",
+     "platform": "arXiv",
+     "published": "2026-12-01",
+     "url": "https://arxiv.org/abs/2612.02442"
+    },
+    {
+     "author": "Microsoft",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/microsoft/FreeHand"
+    }
+   ]
+  }
+ ]
+}
