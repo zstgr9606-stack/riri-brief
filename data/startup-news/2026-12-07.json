@@ -1,0 +1,28 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-07",
+ "status": "已检查 X、Reddit、Hacker News、Product Hunt、YouTube、Indie Hackers；Reddit 官方接口不可用，已改用备用渠道；今天只有 1 条达标。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Vibe coding 平台 Anything 官方：关停 AI 应用搭建与托管，12-11 停编辑器、1-4 应用下线",
+   "summary": "Anything 官网关停说明称已停止新注册，12 月 11 日关闭编辑器，2027 年 1 月 4 日停止托管、应用下线，3 月 4 日删除未导出的项目，推荐迁移到 Replit。TechCrunch 报道，该公司去年以 1 亿美元估值融资 1100 万美元，当时自称上线两周达到 200 万美元年化收入（公司自报）。关停原因未公开，TechCrunch 称不清楚原因，公司也没说是否资金问题。X 帖称累计融资 1950 万美元，未核实。",
+   "url": "https://www.anything.com/docs/closure",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anything",
+     "platform": "官网文档",
+     "published": "",
+     "url": "https://www.anything.com/docs/closure"
+    },
+    {
+     "author": "TechCrunch",
+     "platform": "媒体",
+     "published": "2026-12-06",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    }
+   ]
+  }
+ ]
+}
