@@ -1,0 +1,79 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-07",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道；产品、AI 工具和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "以色列艾森科特称已组成新政府，待议会信任投票，或取代内塔尼亚胡",
+   "summary": "以色列前总参谋长、Yashar 党主席加迪·艾森科特 2026-12-06 在组阁期限前宣布已组成「紧急政府」并通知总统赫尔佐格，将提交议会批准；总统办公室确认接到通知并呼吁扩大联合政府。若获批，艾森科特将出任总理，结束内塔尼亚胡本届任期。据报道这是需外部党派支持的少数派政府，信任投票日期尚未最终确定。",
+   "url": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Chantal Da Silva（NBC News）",
+     "platform": "nbcnews.com",
+     "published": "2026-12-06",
+     "url": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158"
+    },
+    {
+     "author": "AP",
+     "platform": "apnews.com",
+     "published": "2026-12-06",
+     "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"
+    }
+   ]
+  },
+  {
+   "title": "美参院民主党领袖舒默宣布 2028 年不再竞选连任",
+   "summary": "76 岁的舒默 2026-12-06（美东）在曼哈顿记者会宣布本届任期结束后不再竞选，称「这是我交棒的地方」，余下两年专注帮助民主党赢得 2028 年总统选举；上周他刚以 38:12 连任参院民主党领袖。",
+   "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Caroline Linton、Kaia Hubbard（CBS News）",
+     "platform": "cbsnews.com",
+     "published": "2026-12-06",
+     "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/"
+    },
+    {
+     "author": "C-SPAN",
+     "platform": "archive.org",
+     "published": "2026-12-06",
+     "url": "https://archive.org/details/CSPAN_20261206_174000_Sen._Chuck_Schumer_D-NY_Announces_2028_Retirement"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-02 舒默 38:12 连任参院民主党领袖",
+     "url": "https://time.com/article/2026/12/01/senate-majority-leader-schumer-van-hollen-vo"
+    }
+   ]
+  },
+  {
+   "title": "🔄 美司法部长布兰奇：司法部「完全没有」证据证明黄仁勋或英伟达犯罪",
+   "summary": "司法部长托德·布兰奇 2026-12-06 在 ABC《This Week》称，司法部对多家公司是否违反出口管制有多项调查，但没有证据显示英伟达或黄仁勋犯罪，英伟达在调查中提供了协助；他拒绝透露是否约谈过黄仁勋。此为官方自述。",
+   "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Quinn Scanlan（ABC News）",
+     "platform": "abcnews.com",
+     "published": "2026-12-06",
+     "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
+    }
+   ],
+   "new_since": "相比 12-06 期（众议院公布笔录）：美国司法部长首次公开表态称没有证据证明黄仁勋或英伟达犯罪。",
+   "prior": [
+    {
+     "title": "12-06 众议院公布黄仁勋闭门问询完整笔录",
+     "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
+    },
+    {
+     "title": "12-04 黄仁勋参院公开作证（DW）",
+     "url": "https://www.dw.com/en/nvidias-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631"
+    }
+   ]
+  }
+ ]
+}
