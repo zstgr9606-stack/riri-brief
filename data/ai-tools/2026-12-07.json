@@ -1,0 +1,48 @@
+{
+ "bot": "AI Tools",
+ "date": "2026-12-07",
+ "status": "已检查 Hacker News Show HN 与 GitHub；There's An AI For That 两条路子 403，Product Hunt 首页 403（Atom 可读但未核到合格新品），Futurepedia 与 X 本期未完成抓取。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Weavon 用一个 9.3 MB 的 Rust 程序替代 Pandoc 转文档，不装 TeX 也能直接出 PDF",
+   "summary": "HN 用户 deyvium 做的开源文档转换器，作为 Pandoc（通用文档格式转换工具）3.13 的直接替代：输入 52 种格式、输出 77 种格式，内置纯 Rust 的 PDF 引擎，作者自报 65,937 个基线测试中 99.93% 与 Pandoc 一致、1 MB 文件快 15–50 倍。12 月 7 日查看时，Hacker News Show HN 有 348 分、166 条评论，GitHub 有 775 个星标；v0.2.0 安装包合计下载 873 次（下载次数，不等于用户数）。",
+   "url": "https://github.com/weavon/weavon",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "deyvium",
+     "platform": "Hacker News",
+     "published": "2026-12-04",
+     "url": "https://news.ycombinator.com/item?id=50762625"
+    },
+    {
+     "author": "weavon",
+     "platform": "GitHub",
+     "published": "2026-12-04",
+     "url": "https://github.com/weavon/weavon/releases/tag/v0.2.0"
+    }
+   ]
+  },
+  {
+   "title": "Registreasy 给自托管 Docker 镜像仓库只留两个账号：一个推送、一个只读拉取",
+   "summary": "dellarb 做的开源自托管 Docker 镜像仓库：一个容器、一个端口、一个数据文件夹，在 Docker Compose 里设两个密码即可，push 账号发布和删标签、pull 账号只读，不设 pull 密码则允许匿名拉取，另有网页列出镜像并在删除前预览。12 月 7 日查看时，Hacker News Show HN 有 52 分、33 条评论，GitHub 有 114 个星标；暂无公开的使用或收入数据。",
+   "url": "https://github.com/dellarb/registreasy",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "dellarb",
+     "platform": "Hacker News",
+     "published": "2026-12-03",
+     "url": "https://news.ycombinator.com/item?id=50740889"
+    },
+    {
+     "author": "dellarb",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/dellarb/registreasy"
+    }
+   ]
+  }
+ ]
+}
