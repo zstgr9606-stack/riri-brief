@@ -1,12 +1,132 @@
 {
  "bot": "New Ideas",
  "date": "2026-12-05",
- "status": "已检查 RSS：ACX、Commoncog、Experimental History、Cal Newport、fs.blog、Marginal Revolution、LessWrong、Construction Physics（窗口 12-02 起）；collabfund.com/blog/feed 与 worksinprogress.co/feed 返回 404。X 账号（Taleb/Naval/Deutsch/Ridley/Duke/Sutherland/Bhogal/PG 等）、逐人 web 搜索、播客转录及 HN/Reddit 本期未覆盖；fs.blog 12-03 播客（Ron Johnson）、Cowen/ACX 其他文章未读全文，未收。",
- "corrections": [],
+ "status": "2026-12-07 补查，按原窗口（12-02 出刊后至 12-05 07:00 北京时间）重新采集：16 位思想者均已查主渠道、X、网络搜索和 YouTube 四项，X 账号 13/13；热议 5/5（Hacker News、X 搜索、LessWrong/Substack/Works in Progress/Construction Physics、Reddit、新研究）。受限项：mattridley.co.uk 返回 404，改用 Rational Optimist Society 与搜索补上；Cal Newport 12-04 节目的 YouTube 字幕被限流（429），改读节目摘要；fs.blog 12-03 播客为会员抢先，正文未读到，未收；LessWrong 直连 403，改用其官方接口读取。热度数字为 12-07 采集，不代表出刊当时。",
+ "corrections": [
+  "更正：本期原第 2 条（kave《Life is getting better when you'd pay more to keep it》，LessWrong 转载）正文注明原发于 2026-05-03，属旧文转载，原标题称“新论文”不准确，也不符合本栏 7 天时效，补查时已撤下。"
+ ],
  "items": [
   {
+   "title": "Matt Ridley：监测范围一扩大，“问题在恶化”的错觉就出现了——英国河流其实比过去干净",
+   "summary": "Ridley 认为很多“人人都知道”的趋势是错的，一个原因是测量口径变了：英国 2016 年起要求所有合流制溢流管装监测，监测比例从 2014 年的 5% 升到 100%，报出的溢流随之暴增，公众便以为河流在变脏，而他引用的数据显示泰恩河、默西河的氨含量比 1980 年代下降约 90%。他还引用 Gapminder 与 Ipsos 2019 年对 31 国 1.5 万人的调查：18 道三选一题平均只答对 2.9 题，低于随机乱选应得的 6 题；文中关于气候、能源等其他断言是作者观点，本栏未逐条核实。",
+   "url": "https://rationaloptimistsociety.substack.com/p/ridley-the-average-human-did-worse",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Matt Ridley",
+     "platform": "Rational Optimist Society（Substack）",
+     "published": "2026-12-03",
+     "url": "https://rationaloptimistsociety.substack.com/p/ridley-the-average-human-did-worse"
+    }
+   ]
+  },
+  {
+   "title": "Taleb 新论文：没发生过的事，概率不能记作 0——“最大无知概率”约为 0.69/n（arXiv 预印本）",
+   "summary": "Taleb 认为估计从未或极少发生的事件时，经验频率（0 次就记 0）不可用，贝叶斯方法又离不开先验，于是提出不需要先验的“最大无知概率”：n 次独立试验中 0 次发生时取 1−2^(−1/n)，约等于 0.69/n，并证明它是“低估真实概率不超过一半次数”的估计量里最小的一个。论文的例子是外科医生做了 60 台手术、0 次不良事件：经验估计为 0，该方法给出约 1.15%，Laplace 法则 (m+1)/(n+2) 给出约 1.61%；适用前提是各次试验独立同分布，且缺乏可信的外部先验。",
+   "url": "https://arxiv.org/abs/2612.03869",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Nassim Nicholas Taleb",
+     "platform": "arXiv（stat.ME 预印本）",
+     "published": "2026-12-02",
+     "url": "https://arxiv.org/abs/2612.03869"
+    },
+    {
+     "author": "Nassim Nicholas Taleb",
+     "platform": "X",
+     "published": "2026-12-03",
+     "url": "https://x.com/nntaleb/status/2128461646377243018"
+    }
+   ]
+  },
+  {
+   "title": "Paul Graham：先把暂时不打算读的书买回家（X 短帖）",
+   "summary": "Graham 说，买下不打算马上读的书一直很划算，因为兴趣往往后来才冒出来，那时书已经在手边，可以立刻开读。他在同一串里举的最新例子是突然想知道哥白尼《天体运行论》到底写了什么，正好早就有一本译本；这是个人经验，没有给出数据。",
+   "url": "https://x.com/paulg/status/2128885562673185243",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Paul Graham",
+     "platform": "X",
+     "published": "2026-12-04",
+     "url": "https://x.com/paulg/status/2128885562673185243"
+    }
+   ]
+  },
+  {
+   "title": "James O'Sullivan（Noema）：AI 让人欠下“智力债”——产出看起来懂了，人并没有懂",
+   "summary": "O'Sullivan 借用 Zittrain 的“智力债”（知道东西管用、却不知道为什么）指出，生成式 AI 让论文、报告这些原本代表“有人想明白了”的产出不再说明作者真的理解，而且 AI 答对时这笔债最难察觉，因为人容易把看懂别人的解释当成自己能解释。他引用土耳其一项高中实验：用 ChatGPT 练习的学生练习成绩高 48%，撤掉 AI 后考试反而低 17%，只给提示、不给答案的版本则没有这种落差；他认为债能偿还，办法是核对输出、自己把推理走一遍，不在自己不懂的东西上署名。",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "James O'Sullivan",
+     "platform": "Noema",
+     "published": "2026-12-03",
+     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+    }
+   ]
+  },
+  {
+   "title": "卑尔根大学实验：先自己判断再看 AI 答案，人更觉得“是我判断的”，一周后能力却没有变强（arXiv 预印本）",
+   "summary": "Trattner 等作者的结论是，常被推荐的“先判断、后看 AI”提升的是主观掌控感，不是之后独立判断的能力：552 人练习核查健康说法，约 8 天后 474 人在没有 AI 的情况下判断 16 条新说法，“先判断”组正确率 67.2%，“先看答案”组 70.0%，不用 AI 的对照组 68.4%，差异不显著。作者说明实验中的 AI 是脚本化且永远正确的，练习也很短，结论只针对这种交互顺序；他们建议把“界面让人做了什么”“人自己的感受”“没有辅助时能做到什么”分开评估。",
+   "url": "https://arxiv.org/abs/2612.05758",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Christoph Trattner, Tobias Jovall Wessel, Yelyzaveta Lysova, Alain Starke",
+     "platform": "arXiv 预印本（SFI MediaFutures, University of Bergen）",
+     "published": "2026-12-03",
+     "url": "https://arxiv.org/abs/2612.05758"
+    }
+   ]
+  },
+  {
+   "title": "Scott Alexander：被大多数人讨厌不等于错了——“酷的观点”和“对的观点”是两回事",
+   "summary": "Scott 认为 AI 争论里各派互相指责对方“被普通美国人讨厌”，却从不把三段论说完，默认了“受欢迎就是对”；他的判断是，一个人被全国人反对，只算一点点贝叶斯证据，民意带来的是现实麻烦，不是认知或道德上的错。他举的依据是多数人曾反对废奴、女性权利、民权和同性恋权利，十年前多数人也觉得担心 AI 很可笑；他承认在民主制度下被多数人讨厌确有实际代价，本文是他每日写作挑战下的短文。",
+   "url": "https://www.astralcodexten.com/p/real-americans-on-ai",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Scott Alexander",
+     "platform": "Astral Codex Ten",
+     "published": "2026-12-03",
+     "url": "https://www.astralcodexten.com/p/real-americans-on-ai"
+    }
+   ]
+  },
+  {
+   "title": "Rory Sutherland：企业把活推给顾客自助，省下的人工里藏着没成交的生意",
+   "summary": "Sutherland 认为企业算自动化的账时只记省下的人工，没算机会成本：线上手续繁琐到让人发怵，很多交易干脆没发生，而手里有钱的老年人受影响最大。他举的例子是妻子换车，二十年前打两三个电话就能转保险，这次光在线填表就花了至少 14 小时；他的判断是只有 Amazon 适合这套模式，因为它的用户清楚自己要什么、几乎每周都来、熟悉界面，一辈子只买十来次车的人需要的是人工服务。",
+   "url": "https://www.spectator.co.uk/article/just-bring-back-human-beings/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Rory Sutherland",
+     "platform": "The Spectator（Wiki Man 专栏）",
+     "published": "2026-12-02",
+     "url": "https://www.spectator.co.uk/article/just-bring-back-human-beings/"
+    }
+   ]
+  },
+  {
+   "title": "Tornike O.：高智力职业的隐性回报是“不用丢脸”，这份保险正在变贵",
+   "summary": "作者认为工程师、分析师这类工作的吸引力很大一部分在于不用推销、不用押上自己的钱、很少当众出丑，而很多问题卡住并不是缺聪明，是缺愿意承受被拒绝、冲突和看起来很蠢的人，所以回避尴尬的代价在上升。他引用 X 用户 @aporia9n 的例子：伦敦缺房子不需要超级智能也想得明白，卡住是因为现有房主和靠他们选票的地方政客各有利益；这是一篇观点短文，主要论点来自他引用的那条帖子。",
+   "url": "https://tornikeo.com/avoiding-embarrassment/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Tornike O.",
+     "platform": "个人博客",
+     "published": "2026-12-04",
+     "url": "https://tornikeo.com/avoiding-embarrassment/"
+    }
+   ]
+  },
+  {
    "title": "Scott Alexander：「软件的工程已完成」说反了——便宜的编程先扩散到小众个人用途，爆款要等其他技术条件成熟（回应 Freddie deBoer）",
-   "summary": "deBoer 认为 vibe-coding（用 AI 凭感觉写代码）让编程便宜了几个数量级，却没有出现成批的好软件或成功创业公司，说明该做的软件已经做完。Scott 部分同意：没有“革命性软件洪流”，但认为成本下降的结果是软件扩散到小众个人用途（他举了妻子针对自身 ADHD 写的烹饪应用、邻居的阅读教学应用、自己的文明游戏模组、Aella 的投票社交网站，均为个人自述案例）。他的论据：如果存在没人做的十亿美元软件，就等于硅谷把钱留在地上，不太可能；历史上新软件出现，通常因为底层技术刚到位（Facebook 2004 vs 1994、Uber 2009、Polymarket 2020、ChatGPT 2022，均出自文中），而不是前人偷懒。他预测下一批会依赖 2020 年代末才可行的条件，但也承认“能预测就已经是亿万富翁”。作者说明这是 Inkhaven 每日写作挑战下的短文，严谨度有限。",
+   "summary": "Scott 不同意 deBoer“编程便宜了这么多却没有一批好软件冒出来，说明该做的软件已经做完”的说法：他认为成本下降先让软件扩散到小众的个人用途，而新的爆款历来要等底层条件到位，不是前人偷懒没做。他举的例子是 Facebook 出现在 2004 年而不是 1994 年，Uber 在 2009 年，Polymarket 在 2020 年，以及身边人给自己写的 ADHD 烹饪应用、阅读教学应用和游戏模组；作者说明这是每日写作挑战下的短文，严谨度有限。",
    "url": "https://www.astralcodexten.com/p/the-project-of-software-has-always",
    "label": "作者自报",
    "sources": [
@@ -19,22 +139,8 @@
    ]
   },
   {
-   "title": "kave（LessWrong 转载）：什么时候算“生活变好了”？Trammell & Jones 新论文——用人们愿意为“活得更久”付的钱来衡量，而不是实际 GDP",
-   "summary": "文章解读 Philip Trammell 与 Charles Jones 的论文（作者推荐读原文，本条只读到 kave 的解读）。核心论点：实际 GDP 按基准年价格加总，会被“进步最慢的部门”主导（例：食物生产越来越高效，花费转向弦乐四重奏，GDP 增速反而主要由四重奏部门决定，删掉四重奏 GDP 增长更快，但福利更低）。替代思路：假设人们理性、边际上花一块钱和存一块钱同样值，就可以从统计生命价值（VSL，人们为降低死亡风险愿付的价格）和折现率、利率推算终身效用的增长率＝（不再在意未来的速度 − 等待时资金的增长率）+ VSL 的增长。依赖“人们理性、选择能暴露偏好”的假设；本条未读到论文全文与最终数值结论。",
-   "url": "https://www.lesswrong.com/posts/wd5uoZAAg9kES8hbB/life-is-getting-better-when-you-d-pay-more-to-keep-it-1",
-   "label": "转述",
-   "sources": [
-    {
-     "author": "kave",
-     "platform": "LessWrong（转载自其 Substack，原发 2026-05-03）",
-     "published": "2026-12-04",
-     "url": "https://www.lesswrong.com/posts/wd5uoZAAg9kES8hbB/life-is-getting-better-when-you-d-pay-more-to-keep-it-1"
-    }
-   ]
-  },
-  {
    "title": "eleweek：写作卡壳时打「TK」占位，继续往下写（LessWrong 转载）",
-   "summary": "TK 是新闻业旧时的占位符，意为“to come”（待补）；用 K 而不是 C，是因为“TK”在英文里几乎不会自然出现，发布前搜索即可找出所有遗漏。做法：遇到卡点（缺论据、写不好开头、想不起图表出处、不确定某个解释）就写“TK: 说明”并立刻继续，把问题交给之后的自己，以保持写作动量，批评模式留到修改时。文中称 Substack 编辑器内置对 TK 的支持和发布提醒。这是作者经验建议，未提供对照实验。",
+   "summary": "eleweek 建议写作卡住时（缺论据、开头写不好、想不起出处）就写下“TK: 备注”占位并马上往下写，把问题留到修改阶段，以保住写作的势头。TK 是新闻业的老占位符，意为“待补”，用 K 不用 C 是因为英文里几乎不会自然出现“TK”，发稿前一搜就能找全；文中称 Substack 编辑器内置了 TK 提醒，这是作者经验，没有对照数据。",
    "url": "https://www.lesswrong.com/posts/KGNbmBaqENKB6izar/tk-a-writing-hack-for-creative-microblocks",
    "label": "作者自报",
    "sources": [
