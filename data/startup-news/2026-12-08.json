@@ -1,0 +1,42 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-08",
+ "status": "已检查 X、Reddit（arctic-shift）、Hacker News、Product Hunt、YouTube、Indie Hackers；Reddit 官方接口失败已用备用渠道，Indie Hackers 读不到互动数",
+ "corrections": [],
+ "items": [
+  {
+   "title": "纽约时报以 3.3 亿美元现金收购 Letterboxd：免费+付费会员的观影社区，官方称已盈利",
+   "summary": "纽约时报公司 12-07 宣布以 3.3 亿美元全现金收购 2011 年创立的观影社区 Letterboxd，预计 2027 年一季度完成；称其独立运营已盈利，会员 3500 万，收购后仍免费使用并保留付费订阅，创始团队继续在奥克兰运营。卖方 Tiny 称 2023 年以 6000 万美元估值买入 60% 股份后，会员从 1000 万增至 3500 万、收入增至 3.8 倍（公司自报，未披露收入金额），本次无 earnout（按未来业绩分期付款）。",
+   "url": "https://www.nytco.com/press/letterboxd/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "The New York Times Company",
+     "platform": "官方公告",
+     "published": "2026-12-07",
+     "url": "https://www.nytco.com/press/letterboxd/"
+    },
+    {
+     "author": "Tiny Ltd.",
+     "platform": "投资者公告",
+     "published": "2026-12-07",
+     "url": "https://investors.tiny.com/news/news-details/2026/Tiny-Announces-Agreement-to-Sell-Letterboxd-to-The-New-York-Times-for-C471-Million/default.aspx"
+    }
+   ]
+  },
+  {
+   "title": "Freebuff 创始人自述：被 Claude Code 挤垮后改做「免费+广告」编程助手，称数周内广告年化收入 100 万美元",
+   "summary": "YC 2024 秋季批次创始人 @jahooma 称，原 CLI 编程代理被 Anthropic 同类产品压垮，员工和联合创始人相继离开；今年 3 月改为完全免费、靠广告收入运营，5 月换用 DeepSeek V4 后开始增长，自称几周内靠广告达到 100 万美元年化收入（按短期收入折算全年，未说明折算时段）、用户达 100 万、最近一周美国日活涨 25%。以上数字均为作者自报，无第三方数据；帖子同时在为 A 轮融资造势。",
+   "url": "https://x.com/jahooma/status/2129969685072654563",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "jahooma",
+     "platform": "X",
+     "published": "2026-12-08",
+     "url": "https://x.com/jahooma/status/2129969685072654563"
+    }
+   ]
+  }
+ ]
+}
