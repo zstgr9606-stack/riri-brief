@@ -1,0 +1,28 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-08",
+ "status": "已检查 Reddit 8 个版块（官方接口 403、RSS 429，改用 arctic-shift）及 HN、X、YouTube；仅 1 条够新鲜",
+ "corrections": [],
+ "items": [
+  {
+   "title": "剩鸡肉回热的怪味有名字：warmed-over flavor，是肉里的铁催化脂肪氧化",
+   "summary": "r/Cooking 一位自称禽肉厂产品开发的热评称：所有回热肉都会有这种味道，微波和水煮最明显；家里能做的是分块包紧、少接触氧气，温和回热，或做成炖菜、冷吃；普通迷迭香叶基本无效，厂里用的是迷迭香提取物。氧化机理有维基百科条目佐证，家庭做法属网友经验，评论者身份未核实。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1yf2m7q/off_flavors_from_reheating_chicken/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/Cooking 楼主及热评",
+     "platform": "Reddit",
+     "published": "2026-12-07",
+     "url": "https://www.reddit.com/r/Cooking/comments/1yf2m7q/off_flavors_from_reheating_chicken/"
+    },
+    {
+     "author": "Wikipedia",
+     "platform": "维基百科",
+     "published": "",
+     "url": "https://en.wikipedia.org/wiki/Warmed-over_flavor"
+    }
+   ]
+  }
+ ]
+}
