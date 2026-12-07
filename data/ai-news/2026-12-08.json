@@ -1,0 +1,88 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-08",
+ "status": "6 个平台均已检查（X、Reddit、Hacker News、GitHub、Product Hunt、YouTube）；Reddit r/singularity 接口多次报错，仅取到最近 25 帖",
+ "corrections": [],
+ "items": [
+  {
+   "title": "OpenAI 给 Codex 推出 Capture 插件：录制应用操作并剪成带字幕的演示视频，可附到 PR",
+   "summary": "OpenAI Developers 12-07 在 X 宣布 Capture 插件，称 Codex 能录制应用运行画面、剪辑并生成可分享的演示。帮助中心写明：在 Codex 的 Plugins 里安装，对话中 @Capture 描述要录的内容，可出截图、前后对比或短视频，支持隐私遮罩，审阅后可附到 GitHub PR 或 GitLab MR；企业版需管理员开启。Codex 官方 changelog 截至采集时未见 Capture 条目。Sulat 的五场景实测作者自述为 OpenAI 大使，不算独立评测。功能效果为官方自报。",
+   "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI Developers",
+     "platform": "X",
+     "published": "2026-12-07",
+     "url": "https://x.com/OpenAIDevs/status/2130036423755780118"
+    },
+    {
+     "author": "OpenAI",
+     "platform": "OpenAI 帮助中心",
+     "published": "",
+     "url": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex"
+    }
+   ]
+  },
+  {
+   "title": "Cohere 开放 Transcribe 2 语音转文字模型（Apache 2.0，含 450M 参数的 Nano 版，训练语言含普通话）",
+   "summary": "Cohere 12-07 发布 Transcribe 2（2B）和 Transcribe 2 Nano（450M），Apache 2.0 许可，权重在 Hugging Face；训练覆盖 14 种语言（含普通话、日语、韩语），新增词级时间戳、自动语种检测和逐字/清洁两种转写模式。官方称在 Hugging Face Open ASR 榜英文 7 个公开数据集上词错误率 4.39%，为开源模型第一（官方自报，未独立复核）。Simon Willison 当天在 Mac 上跑通两款模型并做了实时转写界面；模型本身不直接支持实时转写，他的方案是检测停顿后反复重算，会回改已出的词。",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Cohere",
+     "platform": "官方博客",
+     "published": "2026-12-07",
+     "url": "https://cohere.com/blog/transcribe-2"
+    },
+    {
+     "author": "Simon Willison",
+     "platform": "个人博客",
+     "published": "2026-12-07",
+     "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    }
+   ]
+  },
+  {
+   "title": "Notion 联合 OpenAI、微软、英伟达发起「可互通上下文」公开信：技能、指令、知识库应能跨智能体复用",
+   "summary": "Notion 12-07 在 X 称与 OpenAI、微软、英伟达合作推进 Interoperable Context。公开信写明：知识库、插件、技能、指令和智能体产出的文档应能通过通用格式在不同智能体间复用，点名 MCP、AGENTS.md、Agent Skills、Agent Plugins 等现有标准，承诺扩展支持并共同制定新标准；对话记录、记忆、个性化等可留在各平台内部。目前为承诺性质，没有新协议或时间表；公开信页面文本未列出完整签署方名单。",
+   "url": "https://interoperable-context.org/letter",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Interoperable Context",
+     "platform": "公开信",
+     "published": "2026-12-07",
+     "url": "https://interoperable-context.org/letter"
+    },
+    {
+     "author": "Notion",
+     "platform": "X",
+     "published": "2026-12-07",
+     "url": "https://x.com/NotionHQ/status/2130002384978141426"
+    }
+   ]
+  },
+  {
+   "title": "Grok Build 云端智能体默认多人协作：在 Slack、Teams、Linear、Jira、GitHub 里 @Build，队友可共同指挥同一个智能体",
+   "summary": "Grok Build 12-07 更新日志称：在共享场景发起的云端智能体以团队服务账号运行，按各自用户的授权、署名和计费执行，个人凭据不挂到智能体虚拟机上；队友可在线程里补充信息或改方向，智能体即时回复、发进度，需要权限时在线程里找对应的人。效果为官方描述。",
+   "url": "https://cursor.com/changelog/multiplayer-slack",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Grok Build",
+     "platform": "官方更新日志",
+     "published": "2026-12-07",
+     "url": "https://cursor.com/changelog/multiplayer-slack"
+    },
+    {
+     "author": "Grok Build",
+     "platform": "X",
+     "published": "2026-12-07",
+     "url": "https://x.com/build/status/2130018821020987417"
+    }
+   ]
+  }
+ ]
+}
