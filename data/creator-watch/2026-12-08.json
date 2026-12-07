@@ -1,0 +1,102 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-08",
+ "status": "已检查 X（5 人）、YouTube RSS（4 个频道）、B站（李厂长、木子、黄白）、小红书（李厂长、黄白、木子）、GitHub（黄白、Marc Lou、Zara）、Zara Substack、Marc Lou 周报/Reddit/Hacker News/Bluesky、Product Hunt @marclou。小红书为访客读取，笔记原链被屏蔽。李厂长 B站经公共 RSSHub 读到的列表最新是 12-02「实战圈招募」，没有上次记录的 12-05 视频 BV1Daksz1EkN，这一路不能完全排除漏列；李厂长的 YouTube、X、小红书在上次位置之后无新作品。Reddit u/marclouv 在 12-08 02:07（北京时间）有一条 r/selfhosted 帖，标题和正文均被版主移除，读不到具体内容，不能当成没有更新。Product Hunt 本次已打开 @marclou 主页（已登录），Maker History 最新是 2026-10 的 SmallDeskEnergy，论坛动态为数月前，近时段无新发布。GitHub 无新仓库或发布说明；Zara follow-builders 仍是 github-actions 定时更新。Marc Lou 一条 X 帖「yes Neon is good, but have you tried @DanKulkov?」是通话截图玩笑，未单列。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "木子不写代码：谷歌「Antigravity」零基础教程，从安装到智能体蜂群",
+   "summary": "木子 12-07 发布零基础系统教程，带你掌握谷歌智能体 Antigravity：安装登录、认识界面；选模型（Gemini 4 Neon、Carbon 和 Claude）；特有玩法 Orchestrator（两个模型搭档）和语音对话；中文界面的两类汉化做法及区别；从空文件夹开始的实战，以及一句话 /swarm 拉起四个智能体分工。YouTube、B站、X、小红书同步。",
+   "url": "https://www.youtube.com/watch?v=nUxCRVB6DVc",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "木子不写代码",
+     "platform": "YouTube",
+     "published": "2026-12-07",
+     "url": "https://www.youtube.com/watch?v=nUxCRVB6DVc"
+    },
+    {
+     "author": "木子不写代码",
+     "platform": "B站",
+     "published": "2026-12-07",
+     "url": "https://www.bilibili.com/video/BV1TBk1zAEwE"
+    },
+    {
+     "author": "木子不写代码",
+     "platform": "X",
+     "published": "2026-12-07",
+     "url": "https://x.com/ai_muzi/status/2129878592364687754"
+    },
+    {
+     "author": "木子不写代码",
+     "platform": "小红书",
+     "published": "2026-12-07",
+     "url": "https://www.xiaohongshu.com/user/profile/62972c5f00000000210299fd"
+    }
+   ]
+  },
+  {
+   "title": "木子不写代码：Orchestrator 用 Carbon 计划、Neon 执行，另有更省 Token 的搭配",
+   "summary": "木子在 X 补充：Carbon 在基准测试里综合得分不如 Neon，但她在 Neon 效果不满意时切换 Carbon，往往效果很不错，因此 Orchestrator 是 Carbon 计划 + Neon 执行。她还给出一个特别省 Token、效果也不错的方式：Neon 计划 + Hydrogen 执行。",
+   "url": "https://x.com/ai_muzi/status/2129917568295063993",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "木子不写代码",
+     "platform": "X",
+     "published": "2026-12-07",
+     "url": "https://x.com/ai_muzi/status/2129917568295063993"
+    }
+   ]
+  },
+  {
+   "title": "黄白：2 分钟看懂，如何用手机做出体感小游戏",
+   "summary": "黄白想做晃一下手机就能给鸡蛋翻面的小游戏，在手机上把想法发给 AI，先在云端做出能玩的版本。试玩时手腕抬轻了蛋翻不过去，劲大了又会飞出锅，她一边玩一边让 AI 调，直到轻轻抬一下手腕，蛋能翻过去再落回锅里。手感调顺后，她发了一张设计图，把画面换成浅绿底、黑锅木柄，最后把游戏发布成网页，手机打开就能玩。B站与小红书同题。",
+   "url": "https://www.bilibili.com/video/BV12akXzJEJ9",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "B站",
+     "published": "2026-12-07",
+     "url": "https://www.bilibili.com/video/BV12akXzJEJ9"
+    },
+    {
+     "author": "黄白",
+     "platform": "小红书",
+     "published": "2026-12-07",
+     "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：TrustMRR 上 $1k+ 创业公司的主要营销渠道",
+   "summary": "Marc 发帖列出 TrustMRR 上 30 天收入 $1k+ 的 399 家创业公司所标注的营销渠道（可多选）：SEO 60%、Instagram 32%、Blog 31%、X 30%、Content marketing 28%。配图标题为 How $1k+ startups market，精确值为 SEO 60.4%、Instagram 31.6%、Blog 31.1%、X / Twitter 29.8%、Content marketing 28.1%，图上日期为 15 Nov 2026。同文也发在 Bluesky。",
+   "url": "https://x.com/marclou/status/2129904260192358694",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-07",
+     "url": "https://x.com/marclou/status/2129904260192358694"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：mailcheap.ai 一周 DataFast 报告，访客下降但收入上升",
+   "summary": "Marc 配文「Slow and steady wins the race」，附图是 DataFast 给 mailcheap.ai 的报告（30 Nov – 06 Dec）：访客 3,647（-20.1%），收入 $1,956.89（+84.6%），其中新订阅 $1,230（+136.1%）、续费 $726.89（+34.9%）、退款 $38（-80.4%）；每访客收入 $0.34（+195.6%），转化率 0.55%（+31.8%），跳出率 62%（-0.6%），平均停留 2 分 29 秒（+15.6%）。",
+   "url": "https://x.com/marclou/status/2129862492948156775",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-07",
+     "url": "https://x.com/marclou/status/2129862492948156775"
+    }
+   ]
+  }
+ ]
+}
