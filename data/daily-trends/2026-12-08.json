@@ -1,0 +1,64 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-08",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道；产品、AI 工具和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "美国政府停摆倒计时：特朗普称若停摆将从亚欧非撤军、停止对乌克兰援助",
+   "summary": "联邦政府拨款将于 2026-12-11（周五）午夜到期。特朗普 12-07 在 Truth Social 发帖称，若民主党「迫使停摆」，美国将被迫把军队从亚洲、欧洲（含乌克兰和北约）、非洲等地撤出，也将无法再提供包括对乌克兰在内的外援。众议院共和党领导层正准备一份延至 3 月 31 日的短期拨款案。撤军为表态，帖文原文经 The Independent 引述。",
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-threat-democrats-government-shutdown-b3098331.html",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Andrew Feinberg（The Independent）",
+     "platform": "independent.co.uk",
+     "published": "2026-12-07",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-threat-democrats-government-shutdown-b3098331.html"
+    }
+   ]
+  },
+  {
+   "title": "DoorDash 遭入侵，HIBP 称 2.73 亿用户的姓名、电话、收货地址外泄",
+   "summary": "数据泄露通知服务 Have I Been Pwned 拿到 DoorDash 11 月被盗数据副本，涉及超 2.73 亿用户的姓名、邮箱、电话和配送地址。DoorDash 声明称黑客「使用 AI 工具」利用未说明的漏洞获取数据，已封堵修补并通知受影响用户。2.73 亿为 HIBP 统计，DoorDash 未回应是否认可。",
+   "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Zack Whittaker（TechCrunch）",
+     "platform": "techcrunch.com",
+     "published": "2026-12-07",
+     "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+    }
+   ]
+  },
+  {
+   "title": "纽约华裔厨师地铁遇袭身亡案：17 岁嫌犯罪名升级为二级谋杀",
+   "summary": "42 岁厨师 Liang Jie Cai 11-25 在布鲁克林地铁遭殴打，12-04 不治。布鲁克林地区检察官 12-07 称，法医认定为他杀后，大陪审团把 17 岁嫌犯罪名升级为二级谋杀、一级过失杀人等；案发时 12 岁的另一名男孩在家事法庭被追加二级谋杀等指控，法官拒绝把他转入封闭式羁押。",
+   "url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Minyvonne Burke、Shayna Jacobs、Sam Brock（NBC News）",
+     "platform": "nbcnews.com",
+     "published": "2026-12-07",
+     "url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351"
+    }
+   ]
+  },
+  {
+   "title": "白宫拟用 TikTok 儿童隐私和解金支付华盛顿建设项目，共和党参议员称应调查",
+   "summary": "副总统万斯 12-07 为用 TikTok 儿童隐私和解金等法律和解款资助特朗普的华盛顿「美化」工程辩护；司法部长布兰奇称质疑「荒谬」，称国会已授予司法部和解权。共和党参议员科宁称应调查，因为拨款权属于国会。具体项目金额未在报道中核到。",
+   "url": "https://www.cnn.com/2026/12/06/politics/white-house-tiktok-settlement-trump-renovation-projects",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "CNN",
+     "platform": "cnn.com",
+     "published": "2026-12-07",
+     "url": "https://www.cnn.com/2026/12/06/politics/white-house-tiktok-settlement-trump-renovation-projects"
+    }
+   ]
+  }
+ ]
+}
