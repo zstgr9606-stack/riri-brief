@@ -1,0 +1,50 @@
+{
+ "bot": "Go Global",
+ "date": "2026-12-09",
+ "status": "已检查 Reddit 九个板块（arctic-shift 分页抓取；r/SaaS、r/startups、r/SideProject 部分时段因接口限流 422 未补齐）、Indie Hackers（只读到最新列表标题，搜索无窗口内案例）、Hacker News Algolia、X（三轮搜索）、Starter Story（无法确认近 7 天日期，跳过）、Lenny’s Newsletter（窗口内无跨市场案例）。本期 3 条，不凑数。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "作者称韩国古迹 GPS 语音导览 App Yaegi 5 周：198 台设备打开、9 台走完；走完的 9 人里 7 人来自庆州民宿和小店里的二维码卡片，线上来的几乎没人走完",
+   "summary": "韩国大邱的独立开发者做了面向游客的 GPS 语音导览（首尔宫殿、庆州、釜山老城），提供英、韩、中、日四种语言，每条路线第一站免费。作者称 10-31 至 12-07（排除自己手机）：198 台设备打开、86 台开始路线（43%）、9 台走完（约占开始者 10%），6 个评分均 5 星；付费 12-02 才上线，至今几乎零销售。走完的 9 人里 7 人来自他放在庆州民宿和商店的小二维码卡片；最好的短视频约 1,700 次播放，首周所有视频合计只带来约 3 次访问。他还称一款流行的韩国地图 App 会跳过小巷和海边步道，因此每段路线改按步行导航核对；指着眼前实物讲的稿子比讲朝代年份更留得住人；“跳过”按钮多在开头寒暄处被按，已删掉开场。样本很小，分语言、分国籍数据帖内未给，数字仅作者自报。",
+   "url": "https://www.reddit.com/r/SideProject/comments/1yfverg/yaegi_gps_audio_walks_for_koreas_historic_sites/",
+   "label": "作者自报|已读原文",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/SideProject",
+     "published": "2026-12-08",
+     "url": "https://www.reddit.com/r/SideProject/comments/1yfverg/yaegi_gps_audio_walks_for_koreas_historic_sites/"
+    }
+   ]
+  },
+  {
+   "title": "作者称在印度卖 AEO 工具：聊过的代理商都已自建内部工具，愿付钱的是早期创始人；改收 $1 可退款候补名单，24 小时 10 人付款",
+   "summary": "r/startups 发帖人在做 AEO（让品牌在 ChatGPT、Google AI 等回答中被提及和引用）工具。他与 15–20 位创始人和代理商交流后发现，代理商都已搭了够用的内部工具。他的看法（自称“至少在印度”）：中小代理商钱主要花在人上，付费工具多用于美国和欧洲客户的项目，因为那些客户为速度买单；在印度和亚洲大部分地方，代理商只做到让客户满意为止；早期创始人则愿意花钱。他把候补名单改为 $1、随时可退，首 24 小时 10 人付款。市场差异是基于访谈的作者看法，无分市场付费数据；10 人的地区分布未写。",
+   "url": "https://www.reddit.com/r/startups/comments/1ydapl0/i_charged_1_to_join_my_waitlist_10_people_paid_in/",
+   "label": "作者自报|已读原文",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/startups",
+     "published": "2026-12-05",
+     "url": "https://www.reddit.com/r/startups/comments/1ydapl0/i_charged_1_to_join_my_waitlist_10_people_paid_in/"
+    }
+   ]
+  },
+  {
+   "title": "Storyverse 创始人称公司 3 个月做出超 $100 万微短剧订单，判断“中国微短剧市场已饱和、美国还很开放”（市场数据多为作者转述中文媒体，原文未读）",
+   "summary": "X 用户 @jessestoryverse 发长文称 Storyverse 3 个月内微短剧订单额超 $100 万，并招募创作者。他转述的中美差异：中国 AI 漫剧承制价从 2024 年每分钟 3,000–5,000 元降到 2026 年初 500–1,000 元；某郑州制片人称 5,000 万热度剧的分账从 100–150 万元降到 40–60 万元；作者称监管 12-02 要求大幅压缩“霸总”等题材；美国约占海外约 $30 亿市场的一半；一位业内高管称 70–80% 素材过不了海外平台审核。作者认为 $100 万是团队规模的数字，单人先以 $10 万为目标。$100 万订单的构成和成本未披露，仅公司自报；中文媒体数据本期未读原文。",
+   "url": "https://x.com/jessestoryverse/status/2129000925847335048",
+   "label": "公司自述|转述",
+   "sources": [
+    {
+     "author": "jessestoryverse",
+     "platform": "X",
+     "published": "2026-12-05",
+     "url": "https://x.com/jessestoryverse/status/2129000925847335048"
+    }
+   ]
+  }
+ ]
+}
