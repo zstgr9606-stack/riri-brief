@@ -1,0 +1,54 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-09",
+ "status": "已检查 X、Reddit、Hacker News、Product Hunt、YouTube、Indie Hackers；Reddit 官方接口读取失败，已改用 arctic-shift 存档；YouTube 无近 24 小时达标视频",
+ "corrections": [],
+ "items": [
+  {
+   "title": "转述（未读到 The Information 原文）：美国一家工业企业称要自建 CRM，把 Salesforce 年费从约 700 万压到 300 万美元，席位数不变",
+   "summary": "据 AktienCheck、Wall St Engine 转述 The Information 报道：一家美国工业企业 1,000 多个席位的 Salesforce 年费从约 700 万降到 300 万美元（约 57% 折扣），消息来源是一名顾问，称以往最大折扣一般为合同额 10–15%。报道还称，Salesforce 拟对客户用 Claude 等外部 AI 读取其数据另行收费，引发客户不满，有顾问称 6 份计划中的合同因未来费用无法预估而告吹，该收费现已部分收回。单一顾问说法，客户名称未公开，Salesforce 未正式回应。",
+   "url": "https://www.theinformation.com/articles/salesforces-claude-tax-backfired-customers",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "The Information（Laura Bratton）",
+     "platform": "The Information（付费，原文未读）",
+     "published": "",
+     "url": "https://www.theinformation.com/articles/salesforces-claude-tax-backfired-customers"
+    },
+    {
+     "author": "aktiencheck.de Redaktion",
+     "platform": "AktienCheck",
+     "published": "2026-12-08",
+     "url": "https://aktiencheck.de/artikel/salesforce-kunde-rabatt-57-prozent-eigenbau-ki-maut-2026-12-08"
+    },
+    {
+     "author": "Wall St Engine",
+     "platform": "X",
+     "published": "2026-12-08",
+     "url": "https://x.com/wallstengine/status/2130392574557032598"
+    }
+   ]
+  },
+  {
+   "title": "Cloudflare 官方：R2 标准存储 2027 年起从 0.015 涨到 0.0185 美元/GB·月，出站流量继续免费",
+   "summary": "Cloudflare 更新日志称，因全球硬件成本上涨，R2 标准存储单价上调约 23%：2027-01-01 起新订阅的按量付费用户用新价，此前已订阅的按量付费用户 2027-03-15 起改新价，合同客户续约前不变；低频存储、请求费和出站流量（egress）价格均不变。",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Cloudflare",
+     "platform": "官方文档",
+     "published": "2026-12-08",
+     "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/"
+    },
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "2026-12-08",
+     "url": "https://news.ycombinator.com/item?id=50809372"
+    }
+   ]
+  }
+ ]
+}
