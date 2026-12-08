@@ -1,0 +1,83 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-09",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道；产品、AI 工具和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "德国萨克森-安哈尔特州选出另类选择党（AfD）州长，为二战后首个极右翼执政的州",
+   "summary": "2026-12-08 萨克森-安哈尔特州议会秘密投票第二轮，AfD 的 Ulrich Siegmund 获 44 票当选州长，比第一轮多 3 票，其中 5 票来自 AfD 以外议员。社民党和绿党此前同意支持基民盟候选人以阻止 AfD 执政。他将领导少数派政府，可在个别立法上争取 BSW 支持。AfD 党首魏德尔称这是「历史性的一天」，总理默茨称这是德国「深刻的转折点」。",
+   "url": "https://www.dw.com/en/germanys-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "DW",
+     "platform": "dw.com",
+     "published": "2026-12-08",
+     "url": "https://www.dw.com/en/germanys-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209"
+    },
+    {
+     "author": "AP",
+     "platform": "apnews.com",
+     "published": "2026-12-08",
+     "url": "https://apnews.com/article/germany-far-right-alternative-for-germany-afd-85c284538c12f85fe6049dab4bfa8ac2"
+    }
+   ]
+  },
+  {
+   "title": "🔄 更新 美司法部公布替代起诉书：指控中国籍商人邵书伟为 Megaspeed 及中国客户转运英伟达服务器",
+   "summary": "美国司法部 2026-12-08 公布纽约南区替代起诉书（superseding indictment），指控 52 岁中国公民 Shuwei「Sam」Shao 与 2026 年 3 月已被起诉的 Liaw、Chang 合谋，把搭载英伟达技术的高性能服务器转运到中国，违反美国出口管制，并用自己的公司作幌子掩盖订单实为 Megaspeed 及中国客户所下。Liaw 在押候审，Chang 和 Shao 在逃。指控尚未经法庭认定。",
+   "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "美国司法部公共事务办公室",
+     "platform": "justice.gov",
+     "published": "2026-12-08",
+     "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+    },
+    {
+     "author": "Eric Tucker、Alanna Durkin Richer（AP）",
+     "platform": "apnews.com",
+     "published": "2026-12-08",
+     "url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5"
+    }
+   ],
+   "new_since": "司法部 12-08 正式公布替代起诉书，首次以刑事指控点名 Megaspeed 相关订单，新增被告 Shuwei Shao（中国籍，在逃）。",
+   "prior": [
+    {
+     "title": "🔄 美司法部长布兰奇：司法部「完全没有」证据证明黄仁勋或英伟达犯罪",
+     "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
+    }
+   ]
+  },
+  {
+   "title": "奥卡西奥-科尔特斯宣布 2028 年竞选舒默的纽约州参议员席位，不参选总统",
+   "summary": "美国众议员奥卡西奥-科尔特斯（AOC）2026-12-08 宣布将于 2028 年竞选参议院民主党领袖舒默的纽约州席位，放弃竞选总统。AP 称此举让民主党总统提名竞争中的进步派位置出现空缺。舒默 12-07 已宣布 2028 年不再连任。",
+   "url": "https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "AP",
+     "platform": "apnews.com",
+     "published": "2026-12-08",
+     "url": "https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c"
+    }
+   ]
+  },
+  {
+   "title": "英格兰和威尔士将立法：成年人与 16 岁以下儿童发生性行为，无论是否同意均以强奸罪起诉",
+   "summary": "据 The Guardian，英国司法部宣布新法将于 2027 年 3 月生效：18 岁及以上成年人与 13–15 岁儿童发生性行为，检方不再需要证明对方不同意即可以强奸罪定罪，最高刑期由 14 年提高到终身监禁；检方仍须证明被告并非合理地相信对方已满 16 岁。年龄相近青少年关系如何适用将另行咨询。这是落实 Casey 关于团伙性儿童性剥削审计的建议。",
+   "url": "https://www.theguardian.com/society/2026/dec/08/adults-sex-children-under-16s-rape-charge-consent",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Caroline Davies（The Guardian）",
+     "platform": "theguardian.com",
+     "published": "2026-12-08",
+     "url": "https://www.theguardian.com/society/2026/dec/08/adults-sex-children-under-16s-rape-charge-consent"
+    }
+   ]
+  }
+ ]
+}
