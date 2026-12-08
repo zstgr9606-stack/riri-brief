@@ -1,0 +1,62 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-09",
+ "status": "6 个平台均已检查；Reddit 部分版块接口超时，仅取到最近帖子",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Google 发布 Nano Banana 3 图像模型：可按对象单独改图、拆图层、透明背景，Gemini 应用全球免费上线",
+   "summary": "Google 官方博客称可点选、涂抹或用提示词圈出单个对象只改它，把平面图拆成背景/物体/文字图层并补全被遮挡部分，按 hex 色值改色、按字体名改字，输出透明背景；API 和 Google Flow 可输出 SVG，文字可直接编辑。Gemini 应用、Google 搜索面向所有人上线；Gemini API 需付费层，AI Studio 需付费 key 或 AI Pro/Ultra。能力描述均为官方自报，博客未写 API 价格。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Google",
+     "platform": "官方博客",
+     "published": "2026-12-08",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "author": "Google DeepMind",
+     "platform": "X",
+     "published": "2026-12-08",
+     "url": "https://x.com/GoogleDeepMind/status/2130347348953845824"
+    }
+   ]
+  },
+  {
+   "title": "Notion 推出 Custom Blocks 测试版：用 Notion Agent 或编程智能体做可连实时数据的自定义块、视图和整页（仅 Business/Enterprise）",
+   "summary": "帮助中心写明三种类型：页面内自定义块、数据库里的代码驱动视图、全屏自定义页，可连接实时 Notion 数据，使用者只能看到自己本来有权限的数据；限 Business 和 Enterprise 套餐，工作区需开启 Workers。效果为官方描述，未见第三方反馈。",
+   "url": "https://www.notion.com/help/custom-blocks",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Notion",
+     "platform": "帮助中心",
+     "published": "",
+     "url": "https://www.notion.com/help/custom-blocks"
+    },
+    {
+     "author": "Notion",
+     "platform": "X",
+     "published": "2026-12-08",
+     "url": "https://x.com/NotionHQ/status/2130372794101932270"
+    }
+   ]
+  },
+  {
+   "title": "🔁 补看 OpenRouter《State of AI 2026》：智能体占平台 79% 的 token，开放权重模型占 78% token 但花费不到三成",
+   "summary": "基于 2025-12 至 2026-11 的 3.13 千万亿 token：11 月智能体类 API key 发送 79% 的 token（去年 12 月 19%）；10 月平均每次智能体请求 8.62 万 token，人类类约 3,500；11-23 那周开放权重模型处理 78% 的 token，闭源模型仍占近四分之三花费；未缓存输入均价约为缓存输入的 8 倍，输出约 28 倍。仅代表 OpenRouter 单一平台；页面未标发布日期。",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenRouter",
+     "platform": "官方报告",
+     "published": "",
+     "url": "https://openrouter.ai/state-of-ai/2026"
+    }
+   ]
+  }
+ ]
+}

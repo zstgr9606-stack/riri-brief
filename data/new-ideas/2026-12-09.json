@@ -1,0 +1,104 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-09",
+ "status": "窗口 12-05 07:00 至 12-09 早上（北京时间）：16 位思想者均已查主渠道、X、网络搜索和 YouTube 四项，X 账号 13/13；热议 5/5（Hacker News、X 搜索、LessWrong/Substack/Works in Progress/Construction Physics、Reddit、新研究）。受限项：mattridley.co.uk/blog、gurwinder.blog 的 feed 与 archive 路径返回 404，已用 Rational Optimist Society、gurwinder.blog 首页及其 Substack 归档接口和搜索补查；fs.blog 官方转录为会员专享，Ron Johnson 一期改用第三方全文转录并用本地转写交叉核对。热度数字为 12-09 07:15（北京时间）采集。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Scott Alexander：把结果拆成几步再相乘，会把概率系统性压低——诚实预测时偏差不大，论战者手里要警惕",
+   "summary": "Pinker 回应 Scott 时把“AI 消灭人类”拆成 6 步、假设每步 50%，得出总概率不到 2%；Scott 指出 Nate Silver 2015 年用同样办法算出特朗普拿下共和党提名的概率不到 2%，特朗普后来赢了。他复述 Yudkowsky 的“多阶段谬误”三种失效方式：各步可能高度相关；人不愿给出 90% 以上的概率，多列显而易见的步骤会拉低乘积；结果可能通过清单外的路径发生。他用 Claude 做了一个自称为较弱的实验：20 个问题上，分步估计平均比直接估计低约 25%（相对值，如 10% 降到 7.5%），尽量多拆步骤后差距约 40%（相对值）；AI 在 2100 年前杀死所有人类一例由 8% 降到 4%。结论是分步仍是诚实预测者的有用工具，但在想证明某事极不可能的论战者手里应极度怀疑。实验对象是 Claude 而非人类预测者。",
+   "url": "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Scott Alexander",
+     "platform": "Astral Codex Ten",
+     "published": "2026-12-08",
+     "url": "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy"
+    }
+   ]
+  },
+  {
+   "title": "The Knowledge Project × 前 Apple 零售高管 Ron Johnson：先找出真正的障碍，再从别的领域借解法",
+   "summary": "Johnson 讲 Apple Store 的设计：要争取的是从没买过电脑的 95%，他说要先找出最大的障碍，结论是人们对技术的恐惧——怕花几千美元买一台不知道怎么用的设备，所以要设计的不是卖产品的店，而是消除恐惧的店；店的后半部是免费课程、一对一培训和 Genius Bar。设计客户体验时，他问约 18 个背景各异的人各自体验最好的一次是什么，16 人说是酒店，由此得出“酒店不卖东西，酒店服务人”；Genius Bar 的原型是酒店吧台，把友好、什么酒都会调的调酒师换成友好、什么技术问题都能答的人。这是当事人的事后回忆，没有对照数据。",
+   "url": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
+   "label": "当事人自述",
+   "sources": [
+    {
+     "author": "The Knowledge Project（主持 Shane Parrish，嘉宾 Ron Johnson）",
+     "platform": "fs.blog",
+     "published": "2026-12-08",
+     "url": "https://fs.blog/knowledge-project-podcast/ron-johnson/"
+    },
+    {
+     "author": "The Knowledge Project",
+     "platform": "YouTube",
+     "published": "2026-12-08",
+     "url": "https://www.youtube.com/watch?v=EiSUwcyKzCU"
+    }
+   ]
+  },
+  {
+   "title": "Cal Newport：纸上头脑风暴的“列出 → 分析 → 学习”循环",
+   "summary": "Newport 把“头脑风暴”限定为想出有实质价值的新东西，或解决工作、生活中不明显的问题。他认为聊天机器人在这类任务上不够用：听起来合理不等于有专业判断，输出也更同质化（他转述《纽约时报》评论中对 37 万多份大学申请文书的分析，原文未读）。他的纸上流程：列出所有相关想法，扩展有限的工作记忆；试写一个候选方案并批注问题；找出自己理解中的“暗区”，即卡住的地方缺的那块知识，针对性去学；再回到列出和分析，反复循环，同一个难题用一本专用笔记本持续推进。他说这套流程是做应用数学证明时练出来的，是个人方法，没有对照实验。",
+   "url": "https://www.youtube.com/watch?v=X-nwA-qZkt8",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Cal Newport",
+     "platform": "YouTube（Deep Questions）",
+     "published": "2026-12-07",
+     "url": "https://www.youtube.com/watch?v=X-nwA-qZkt8"
+    }
+   ]
+  },
+  {
+   "title": "Adam Mastroianni：人生的大道理就那么几个，难点不是学会，而是相信",
+   "summary": "Mastroianni 说他目睹一场车祸后发誓不再把生命当作理所当然，半年后发现自己什么都没改变，这个道理他已学会又忘记至少六次。他认为人生的“秘密”大概只有七个左右，本身“10% 是格言，90% 是‘说真的’”；到了 35 岁，剩下要学的道理不多，要去相信的道理却很多。他提出，反复忘记再学会像心智版的淘金：同一个道理反复出现，说明它确实是真道理。他借神经科学家 Hoel 的假说，把故事看作“醒着的梦”，并推测人挑故事是在找这些道理；这些解释是作者推测，没有数据支持。",
+   "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Adam Mastroianni",
+     "platform": "Experimental History",
+     "published": "2026-12-09",
+     "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can"
+    }
+   ]
+  },
+  {
+   "title": "Richard Ngo：保护信念 vs 追求目标——人会靠转移注意力维护某些信念和身份",
+   "summary": "Ngo 观察到，人们面对威胁某个信念的证据时，常见反应是转移话题、分心、生气、找借口、事后忘记；他认为信念更新要经过注意力这一关。身份也可以通过行动来保护，例如为了维护“我是个善良的人”而捐钱给无家可归者：真正关心对方福祉的人会想知道捐钱是否反而有害，只想维护身份的人则会回避这类信息。他的概括是：受保护的信念保护的是它自己，目标保护的是它所代表的结果。Ngo 说明类似观点 Anna Salamon 十年前就讨论过；评论区有人认为这与动机性推理、确认偏误重叠，不确定是否需要新词。",
+   "url": "https://www.lesswrong.com/posts/hbxJHj3sAPT9LjLzJ/protecting-beliefs-vs-pursuing-goals",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Richard Ngo",
+     "platform": "LessWrong",
+     "published": "2026-12-06",
+     "url": "https://www.lesswrong.com/posts/hbxJHj3sAPT9LjLzJ/protecting-beliefs-vs-pursuing-goals"
+    }
+   ]
+  },
+  {
+   "title": "Raymond Douglas、Owen Cotton-Barratt：框架内批评 vs 框架外批评",
+   "summary": "作者区分两类批评：框架内批评默认对方的目标和前提，只指出怎样在这套框架里做得更好；框架外批评不接受这些前提。他们认为人们说“欢迎批评”时通常指前者，因为它容易消化；后者不该总是开放，其中有不少恶意批评，但它有时极有价值，因为任何框架几乎都有盲点。他们建议接收框架外批评时做“智识搭桥”：尽量深入批评者的视角，再看其中哪些部分能放进一个更高层、双方共享的框架。原文举例集中在 AI 对齐、有效利他等社群争论，是一个区分概念，没有实证数据。",
+   "url": "https://legacymode.substack.com/p/in-frame-vs-out-of-frame-critique",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Raymond Douglas、Owen Cotton-Barratt",
+     "platform": "Legacy Mode（Substack）",
+     "published": "2026-12-07",
+     "url": "https://legacymode.substack.com/p/in-frame-vs-out-of-frame-critique"
+    },
+    {
+     "author": "Raymond Douglas、Owen Cotton-Barratt",
+     "platform": "LessWrong（转帖）",
+     "published": "2026-12-07",
+     "url": "https://www.lesswrong.com/posts/mzngtPHxwbgRh5n2n/in-frame-vs-out-of-frame-critique"
+    }
+   ]
+  }
+ ]
+}
