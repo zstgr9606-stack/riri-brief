@@ -1,0 +1,122 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-09",
+ "status": "已检查 X（5 人）、YouTube RSS（4 个频道）、B站（李厂长、木子、黄白）、小红书（李厂长、黄白、木子）、GitHub（黄白、Marc Lou、Zara）、Zara Substack、Marc Lou 周报/Reddit/Hacker News/Bluesky、Product Hunt @marclou。小红书为访客读取，笔记原链被屏蔽，只能链到主页。李厂长 B站经公共 RSSHub 读到的列表最新仍是 12-02「实战圈招募」，没有上次记录的 12-05 视频 BV1Daksz1EkN，这一路不能完全排除漏列；李厂长的 YouTube、X、小红书在上次位置之后无新作品。Reddit u/marclouv 最新仍是 12-08 02:07（北京时间）那条被版主移除、读不到内容的 r/selfhosted 帖，之后无新帖。Product Hunt 本次已打开 @marclou 主页（已登录），最新发布仍是 2026-10 的 SmallDeskEnergy，无新发布。GitHub：黄白新公开仓库 pixel-studio-workbench（像素工作室），提交者账号为 yaozu2002-dev；Zara follow-builders 仍是 github-actions 定时更新。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "黄白：一个人做出爆款穿越短剧，3 个步骤全解析",
+   "summary": "黄白在 B站发布新视频，讲一个人怎么做出穿越短剧。她用这套流程拍了《持AI入宋》，设想带着 AI 穿到宋朝会发生什么。视频里既有成片，也有制作过程：用 DreamScript 写剧本、做角色和场景，再用智能预演看镜头怎么接。",
+   "url": "https://www.bilibili.com/video/BV1e2kZzLEWm",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "B站",
+     "published": "2026-12-08",
+     "url": "https://www.bilibili.com/video/BV1e2kZzLEWm"
+    }
+   ]
+  },
+  {
+   "title": "黄白：GitHub 新公开「像素工作室」工作台（Skill 可用版）",
+   "summary": "黄白的 GitHub 账号 huangbai-AI 新公开仓库 pixel-studio-workbench，并发布 v1.0.0。它沿用五岗位工作台（文案、剪辑师、设计师、运营、程序员）的页面和操作顺序，把主要演示入口接入本机 Skill 服务：文案岗位调用随附的黄白写稿 Skill 生成大纲和脚本；剪辑师读取内置原片的采样画面，按剪辑 Skill 给出带时间点的审片意见（最多采样 36 帧，不检查音频）；设计师调用 Codex 原生图片生成，输出三种画幅的图片；程序员根据描述生成指令型 SKILL.md。需要 macOS、Python 3.10+ 和已登录的 Codex CLI，在本机运行。该仓库唯一一次提交的作者账号是 yaozu2002-dev。",
+   "url": "https://github.com/huangbai-AI/pixel-studio-workbench",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-08",
+     "url": "https://github.com/huangbai-AI/pixel-studio-workbench"
+    }
+   ]
+  },
+  {
+   "title": "木子不写代码：推荐「容易」分享的从 0 到 37 万粉 AI 自媒体长文",
+   "summary": "木子在 X 引用「这很容易」（@itssoeasy666）的 X 长文《自媒体很容易！——如何从 0 到 1 在半年时间内做出一个有商业变现价值的 AI 自媒体》，说对方分享了从 0 做到 37 万粉的全过程，包括如何做访谈内容、变现模式、商单报价，「没想到这么真诚，我也学到了很多」。",
+   "url": "https://x.com/ai_muzi/status/2130251473321656398",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "木子不写代码",
+     "platform": "X",
+     "published": "2026-12-08",
+     "url": "https://x.com/ai_muzi/status/2130251473321656398"
+    },
+    {
+     "author": "这很容易",
+     "platform": "X（被引用长文）",
+     "published": "2026-12-08",
+     "url": "https://x.com/itssoeasy666/status/2130235625320456513"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang：再提旧金山快闪咖啡馆，面向用 AI 创作却总有「AI 味」的人",
+   "summary": "Zara 在 X 引用自己 12-04 宣布的旧金山 pop-up cafe 帖，写道：如果你用 AI 做东西，却很难让它看起来不像 AI slop（AI 味），也不知道除了「make it not AI slop」之外还能怎么写提示词，这个活动就是为你准备的。原帖说活动面向想让自己的数字作品好看、但不是专业设计师的人，现场用她正在做的产品做改版。",
+   "url": "https://x.com/zarazhangrui/status/2130206147068223843",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-08",
+     "url": "https://x.com/zarazhangrui/status/2130206147068223843"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-05 首次披露：下周六在旧金山办「个人网站改版」快闪咖啡馆",
+     "url": "https://x.com/zarazhangrui/status/2128939130004570338"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：MailCheap 累计发送邮件突破 100 万封，两个月收入 $7,773",
+   "summary": "Marc 发帖称 MailCheap 已发送超过 1,000,000 封邮件；随后在回复里澄清，这是上线两个月以来的累计数，不是一天发了 100 万封。两个月收入 $7,773，运行成本约 $100/月，最大开销是邮件基础设施（PostShiba，@jessethanley，$49/月）。扣除 Stripe 手续费后利润率 94%，价格仍比 beehiiv 便宜 83%。同文也发在 Bluesky。",
+   "url": "https://x.com/marclou/status/2130289044403921024",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-08",
+     "url": "https://x.com/marclou/status/2130289044403921024"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "X（回复澄清）",
+     "published": "2026-12-09",
+     "url": "https://x.com/marclou/status/2130374601222062145"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-08",
+     "url": "https://bsky.app/profile/marclou.bsky.social/post/3n45wdje6xi2l"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：黑客松排行榜——5 位 builder 收入超过 $10K",
+   "summary": "Marc 发帖称黑客松排行榜很火：5 位 builder 收入超过 $10K，依次是 @joshiii999 $72K、@ErnestoSOFTWARE $34K、@indexsy $21K、@nishanttiwaari $17.9K、@keywordian $15.9K；已有 250+ 位 builder 合计收入超过 $250K。同文也发在 Bluesky。",
+   "url": "https://x.com/marclou/status/2130267149017178324",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-08",
+     "url": "https://x.com/marclou/status/2130267149017178324"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-08",
+     "url": "https://bsky.app/profile/marclou.bsky.social/post/3n45rhwvgvi2r"
+    }
+   ]
+  }
+ ]
+}
