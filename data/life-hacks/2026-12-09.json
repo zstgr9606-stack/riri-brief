@@ -1,0 +1,42 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-09",
+ "status": "已检查 Reddit 8 个版块（官方接口 403、RSS 429/404，改用 arctic-shift；r/Frugal 多次 429/422 未取到）及 HN、X、YouTube；收录 2 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "鼠标单击变双击，多半是微动开关里的铜簧片压扁或氧化，拆开整形就能修",
+   "summary": "r/YouShouldKnow 楼主称多年来用同一招修好鼠标连击：撬开微动开关外壳，擦掉铜片和触点氧化层，把铜片弯弧掰回恢复弹力，首次需 20–30 分钟。热评补充螺丝常在脚贴下，欧姆龙 100M 型开关是内部塑料件断裂，此法无效；也有人指出不少鼠标外壳胶粘难拆。iFixit 修复指南同样写明双击常因触片变形，可整形或与较少用的右键互换。",
+   "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yfibzp/ysk_that_computer_mice_with_doubleclick_issues/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/YouShouldKnow 楼主及热评",
+     "platform": "Reddit",
+     "published": "2026-12-08",
+     "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yfibzp/ysk_that_computer_mice_with_doubleclick_issues/"
+    },
+    {
+     "author": "iFixit",
+     "platform": "iFixit",
+     "published": "",
+     "url": "https://www.ifixit.com/Guide/How+to+Fix+Roccat+Kova+Double+Clicking/172448"
+    }
+   ]
+  },
+  {
+   "title": "冷冻薯条烤完每 100 克热量变高：不是加了油，是水分烤掉了",
+   "summary": "r/Cooking 楼主发现包装上冷冻、烤箱、空气炸三档每 100 克热量递增，说明书并未要求加油；高赞回复确认是烹饪失水使同样 100 克更浓缩，总热量不变。争论点：一人份按冷冻重量算更准，大锅分餐按熟重称更方便，但不同做法失水不同。属网友讨论，未查官方说明。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1yg1lm5/confused_about_calories_on_packaging_rawcooked/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/Cooking 楼主及评论",
+     "platform": "Reddit",
+     "published": "2026-12-09",
+     "url": "https://www.reddit.com/r/Cooking/comments/1yg1lm5/confused_about_calories_on_packaging_rawcooked/"
+    }
+   ]
+  }
+ ]
+}
