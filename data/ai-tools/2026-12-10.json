@@ -1,0 +1,68 @@
+{
+ "bot": "AI Tools",
+ "date": "2026-12-10",
+ "status": "已检查 Hacker News Show HN、GitHub、npm 与 X；Product Hunt 首页和产品页 403（Atom 可读，未能核到票数），There's An AI For That 三条路子均 403，Futurepedia 新品页 404。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Opsh 让运维用一句话描述任务、选定能碰的服务器后通过 SSH 执行，改动类命令先停下等人批准",
+   "summary": "一个原本在公司内部管理 Proxmox 虚拟机的团队，把这个终端运维工具以 MIT 协议开源：用户描述任务并选定主机，大模型生成命令在一台或多台服务器上执行，每条命令先分类，只有能证明只读的才自动运行，修改和破坏性命令需人工确认，流程可存成可重复的 runbook，支持 Anthropic、OpenAI、Gemini 和本地模型。12 月 10 日查看时，Hacker News Show HN 有 33 分、21 条评论，GitHub 有 28 个星标；npm 官方统计 12 月 5–8 日共下载 1,700 次，GitHub Releases 安装包合计下载 198 次（下载次数，不等于用户数）。",
+   "url": "https://github.com/opsh-dev/opsh",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "6bR35",
+     "platform": "Hacker News",
+     "published": "2026-12-07",
+     "url": "https://news.ycombinator.com/item?id=50785564"
+    },
+    {
+     "author": "opsh-dev",
+     "platform": "GitHub",
+     "published": "2026-12-05",
+     "url": "https://github.com/opsh-dev/opsh"
+    }
+   ]
+  },
+  {
+   "title": "Minimail 把多个 Gmail 账号收进一个本地收件箱，需要时才让 Claude Code 或 Codex 通过 MCP 读信、起草",
+   "summary": "开发者 nick_wolf 不想再被邮件客户端推销 AI 功能，自己写了这个本地运行的开源客户端：多个 Gmail 账号合并成一个收件箱，可通过 MCP（让 AI 智能体调用外部工具的协议）让 Claude 或 Codex 读信、起草、发信，并支持一键退订、默认不加载图片；作者写明只支持 Gmail、无手机端、暂不支持本地模型，启用摘要等功能时邮件内容会发给 Anthropic。12 月 10 日查看时，Hacker News Show HN 有 50 分、29 条评论，GitHub 有 68 个星标；暂无公开的使用或收入数据。",
+   "url": "https://github.com/riseandignite/minimail",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "nick_wolf",
+     "platform": "Hacker News",
+     "published": "2026-12-08",
+     "url": "https://news.ycombinator.com/item?id=50807502"
+    },
+    {
+     "author": "riseandignite",
+     "platform": "GitHub",
+     "published": "2026-12-04",
+     "url": "https://github.com/riseandignite/minimail"
+    }
+   ]
+  },
+  {
+   "title": "Where to Retire 输入存款、年龄和月开销，地图按国家标出这笔钱能否撑到 95 岁，分享链接只带结果不带数字",
+   "summary": "开发者 theMamu 想回答「攒多少能不工作、去哪儿住」，做了这张免费无广告的地图：输入存款、年龄、所在国和月开销，每个国家按能否撑到计划年龄（默认 95 岁）分四档上色，开销按世界银行居民消费数据换算到各国，机票回国、进口商品和私立医疗部分不打折；作者明确不算税、不算签证、每年同一回报率、只算一个人。12 月 10 日查看时，Hacker News Show HN 有 125 分、98 条评论；暂无公开的使用或收入数据。",
+   "url": "https://wheretoretire.app",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "theMamu",
+     "platform": "Hacker News",
+     "published": "2026-12-07",
+     "url": "https://news.ycombinator.com/item?id=50798894"
+    },
+    {
+     "author": "theMamu",
+     "platform": "官网方法页",
+     "published": "",
+     "url": "https://wheretoretire.app/how-it-works"
+    }
+   ]
+  }
+ ]
+}
