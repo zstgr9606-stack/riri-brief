@@ -1,0 +1,130 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-10",
+ "status": "已检查 X（5 人）、YouTube RSS（4 个频道）、B站（李厂长、黄白）、小红书（李厂长、黄白、木子）、GitHub（黄白、Marc Lou、Zara）、Zara Substack、Marc Lou 周报/Hacker News/Bluesky/Reddit、Product Hunt @marclou（已登录，最新发布仍是 2026-10 的 SmallDeskEnergy，无新发布）。读取不完整：木子 B站（RSSHub 4 个实例均失败：isrss 无返回、cups.moe 需人机验证、wudifeixue 返回首页、ktachibana 无返回），这一路本期无法确认有无更新，保留原位置，木子 YouTube/X/小红书正常；Reddit u/marclouv 最新仍是 12-08 被版主移除、读不到内容的帖子，之后无新帖（评论接口超时）。李厂长 B站列表已读到 12-02 之后无新视频，但仍缺上次记录的 12-05 BV1Daksz1EkN，这一路不能完全排除漏列；李厂长 YouTube、X、小红书无新作品。小红书为访客读取，笔记原链被屏蔽，只能链到主页。黄白 X 无新帖；Zara Substack 最新仍是 2026-06-28；GitHub 新动态：Zara follow-builders 为定时更新，黄白、Marc Lou 无新公开项目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "木子不写代码：Nano Banana 3 对战 GPT Image 2.6，文生图 8 组、图生图 4 组正面实测",
+   "summary": "木子发布新视频，让两个生图模型每个只有一次机会，正面比较。文生图 8 组：直播带货图、出师表全文、城市海报、AI Agent 解释图、产品效果图、战斗漫画、游戏卡牌、吉卜力画风。图生图 4 组：杀马特发型、电商宣传图、补全肌肉羊驼、房屋出售广告。视频里用的 AI 画布软件是她自己的 Creatos。X 上同步发布了同一条视频。",
+   "url": "https://www.youtube.com/watch?v=wA1br9GYrVA",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "木子不写代码",
+     "platform": "YouTube",
+     "published": "2026-12-09",
+     "url": "https://www.youtube.com/watch?v=wA1br9GYrVA"
+    },
+    {
+     "author": "木子不写代码",
+     "platform": "X",
+     "published": "2026-12-09",
+     "url": "https://x.com/ai_muzi/status/2130575677007278130"
+    }
+   ]
+  },
+  {
+   "title": "黄白：vibecoding｜用两台手机做咖啡拉花体感小游戏",
+   "summary": "黄白用几块钱 Token 做了「赛博拉花」小游戏：一台手机倾斜当奶缸，另一台平放接奶泡，流速和落点随陀螺仪实时变化，拉完还会算匹配度。视频拆了三个开发做法：加自动测试提示词，发现流体偏假后接入开源流体模拟；用手机陀螺仪校准，把倾斜角度、高度和位置实时传给另一台手机；同 Wi-Fi 网页直连，把双机联动延迟压到几乎无感。单手机触控版可在视频下方体验，源码已开源。小红书同步发布同题视频。",
+   "url": "https://www.bilibili.com/video/BV1CfCqzzE7x",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "B站",
+     "published": "2026-12-09",
+     "url": "https://www.bilibili.com/video/BV1CfCqzzE7x"
+    },
+    {
+     "author": "黄白",
+     "platform": "小红书",
+     "published": "2026-12-09",
+     "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang：在做一个整理 Pinterest/X 收藏灵感、用于 AI 创作的新工具，并征集用户访谈",
+   "summary": "Zara 在 X 上描述一个痛点：灵感散落在 Pinterest、X 书签、截图文件夹、相册和备忘录里，真正要做东西时找不到、也对不上任务。前一天她还发帖征集访谈对象：重度 Pinterest 用户、爱在 Pinterest/X 收藏视觉灵感、不是专业设计师、想用 AI 提升作品外观的人，并愿意分享把 Pinterest 与 AI 创作结合的技巧。帖中未给出产品名和链接，具体产品形态以后续发布为准。",
+   "url": "https://x.com/zarazhangrui/status/2130522797474779252",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-09",
+     "url": "https://x.com/zarazhangrui/status/2130522797474779252"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-09",
+     "url": "https://x.com/zarazhangrui/status/2130449822192992365"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：黑客松参赛者 @joshiii999 营收达到六位数",
+   "summary": "Marc 称 @joshiii999 在 Higgsfield 赞助、奖金 $150,000 的黑客松里做到六位数营收：卖圣诞视频礼物，靠 Meta 广告获客，自报扣除退款、手续费和广告费后利润率 55%。Marc 说比赛结束时会核实细节。他另转发一位博主的分析，称该参赛者靠 86 个粉丝三周赚到 $100,000，并评论「现在独立开发就是独立营销」。",
+   "url": "https://x.com/marclou/status/2130681625792938227",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-09",
+     "url": "https://x.com/marclou/status/2130681625792938227"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-09",
+     "url": "https://x.com/marclou/status/2130604654719561924"
+    }
+   ],
+   "new_since": "相比上期新增：@joshiii999 营收升至六位数（上期榜单为 $72K）",
+   "prior": [
+    {
+     "title": "12-09 黑客松排行榜——5 位 builder 收入超过 $10K",
+     "url": "https://x.com/marclou/status/2130267149017178324"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：TrustMRR 的收入全部来自广告位，称一年后 MRR 仍在，并考虑砍掉广告平台",
+   "summary": "Marc 在 X 与 Bluesky 同步发帖：TrustMRR 的 MRR 全部来自广告位。去年上线时有人说这笔收入撑不住，一年后 MRR 还在，与每月约 25 万访问量高度相关；部分广告主（如 @romanbuildsaas）持续赞助，流失率低。他同时提到可能完全取消广告平台，把精力放到创业公司收购交易市场上。另一条同日帖子统计过去 30 天月入 $10K+ 的创业公司按国家分布：美国 107、法国 19、英国 13、加拿大 9、印度 6（样本 8,183）。",
+   "url": "https://x.com/marclou/status/2130651433628524742",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-09",
+     "url": "https://x.com/marclou/status/2130651433628524742"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-09",
+     "url": "https://x.com/marclou/status/2130628783405437023"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou 周报 Just Ship It：做了个控制桑拿的小应用，《魔兽世界》168 小时升到 60 级",
+   "summary": "12-09 这期周报（标题《MailCheap sent 1 million emails and made $7,773》）除已报道的 MailCheap 与黑客松外，还有两条新内容：他做了个桑拿迷你应用，菜单栏显示实时温度，可在 Mac 上启停、设目标温度、定时、开关灯，加热中断会提醒并记录每次使用；他重玩《魔兽世界》，用 168 小时升到 60 级，结论是这是个无限游戏，之后会继续把时间放在和 AI 一起做东西上。另有 TrustMRR 统计：399 个月收入 $1K+ 的创业公司里，SEO 是第一营销渠道（60%）。",
+   "url": "https://marclou.com/p/mailcheap-sent-1-million-emails-and-made-7-773",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "marclou.com 周报",
+     "published": "2026-12-09",
+     "url": "https://marclou.com/p/mailcheap-sent-1-million-emails-and-made-7-773"
+    }
+   ],
+   "new_since": "相比 X 已报道内容新增：桑拿应用、魔兽升级复盘、SEO 渠道统计"
+  }
+ ]
+}
