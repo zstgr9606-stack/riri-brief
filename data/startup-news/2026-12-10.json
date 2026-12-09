@@ -1,0 +1,42 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-10",
+ "status": "已检查 HN、Reddit（官方接口失败，经 arctic-shift 读取）、X、Product Hunt、Indie Hackers、YouTube；YouTube 无达标视频",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Better Stack CEO 自述：Hetzner 以「网络扫描」为由锁其服务器，公司转而自建云服务",
+   "summary": "Better Stack（监控/日志 SaaS）CEO 称公司在 Hetzner 有数千台服务器、年支出七位数美元；2026 年 2 月 Hetzner 把其监控流量判为「netscan」锁停部分服务器，周五晚间电话无人接听；此后公司推出自家云服务。以上均为 Better Stack 单方说法，文章同时是其竞品云的发布，Hetzner 回应未见。",
+   "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Juraj Masar",
+     "platform": "Better Stack 博客",
+     "published": "2026-12-09",
+     "url": "https://betterstack.com/blog/hetzner-locks-our-servers/"
+    },
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "2026-12-09",
+     "url": "https://news.ycombinator.com/item?id=50823972"
+    }
+   ]
+  },
+  {
+   "title": "Spotify 官方：裁员约 400 人（约 5%），远程办公政策改为向核心城市集中",
+   "summary": "Spotify 联席 CEO 内部信称裁掉约 5% 员工（约 400 人），另有约 250 个岗位 2027 年可能受影响（视部分国家劳资协商）；拟关闭荷兰办公室、缩减德国工程团队，人才集中到斯德哥尔摩、伦敦、纽约、新加坡等城市并调整 Work From Anywhere 政策；遣散为年底前照发工资，之后平均约 7 个月遣散费。新远程政策细则未公布。",
+   "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Spotify",
+     "platform": "官方新闻室",
+     "published": "2026-12-09",
+     "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/"
+    }
+   ]
+  }
+ ]
+}
