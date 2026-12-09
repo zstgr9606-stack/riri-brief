@@ -1,0 +1,88 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-10",
+ "status": "6 个平台均已检查；Reddit 部分版块接口超时，降低单页条数后取到",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Claude 上线 Explore 测试版：浏览别人分享的工件（artifact），一键复制成自己的版本再改",
+   "summary": "Claude 官方 changelog（12-09）：Explore 页可找到同事分享的看板、计算器等工件，可直接用，或点 Make your own 得到可用 Claude 修改的私有副本；Team 默认开启，Enterprise 需管理员打开；另有公开 Explore 页，不登录也能浏览，但不对欧盟和英国开放；网页版和桌面版 beta。官方提示：复刻版可能带上原工件的文件和复刻者能看到的已保存数据。",
+   "url": "https://claude.com/changelog/explore-is-now-in-beta",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "Claude changelog",
+     "published": "2026-12-09",
+     "url": "https://claude.com/changelog/explore-is-now-in-beta"
+    },
+    {
+     "author": "Claude",
+     "platform": "X",
+     "published": "2026-12-09",
+     "url": "https://x.com/claudeai/status/2130738235211129256"
+    }
+   ]
+  },
+  {
+   "title": "Midjourney V9 成为默认版本：提示词可长到 V8.2 的 4 倍，新增 Thinking 模式和 4K 放大",
+   "summary": "Midjourney 文档：V9 于 12-09 设为默认版本，更贴合提示词，提示词最长约为 V8.2 的 4 倍，长段文字渲染更稳；加 --thinking 开启 Thinking 模式；新 4K 放大器取代 Subtle/Creative 放大（约 2.5 分钟 GPU 时长）；新增 --tile x / --tile y。修改 V9 图仍使用 V8.2 编辑模型，编辑结果为 V8.2 图。官方 X 称有输入时实时预览，曾订阅、现未付费的用户可免费试 25 张。效果均为官方描述。",
+   "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Midjourney",
+     "platform": "官方文档",
+     "published": "2026-12-09",
+     "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+    },
+    {
+     "author": "Midjourney",
+     "platform": "X",
+     "published": "2026-12-09",
+     "url": "https://x.com/midjourney/status/2130759354194518145"
+    }
+   ]
+  },
+  {
+   "title": "Google AI Ultra 个人订阅可在 OpenCode、Amp 等 7 个第三方编程智能体里用 Gemini 4（30 天试点，至 2027-01-09）",
+   "summary": "Google AI Studio 文档：试点期内，个人 Google AI Ultra 订阅者可在 Amp、fx（Vercel）、Hermes Agent、omp、OpenClaw、OpenCode、Pi 的模型设置里连接 @gmail.com 账号使用 Gemini 4 系列，额度独立，不占 Gemini 应用、AI Studio、Antigravity 原有额度；Pro/Plus、家庭共享成员、Workspace 和企业版不支持。具体额度未写明；文档警告在未列出的应用、插件或代理里使用可能永久失去该功能。",
+   "url": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Google AI Studio",
+     "platform": "官方文档",
+     "published": "",
+     "url": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps"
+    },
+    {
+     "author": "Logan Kilpatrick",
+     "platform": "X",
+     "published": "2026-12-09",
+     "url": "https://x.com/OfficialLoganK/status/2130793015321215148"
+    }
+   ]
+  },
+  {
+   "title": "Ideogram 4.6 Dev（开放权重修图模型）：给想在本地 GPU 上做\"一句话只改一处\"的人，早期测试者实测改图基本不漂移",
+   "summary": "测评者 whatsthisaithing（Reddit 用户，获厂商邀请提前试用，自述未收费、厂商未审稿）在 GitHub 长评中主要测写实照片，对比 Ideogram 4.0、Qwen 2.1、Minimax H3 Image：单步编辑几乎不改动编辑区外像素，多参考图换人效果好，风格对提示词更敏感，短的自然语言提示词也能用。自述局限：低分辨率输入图时人物身份漂移、偶尔乱码，部分输出过度锐化，连续多步编辑未亲测。模型为 9.3B 参数，fp8/nf4 版可放进单张 24GB 显卡；许可证为 Ideogram 4.6 非商用协议，年收入低于 100 万美元的企业可商用，托管 API 需另签。",
+   "url": "https://github.com/whatsthisaithing/ideogram-4.6-preview",
+   "label": "AI 产品实测 · 独立实测",
+   "sources": [
+    {
+     "author": "whatsthisaithing",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/whatsthisaithing/ideogram-4.6-preview"
+    },
+    {
+     "author": "Ideogram",
+     "platform": "官方模型页",
+     "published": "",
+     "url": "https://ideogram.ai/models/4.6-dev/"
+    }
+   ]
+  }
+ ]
+}
