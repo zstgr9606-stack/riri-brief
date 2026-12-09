@@ -1,0 +1,76 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-10",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道；产品、AI 工具和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "FBI 局长帕特尔 12-06 未经宣布访问莫斯科，司法部长称为网络安全和反恐协调",
+   "summary": "CNN 援引三名知情人报道，FBI 局长卡什·帕特尔 2026-12-06 未事先宣布访问俄罗斯，在莫斯科会见俄方执法官员。司法部长布兰奇称目的是就网络安全、反恐等议题协调；FBI 仅称其刚结束一系列对口交流。Kyiv Independent 援引一名乌方官员称，美方曾要求乌克兰在访问期间不要打击莫斯科。会见俄联邦安全局局长一说来自 Axios 转述，未读到 Axios 原文；会谈内容未公开。上一位访俄的 FBI 局长是 2013 年的穆勒。",
+   "url": "https://www.cnn.com/2026/12/09/politics/kash-patel-russia-visit",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "CNN",
+     "platform": "cnn.com",
+     "published": "2026-12-09",
+     "url": "https://www.cnn.com/2026/12/09/politics/kash-patel-russia-visit"
+    },
+    {
+     "author": "Abbey Fenbert（Kyiv Independent）",
+     "platform": "kyivindependent.com",
+     "published": "2026-12-09",
+     "url": "https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/"
+    }
+   ]
+  },
+  {
+   "title": "美众议院情报委员会报告：CIA 干预「哈瓦那综合征」调查并嘲讽受害者（转述，未读到报告原文）",
+   "summary": "据 BBC，美国众议院情报委员会历时四年调查后发布非机密报告，称 CIA 阻碍对「哈瓦那综合征」（外交和情报人员报告的不明神经系统症状，已有 1400 多名美方人员报告）的研究、威胁不给受害者治疗、施压研究者淡化危险。CIA 回应称已向委员会提供超常规的信息获取；NIH 局长称将复查两项相关研究，并禁止 NIH 员工以官方身份开展机密研究。报告原文未读，证词细节未独立核实。",
+   "url": "https://www.bbc.com/news/articles/cm2d92n3ny2lo",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Max Matza（BBC）",
+     "platform": "bbc.com",
+     "published": "2026-12-09",
+     "url": "https://www.bbc.com/news/articles/cm2d92n3ny2lo"
+    }
+   ]
+  },
+  {
+   "title": "英国检方以与 15 岁少女发生性行为的 4 项罪名起诉安德鲁·泰特（转述，未读到 CPS 原文）",
+   "summary": "据 BBC，英国皇家检控署（CPS）宣布，以 2012 年与一名 15 岁女孩发生性行为的 4 项罪名起诉 40 岁的安德鲁·泰特。此前 CPS 已授权对他提出 42 项罪名。泰特与弟弟特里斯坦目前在美国羁押并抗辩引渡，佛罗里达引渡听证定于 1 月 14 日。泰特发言人称其断然否认指控。指控尚未经法庭认定。",
+   "url": "https://bbc.com/news/articles/c6jeqpj7zvwjo",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Vicky Wong（BBC）",
+     "platform": "bbc.com",
+     "published": "2026-12-09",
+     "url": "https://bbc.com/news/articles/c6jeqpj7zvwjo"
+    },
+    {
+     "author": "Sky News",
+     "platform": "news.sky.com",
+     "published": "2026-12-09",
+     "url": "https://news.sky.com/story/andrew-tate-charged-with-four-counts-of-sexual-activity-with-a-child-13621943"
+    }
+   ]
+  },
+  {
+   "title": "南京开发区原官员杨有林因受贿等罪 12-09 被执行死刑，涉案 22.14 亿元（转述，未读到新华社原文）",
+   "summary": "Firstpost 援引新华社报道，杨有林曾任南京经济技术开发区管委会常务副主任，1993–2023 年间在政府和国企任职期间收受财物等，涉案 22.14 亿元（多项罪名合计口径，并非全部为受贿）。2026 年 7 月一审判处死刑，9 月二审驳回上诉，最高人民法院核准后于 12-09 上午执行。新华社原文未读。",
+   "url": "https://www.firstpost.com/world/china-executes-former-official-in-332-million-corruption-case-after-rare-death-sentence-14065521.html",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "FP News Desk（Firstpost）",
+     "platform": "firstpost.com",
+     "published": "2026-12-09",
+     "url": "https://www.firstpost.com/world/china-executes-former-official-in-332-million-corruption-case-after-rare-death-sentence-14065521.html"
+    }
+   ]
+  }
+ ]
+}
