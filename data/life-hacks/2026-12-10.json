@@ -1,0 +1,48 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-10",
+ "status": "已检查 Reddit 8 个版块（官方接口与 RSS 均 403，改用 arctic-shift 取到）及 HN、X、YouTube；收录 2 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "羊毛衫一个月就起球：问题多在纤维短、纱捻得松，「意大利羊毛」标签说明不了质量",
+   "summary": "r/BuyItForLife 楼主的「意大利羊毛」毛衣穿一个月大面积起球。最高赞认为原因是短纤维、低捻度的纱；有人怪 20% 锦纶，一位织工反驳锦纶反而减轻起球，两派均为经验说法。Woolmark 说明起球由摩擦造成，更长纤维、更高捻度可减少起球，并建议翻面洗、不用柔顺剂。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1ygz19u/is_this_level_of_pilling_normal_within_one_month/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/BuyItForLife 楼主及热评",
+     "platform": "Reddit",
+     "published": "2026-12-10",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1ygz19u/is_this_level_of_pilling_normal_within_one_month/"
+    },
+    {
+     "author": "The Woolmark Company",
+     "platform": "官网",
+     "published": "",
+     "url": "https://www.woolmark.com/care/what-is-pilling"
+    }
+   ]
+  },
+  {
+   "title": "在 iPhone App 里开订阅可能比官网贵：苹果抽成会被加进价格",
+   "summary": "r/LifeProTips 楼主发现同一档 Patreon 会员 iOS App 内每月 20.50 加元，官网 10 美元（约 14 加元）；热评称 YouTube Premium 也类似，取消后去官网重订价格即降。Patreon 帮助中心写明美国以外的 iOS App 内购买须走苹果内购并含 30% 费用，创作者可选择自动提价。差价因服务而异。",
+   "url": "https://www.reddit.com/r/LifeProTips/comments/1ygletn/lpt_before_subscribing_through_an_app_on_iphone/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/LifeProTips 楼主及热评",
+     "platform": "Reddit",
+     "published": "2026-12-09",
+     "url": "https://www.reddit.com/r/LifeProTips/comments/1ygletn/lpt_before_subscribing_through_an_app_on_iphone/"
+    },
+    {
+     "author": "Patreon",
+     "platform": "帮助中心",
+     "published": "",
+     "url": "https://support.patreon.com/hc/en-us/articles/27992151772813-iOS-in-app-purchases-FAQ"
+    }
+   ]
+  }
+ ]
+}
