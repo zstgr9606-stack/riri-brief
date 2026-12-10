@@ -1,0 +1,91 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-11",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道；产品、AI 工具和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "🔄 更新 以色列议会 58:50 通过新政府，艾森科特宣誓就任总理，内塔尼亚胡下台",
+   "summary": "据《耶路撒冷邮报》，以色列议会 2026-12-10 以 58 票赞成、50 票反对、12 票弃权批准第 38 届政府，Yashar 党主席加迪·艾森科特宣誓就任第 15 任总理，内塔尼亚胡任期结束。新政府未达 61 席多数，属少数派政府，阿拉伯政党 Ra'am 投赞成票。拉皮德任外长，利伯曼任国防部长兼候任代总理。票数和内阁名单以 JPost 报道为准，未与议会记录核对。",
+   "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Keshet Neev（Jerusalem Post）",
+     "platform": "jpost.com",
+     "published": "2026-12-10",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786"
+    }
+   ],
+   "new_since": "12-07 时艾森科特仅宣布已组成新政府、待议会信任投票；12-10 议会以 58:50（12 票弃权）通过，他已宣誓就任总理，新政府为未过半的少数派政府。",
+   "prior": [
+    {
+     "title": "以色列艾森科特称已组成新政府，待议会信任投票，或取代内塔尼亚胡",
+     "url": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158"
+    }
+   ]
+  },
+  {
+   "title": "美网络司令部两个内部网络遭「外国对手」入侵（转述，未读到 NBC 原文）",
+   "summary": "Forbes、Newsweek 援引 NBC 两名知情人报道，负责防御美国军方网络的网络司令部有两个内部网络近期被外国对手入侵，损害程度不明；国防部上周五已下令关停并隔离软件开发业务。国防部发言人称临时关停不影响关键任务、核心作战系统和机密通信。攻击者身份未点名，NBC 原文未读。",
+   "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Mary Whitfill Roeloffs（Forbes）",
+     "platform": "forbes.com",
+     "published": "2026-12-10",
+     "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/"
+    },
+    {
+     "author": "Hannah Parry（Newsweek）",
+     "platform": "newsweek.com",
+     "published": "2026-12-10",
+     "url": "https://www.newsweek.com/cyber-command-hack-cyberattack-ai-military-pentagon-hegseth-12813537"
+    }
+   ]
+  },
+  {
+   "title": "美国至少 17 个州失业救济系统遭网络攻击，7 州下线门户（转述，未读到华邮/AP 原文）",
+   "summary": "据 Forbes 转述《华盛顿邮报》和 AP，针对失业保险系统的攻击从上周五开始，17 个州受影响，其中 7 州关闭在线门户；美国劳工部已立案刑事调查。AP 援引一名匿名官员称攻击使用了 AI 工具，并出现大量以已故者名义的申领。攻击者和手法未公开，华邮与 AP 原文未读。",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Siladitya Ray（Forbes）",
+     "platform": "forbes.com",
+     "published": "2026-12-10",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/"
+    }
+   ]
+  },
+  {
+   "title": "Cloudflare 因布鲁塞尔法院 DNS 屏蔽令，2027-01-02 起停止在比利时提供 1.1.1.1",
+   "summary": "Cloudflare 官方博客称，布鲁塞尔法语商事法院应版权方 DAZN 和 The 12th Player 请求，要求 Cloudflare、Google、Cisco 通过各自的公共 DNS 解析器屏蔽涉嫌侵权网站，不遵守每天罚款 10 万欧元。Cloudflare 称无法这样改造服务，将于 2027-01-02 起对比利时 IP 停止应答，提醒用户提前更换 DNS，并已上诉。法院裁决原文未读，以上为 Cloudflare 单方说法。",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Patrick Nemeroff、Steve Goldsmith（Cloudflare）",
+     "platform": "blog.cloudflare.com",
+     "published": "2026-12-10",
+     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+    }
+   ]
+  },
+  {
+   "title": "中央经济工作会议 12-9 至 10 日召开：提出适当提高养老金、加强 AI 就业影响监测",
+   "summary": "新华社通稿称，中央经济工作会议 12 月 9 日至 10 日在北京举行，部署 2027 年经济工作。会议提出适当提高城乡居民基础养老金和退休人员基本养老金、落实养老和生育支持政策、加强对人工智能就业影响的监测评估和有效应对、建立完善人工智能治理和风险防范处置体系，并根据学龄人口变化合理配置教育资源。通稿未给出养老金涨幅等具体数字。",
+   "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "新华社（中国政府网转载）",
+     "platform": "gov.cn",
+     "published": "2026-12-10",
+     "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm"
+    }
+   ]
+  }
+ ]
+}
