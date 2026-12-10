@@ -1,0 +1,42 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-11",
+ "status": "已检查 Reddit 8 个版块（官方接口受限，经 arctic-shift 读取）、HN、X、YouTube；收录 2 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "炒肉末「不红了」不等于炒好了：那多半只是变灰，要等水分烧干、在自己油里煎出褐色才有肉香；铺烤盘用上火烤也行",
+   "summary": "r/Cooking 楼主把肉末铺烤盘用上火烤，称肉味更浓、油更少；最高赞反驳说锅里也行，关键是一直炒到水分烧干、肉在自己油里煎出褐色，很多人只炒到「变灰」就停了。美拉德褐变通常在约 140–165°C 才迅速发生。烤盘法属网友经验，「油更少」为楼主自述。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1yha5g0/im_a_convert_browning_ground_beef_under_the_broiler/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/Cooking",
+     "published": "2026-12-10",
+     "url": "https://www.reddit.com/r/Cooking/comments/1yha5g0/im_a_convert_browning_ground_beef_under_the_broiler/"
+    },
+    {
+     "author": "Wikipedia",
+     "platform": "Wikipedia",
+     "published": "",
+     "url": "https://en.wikipedia.org/wiki/Maillard_reaction"
+    }
+   ]
+  },
+  {
+   "title": "牛仔裤腰紧了别急着捐：网友用几十块的「裤腰扩展器」把腰头喷湿撑开、晾一夜，救回 3 条",
+   "summary": "r/Frugal 楼主用裤腰扩展器：先把牛仔裤腰头喷湿，撑开晾一夜，救回 3 条变紧的牛仔裤。有热评提醒洗后可能缩回，需要再撑。网友经验，效果和回缩程度未核实。",
+   "url": "https://www.reddit.com/r/Frugal/comments/1yhrh2d/waistband_stretcher_saved_my_jeans/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/Frugal",
+     "published": "2026-12-11",
+     "url": "https://www.reddit.com/r/Frugal/comments/1yhrh2d/waistband_stretcher_saved_my_jeans/"
+    }
+   ]
+  }
+ ]
+}
