@@ -1,0 +1,28 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-11",
+ "status": "已检查 Hacker News、X、Reddit（官方接口失败，经 arctic-shift 读取；r/startups 未读到）、Indie Hackers、Product Hunt、YouTube；本期 1 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "OpenFreeMap 作者自述：GitHub Sponsors 把一次性赞助记成「手续费」，约 5,400 美元未到账；GitHub 员工称是计费 bug",
+   "summary": "作者 Zsolt Ero 称，自 2024 年 9 月起 OpenFreeMap 的一次性赞助只到账「手续费」部分：一笔 1,000 美元机构赞助只收到 60 美元（机构手续费率 6%），个人赞助到账 0 美元，合计约 5,400 美元被记为费用（作者自报，来自其导出的交易记录）。GitHub 员工 Ashley Wolf 在 X 回应称已追查到计费 bug，初步审查影响不到 20 名维护者、合计不到 2 万美元，修复即将上线并会补款；尚未见官方公告链接。",
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zsolt Ero（OpenFreeMap）",
+     "platform": "个人博客",
+     "published": "2026-12-10",
+     "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+    },
+    {
+     "author": "Ashley Wolf（GitHub 员工）",
+     "platform": "X",
+     "published": "2026-12-10",
+     "url": "https://x.com/ashleywolf/status/2131097483589861698"
+    }
+   ]
+  }
+ ]
+}
