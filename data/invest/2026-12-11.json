@@ -1,0 +1,103 @@
+{
+ "bot": "Invest",
+ "date": "2026-12-11",
+ "status": "已检查 5 位创作者（硅谷居士、老雷、脑总、段永平、巴菲特/伯克希尔）；段永平雪球经 learnduan 镜像读取；硅谷居士 24 小时内以新闻播报为主（博通财报、CPI、韩股），无明确个人观点未收；脑总 YouTube 无新视频、社区帖非投资话题；脑总雪球与知识星球、硅谷居士小红书未能读取；H&H 13F 与伯克希尔无新官方披露",
+ "corrections": [],
+ "items": [
+  {
+   "title": "🔄 更新 老雷：熊市「已經不可避免地來了」",
+   "summary": "老雷引用自己议息会议前一天的帖子（「不論結果如何，目測都無法阻止標普500指數 $SPX 進入技術熊市（均線完全空頭排列）」）再发帖：「儘管大多數人不喜歡熊市，但是，它已經不可避免地來了。」同日他的 Patreon 付费笔记公开标题为《熊市確立｜交易筆記 2026-12-10》（正文付费，未读）。（「技术熊市」是他按 20/60/120 日均线空头排列定义的，不是指数自高点下跌 20% 的通行口径。）",
+   "url": "https://x.com/TheMarketMemo/status/2131143343543603224",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-11",
+     "url": "https://x.com/TheMarketMemo/status/2131143343543603224"
+    }
+   ],
+   "new_since": "相比上期新增：上期是议息前判断「难逃技术熊市」，本期在议息会议后表态熊市「已經來了」",
+   "prior": [
+    {
+     "title": "12-10 老雷：不论 FOMC 结果如何，标普 500 都难逃技术熊市",
+     "url": "https://x.com/TheMarketMemo/status/2130443626333520352"
+    }
+   ]
+  },
+  {
+   "title": "老雷：美股杠杆率已远超 2000 年和 2008 年危机时的水平，感觉到了不可持续的地步",
+   "summary": "老雷原帖（英文）：「The leverage ratio in the U.S. stock market has already far surpassed the levels seen during the major financial crises of 2000 and 2008. It feels like we've reached an unsustainable point.」帖子附图，具体是哪项杠杆指标、数据来源本期未核实。约同一时间他另发一帖：「Current financial conditions are unfavorable for US stocks.」（当前金融条件对美股不利）。两帖都是他的判断，原文用了「It feels like」（感觉）。",
+   "url": "https://x.com/TheMarketMemo/status/2130810706861908234",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-10",
+     "url": "https://x.com/TheMarketMemo/status/2130810706861908234"
+    },
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-10",
+     "url": "https://x.com/TheMarketMemo/status/2130810021424562610"
+    }
+   ]
+  },
+  {
+   "title": "老雷：不管手里持有什么，如果强烈渴望市场上涨，你就有麻烦了",
+   "summary": "老雷原帖（英文）：「No matter what you're holding right now, if you have a strong desire for the market to go up, you are in TROUBLE.」同日回复网友时他说明自己的做法：「我一直是長期做多，當趨勢不利於我的時候做對沖就可以了。等風險過去，解除對沖，讓利潤繼續奔跑。」",
+   "url": "https://x.com/TheMarketMemo/status/2130854126162681878",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-10",
+     "url": "https://x.com/TheMarketMemo/status/2130854126162681878"
+    },
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-10",
+     "url": "https://x.com/TheMarketMemo/status/2130853434685530553"
+    }
+   ]
+  },
+  {
+   "title": "老雷：普通散户做不了价值投资",
+   "summary": "有网友问老雷怎么看一段关于「太多人拿着价值投资的名号做着投机的事情」的说法，老雷回复：「普通散戶做不了價值投資」。只有这一句，没有展开理由。",
+   "url": "https://x.com/TheMarketMemo/status/2131122599971455343",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-11",
+     "url": "https://x.com/TheMarketMemo/status/2131122599971455343"
+    }
+   ]
+  },
+  {
+   "title": "段永平：在 i茅台（贵州茅台官方 App）上买茅台的大多是中产，未必是「有钱人」（转述，经 learnduan 镜像读到，雪球原帖未直接读取）",
+   "summary": "网友问「哪个有钱人不想搞点茅台」，段永平在雪球回复：「在i茅台上买茅台的未必就是所谓的“有钱人”。很多想一年有一两次有茅台庆祝的场合的人们其实都是可以买几瓶茅台存着的（因为茅台需要存个好几年才好喝的）。以前就算想买也不知道去哪里买，怕买到假的……在i茅台上买茅台的我猜绝大部分都是中产吧，足够有钱但未必就是所谓的“有钱人”。」另一条回复中他说：「喜欢茅台的人们未来每天要打卡的地方之一就是i茅台了吧。」原文用「我猜」，是他的推测，没有给出用户数据。",
+   "url": "https://xueqiu.com/1247347556/420531844",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "段永平（大道无形我有型）",
+     "platform": "雪球（经 learnduan 镜像）",
+     "published": "2026-12-10",
+     "url": "https://xueqiu.com/1247347556/420531844"
+    },
+    {
+     "author": "段永平（大道无形我有型）",
+     "platform": "雪球（经 learnduan 镜像）",
+     "published": "2026-12-10",
+     "url": "https://xueqiu.com/1247347556/420533339"
+    }
+   ]
+  }
+ ]
+}
