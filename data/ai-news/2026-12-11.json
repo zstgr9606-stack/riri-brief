@@ -1,0 +1,100 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-11",
+ "status": "6 个平台均已检查；Reddit r/geminiai 读取超时（422），其余版块正常；本期无合格独立实测",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Claude Duet 结束研究预览：主动型工作智能体对 Pro/Max/Ultra/Team 开放，不再排队（欧洲经济区、英国、瑞士除外）",
+   "summary": "Claude 官方 changelog 12-10 写明，Duet（主动查看已连接邮箱、日历并接手任务的智能体）结束 10-21 开始的研究预览，iOS、Android、Mac、网页可用；Team 方案 12-17 默认开启，所有者可提前开或关闭。官方文章称 150 多个国家可用，默认运行 Opus 5.5，有自己的云端电脑和浏览器；开始邮件、日历、文档类工作前请求确认的次数比预览期少约三分之一（官方自报），付款、删除等高风险操作仍先询问；官方也说明定时任务等情况下不一定先问。",
+   "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "Claude changelog",
+     "published": "2026-12-10",
+     "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    },
+    {
+     "author": "Anthropic",
+     "platform": "官方文章",
+     "published": "2026-12-10",
+     "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    },
+    {
+     "author": "Claude",
+     "platform": "X",
+     "published": "2026-12-10",
+     "url": "https://x.com/claudeai/status/2131090969177334183"
+    }
+   ]
+  },
+  {
+   "title": "Google 发布 Gemini Transcribe 1 与 Transcribe Live 1 语音转文字模型：单次最长 8 小时音频，可加 1,000 个自定义词",
+   "summary": "Google 官方博客 12-10：Transcribe 1 处理最长 8 小时录音，带词级时间戳，15 分钟以内录音可区分 8 个说话人，支持 93 种语言；Live 1 面向实时语音智能体和 8kHz 电话音频，支持 88 种语言；两者都可传入最多 1,000 个专业词。开发者可在 Gemini API 和 AI Studio 使用，Gemini App 与 YouTube 字幕也在上线。Artificial Analysis 上 Transcribe 1 非流式词错误率 2.2% 等排名为官方引用，未独立核对；博客未写价格。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Google",
+     "platform": "官方博客",
+     "published": "2026-12-10",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+     "author": "Logan Kilpatrick",
+     "platform": "X",
+     "published": "2026-12-10",
+     "url": "https://x.com/OfficialLoganK/status/2131076177406406705"
+    }
+   ]
+  },
+  {
+   "title": "自建 GitLab 用户称：19.2 起每个 issue 页面藏有给 AI 智能体的隐藏指令，管理员无法关闭（作者自述）",
+   "summary": "博主 Mubelotix 12-10 发文称，GitLab 19.2+ 的 issue 页面源码里有一段 display:none 的「GitLab AI Context」，要求智能体先读 README、AGENTS.md，并把 GitLab CLI（glab）列为必用工具、链接到 gitlab.com 上未锁定版本的文件，且没有功能开关（作者读代码得出，GitLab 尚无公开说明）。GitLab 合并请求 !240378「Embed AI Context in Issue/Work Item HTML」于 2026-07-08 合并；12-10 新开的 !280416 将措辞改为推荐而非要求，尚未合并。作者给出的 nginx 过滤办法只在其 CE 19.2.9 上测试过。",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Mubelotix",
+     "platform": "个人博客",
+     "published": "2026-12-10",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    },
+    {
+     "author": "GitLab",
+     "platform": "GitLab 合并请求",
+     "published": "2026-07-08",
+     "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/240378"
+    },
+    {
+     "author": "GitLab",
+     "platform": "GitLab 合并请求",
+     "published": "2026-12-10",
+     "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/280416"
+    }
+   ]
+  },
+  {
+   "title": "Claude 官方公布统一 changelog：Claude 应用、Claude Code、开发者平台更新集中一页，可筛选、可 RSS 订阅",
+   "summary": "@claudeai 12-10 宣布 Claude 有了 changelog，覆盖各 Claude 应用、Claude Code 和 Claude Platform，可按产品或发布阶段筛选，并支持 RSS 订阅。部分条目页此前已可访问，此次为官方正式公布。",
+   "url": "https://claude.com/changelog",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "Claude changelog",
+     "published": "",
+     "url": "https://claude.com/changelog"
+    },
+    {
+     "author": "Claude",
+     "platform": "X",
+     "published": "2026-12-10",
+     "url": "https://x.com/claudeai/status/2131062331207569431"
+    }
+   ]
+  }
+ ]
+}
