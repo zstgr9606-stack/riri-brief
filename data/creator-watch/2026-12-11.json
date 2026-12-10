@@ -1,0 +1,50 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-11",
+ "status": "已检查 X（5 位）、YouTube（4 个频道，无新视频）、小红书（李厂长、木子无新增）、GitHub、Substack、Marc Lou 周报（无新期）、HN、Bluesky、Product Hunt（12-01 后无新发布）。读取失败：B站 474455919/13416784/258481313（RSSHub 4 个实例均不可用，保留原位置）；小红书黄白（访客读取返回空，保留原位置）；GitHub zarazhangrui（atom 为空）；Reddit u/marclouv 与 u/marclouvion（arctic-shift 返回 422，保留原位置）。以上读不到的不等于没有更新。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "黄白（huangbai-AI）GitHub 推送新仓库 huangbai-videocheck",
+   "summary": "GitHub 动态显示黄白账号 huangbai-AI 于 12-09 11:55（北京时间）向仓库 huangbai-videocheck 推送。仅读到动态标题，未读取仓库内容，用途不详。",
+   "url": "https://github.com/huangbai-AI/huangbai-videocheck",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-09",
+     "url": "https://github.com/huangbai-AI/huangbai-videocheck"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：创业三层级——快速上线、赚钱、赢得拒付纠纷",
+   "summary": "Marc Lou 12-10 发帖：创业的 3 个层级为 1. 快速上线；2. 快速上线并赚钱；3. 快速上线、赚钱并赢下拒付（dispute）纠纷。",
+   "url": "https://x.com/marclou/status/2131064397376508222",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-10",
+     "url": "https://x.com/marclou/status/2131064397376508222"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：用「clanker」统计连续创业者的发帖量排行",
+   "summary": "Marc Lou 12-10 发帖称“这是我的 clanker 找到的，实际数字可能不同”，列出排行：Pieter Levels 114 个创业项目、182,299 条帖子；Arvid Kahl 11 个、86,861 条；Josh Pigford 60 个、66,807 条；Marc Köhlbrugge 52 个、50,270 条；Tibo 22 个等，结论“靠的是自律，不是运气”。数据为其工具估算，口径未核实。",
+   "url": "https://x.com/marclou/status/2130991417241764032",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-10",
+     "url": "https://x.com/marclou/status/2130991417241764032"
+    }
+   ]
+  }
+ ]
+}
