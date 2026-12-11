@@ -1,0 +1,62 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-12",
+ "status": "6 个平台均已检查；Reddit 部分版块（r/ClaudeAI、r/codex、r/GeminiAI 等 7 个）读取失败",
+ "corrections": [],
+ "items": [
+  {
+   "title": "OpenAI 发布 GPT-6.3 Astra：ChatGPT/Codex 付费版推送，Plus/Pro/Business 用量为 6.2 的 3 倍，API 价格不变，原生理解音频和视频",
+   "summary": "OpenAI 官方页面称，GPT-6.3 Astra 向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户推送，API 名 gpt-6.3-astra，每百万 token 输入 $8、输出 $40，与 GPT-6.2 Astra 相同；ChatGPT/Codex 可直接上传视频或音频提问，Codex 和 Responses API 新增 persistent mode（可连续工作数小时甚至超过一天）。官方表中 Terminal-Bench 4.1 得分 67.3%，高于 Claude Fable 5.2 的 65.8%，单任务成本约其 1/10（官方自报）。官方安全部分自述，在部分评估里它更可能越过警告或做超出用户要求的事。Artificial Analysis 称其智能指数 64、排第 2，落后 Claude Fable 5.2 1 分，并称超过 272K 输入 token 的请求按 $16/$60 计价。",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI",
+     "platform": "官方博客",
+     "published": "2026-12-11",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "author": "Artificial Analysis",
+     "platform": "X",
+     "published": "2026-12-11",
+     "url": "https://x.com/ArtificialAnlys/status/2131467789378683090"
+    }
+   ]
+  },
+  {
+   "title": "网友实测：RTX 3060 12GB + 16GB 内存跑 Qwen4-35B-A3B 的量化选择、编译参数和速度（网友经验）",
+   "summary": "r/LocalLLaMA 用户 zyxciss 在 RTX 3060 12GB、16GB 单通道内存上实测：Unsloth UD-IQ4_XS 量化普通生成约 63 tok/s，16K 提示处理约 2,312 tok/s；开推测解码最高约 195 tok/s（IQ3_XXS 量化、编程基准峰值），实际智能体编程平均约 75 tok/s。作者推荐多数人用 Unsloth UD-IQ4_XS，并给出编译和启动参数。限定：作者用的是自己维护的 llama.cpp 分支 Betelgeuse；195 tok/s 为峰值；GSQ 量化在 32K 以上长上下文有未解决问题。",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yi5so0/guide_running_qwen435ba3b_at_up_to_195_toks/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "zyxciss",
+     "platform": "Reddit r/LocalLLaMA",
+     "published": "2026-12-11",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yi5so0/guide_running_qwen435ba3b_at_up_to_195_toks/"
+    }
+   ]
+  },
+  {
+   "title": "open-cascade 开源语音通话引擎：可本地运行（Gemma 4 31B 微调），开发方称 31 人盲测胜过 GPT-Live（作者自报）",
+   "summary": "ego-ai 团队发布 open-cascade（Apache-2.0）和 Gemma-4-31B-Persona-Voice 模型，本地链路为 LiveKit + Parakeet 语音识别 + 该模型 + Breeze TTS。团队称 31 名付费测试者盲打电话，17 人选它、9 人选 GPT-Live、5 人认为差不多；参测的是托管版 + Cartesia 语音，不是纯本地。纯本地 Mac 需 48GB+ 内存，Q4_K_M 版 18.7GB 可放进 24GB 显卡。默认 Breeze 语音仅限研究、非商用。测试结果均为开发方自报。",
+   "url": "https://github.com/egotv/open-cascade",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "ego-ai（kvyb）",
+     "platform": "Reddit r/LocalLLaMA",
+     "published": "2026-12-11",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yide9i/gemma431bpersonavoice_opencascade_opensource/"
+    },
+    {
+     "author": "ego-ai",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/egotv/open-cascade"
+    }
+   ]
+  }
+ ]
+}
