@@ -1,0 +1,28 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-12",
+ "status": "已检查 Hacker News、X、Reddit（官方接口失败，经 arctic-shift 读取；r/SaaS 未读到）、Indie Hackers、Product Hunt、YouTube；本期 1 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Earendil 官方：开源编程代理 Pi 推出付费会员 Radius，月费 15–195 美元、每花 5 美元送 1 美元额度",
+   "summary": "Earendil 称 Pi 继续开源，推理、产物存储、设备管理等需要运行成本的服务改由 Radius 收费；Radius 推理此前按量预付，现推出 15–195 美元/月会员，每 5 美元赠 1 美元用量（15 美元档合计 18 美元额度），赠送条款可能调整。Hacker News 讨论（224 分 / 170 评论）中，有评论称 Pi 在终端里插入了该服务的全屏推广，也有评论拿同类套餐比价；这些为网友说法，官方未公布付费或转化数据。",
+   "url": "https://earendil.com/posts/radius/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Earendil",
+     "platform": "官方博客",
+     "published": "2026-12-10",
+     "url": "https://earendil.com/posts/radius/"
+    },
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "2026-12-11",
+     "url": "https://news.ycombinator.com/item?id=50853931"
+    }
+   ]
+  }
+ ]
+}
