@@ -1,0 +1,76 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-12",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道；产品、AI 工具和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "密尔沃基一伊斯兰中心遭枪击，1 死 1 伤，警方称是针对穆斯林社区的「定向袭击」",
+   "summary": "据 CNN 实时报道，12-11 下午（美国时间）密尔沃基 Islamic Dawah Center 发生枪击，1 人死亡、1 人受伤；19 岁枪手被一名持枪目击者击中后在医院死亡。警察局长称这是「针对穆斯林社区的定向袭击」，现场发现带纳粹卐字的防弹护具和多支枪械，枪手曾直播行凶。早期报道对枪手状态说法多次变动，伤亡为当晚口径，动机尚无官方结论。",
+   "url": "https://www.cnn.com/2026/12/11/us/live-news/shooting-milwaukee-islamic-center",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "CNN",
+     "platform": "cnn.com",
+     "published": "2026-12-11",
+     "url": "https://www.cnn.com/2026/12/11/us/live-news/shooting-milwaukee-islamic-center"
+    }
+   ]
+  },
+  {
+   "title": "美上诉法院 2:1 维持禁令：国防部长不得因「拒绝非法命令」视频处罚参议员马克·凯利",
+   "summary": "据 Stars and Stripes，哥伦比亚特区巡回上诉法院 12-11 以 2:1 维持下级法院禁令，在诉讼期间禁止国防部长赫格塞斯处罚退役海军上校、参议员凯利。多数意见称政府立场「在法律和事实上都站不住脚」，异议法官亨德森称此案「关乎权力而非权利」。这是诉讼期间的临时禁令，不是最终判决；判决书原文未读。",
+   "url": "https://www.stripes.com/theaters/us/2026-12-11/court-ruling-pentagon-mark-kelly-video-23731373.html",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Stars and Stripes",
+     "platform": "stripes.com",
+     "published": "2026-12-11",
+     "url": "https://www.stripes.com/theaters/us/2026-12-11/court-ruling-pentagon-mark-kelly-video-23731373.html"
+    },
+    {
+     "author": "Michael Kunzelman（AP）",
+     "platform": "apnews.com",
+     "published": "2026-12-11",
+     "url": "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4"
+    }
+   ]
+  },
+  {
+   "title": "GitHub 公布 5 月入侵事件复盘：约 4300 个内部仓库被复制，部分含客户信息",
+   "summary": "GitHub 官方博客称，2026-05-18 一名员工电脑上的 VS Code 扩展 Nx Console 被投毒（v18.95.0），窃取了 GitHub CLI 的 OAuth 令牌，攻击者复制约 4300 个 GitHub 内部仓库（5 月口径约 3800），并在 11 个内部仓库运行未授权 Actions 工作流窃取密钥。GitHub 称未发现客户企业、组织或仓库被访问，部分内部仓库含少量客户提供的信息，已直接通知受影响客户，但未披露数量。",
+   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Alexis Wales（GitHub）",
+     "platform": "blog.github.com",
+     "published": "2026-12-10",
+     "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+    },
+    {
+     "author": "Guru Baran（Cybersecurity News）",
+     "platform": "cybersecuritynews.com",
+     "published": "2026-12-11",
+     "url": "https://cybersecuritynews.com/github-data-breach-customer/"
+    }
+   ]
+  },
+  {
+   "title": "得州宣布不执行联邦对大麻（hemp）衍生 THC 制品的禁令",
+   "summary": "据 KERA，得州卫生服务部和酒精饮料委员会 12-10 联合备忘录称，州内现行 hemp 法规继续有效，州机构不执行自 12-11 起生效的联邦禁令；备忘录同时提醒联邦变化可能影响跨州销售、运输和融资，建议持牌商咨询律师。州机构不执行不等于联邦禁令失效；备忘录原文未读，行业约 5.3 万就业为行业协会自报估计。",
+   "url": "https://www.kera.org/2026/12/10/texas-will-not-enforce-the-federal-prohibition-of-hemp-derived-thc/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "James Hartley（KERA）",
+     "platform": "kera.org",
+     "published": "2026-12-10",
+     "url": "https://www.kera.org/2026/12/10/texas-will-not-enforce-the-federal-prohibition-of-hemp-derived-thc/"
+    }
+   ]
+  }
+ ]
+}
