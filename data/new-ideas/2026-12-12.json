@@ -1,0 +1,104 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-12",
+ "status": "窗口 12-09 07:30 至 12-12 06:50（北京时间）：16 位思想者均已查主渠道、X、网络搜索和 YouTube 四项，X 账号 13/13；热议 5/5（Hacker News、X 搜索、LessWrong/Substack/Works in Progress/Construction Physics、Reddit、新研究）。受限项：mattridley.co.uk 无法连接，已改用 Rational Optimist Society、X 和搜索补查；Taleb 的 Medium、conversationswithtyler.com 返回 403，已改用 Substack API、Marginal Revolution 和搜索；Housel 12-11 播客字幕下载 429，未读到内容；X 搜索接口不支持点赞筛选，热帖主要来自各人时间线；研究项只读到二手转述，论文页 403。热度数字为 12-12 06:45 左右（北京时间）采集。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Scott Alexander：旅行、迷幻药、生孩子，“会改变你”的三种体验他都没学到新东西——因为事先的模型已经预测到了",
+   "summary": "Scott 说他去过 40 个国家、在爱尔兰和日本各住过至少两年，但没有感到“学到了说不清的道理”，这类认识他从书和电影里学得更多。服用迷幻药后他学到“万物都由螺旋构成”，却不知道这能拿来做什么；唯一的实用收获是用药时要把手机电脑搬出房间。生孩子时，他的反应是“这就是婴儿，和我以前对婴儿的模型预测一致”，政治和慈善观点都没变；他引用 Yudkowsky 的做法：趋势线早就画出来了，就不必一次次重新惊讶。每项各有一个例外：海地医疗任务让他真切感到贫穷；带孩子的窍门像《阿拉伯的劳伦斯》里掐灭火柴——“完全像你预期的那么疼，但你照做”。这是一个人的自述，作者说这篇属于每日写作挑战，严谨度有所下降。",
+   "url": "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything",
+   "label": "作者自述",
+   "sources": [
+    {
+     "author": "Scott Alexander",
+     "platform": "Astral Codex Ten",
+     "published": "2026-12-10",
+     "url": "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything"
+    }
+   ]
+  },
+  {
+   "title": "Paul Graham：别人来要建议时，答案越显而易见，越可能是对方不想听的",
+   "summary": "PG 在 X 上写道：人们问建议时，答案越明显，越可能是他们不想听的，例子是“少吃多动”“对方并没有那么喜欢你”“别 15 岁创业”。他随后在回复里补充：他告诉想创业的人至少读两年大学，因为这是之后补不回来的独特经历。这是一条经验判断，没有数据；例子集中在日常和创业建议。",
+   "url": "https://x.com/paulg/status/2130613772804829570",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Paul Graham",
+     "platform": "X",
+     "published": "2026-12-09",
+     "url": "https://x.com/paulg/status/2130613772804829570"
+    }
+   ]
+  },
+  {
+   "title": "Tyler Cowen：谈“AI 让人失去权力”时，要追问对方指的是哪一种",
+   "summary": "Tyler 列出至少六种情形：AI 掌握基础设施并要求完全的政治控制（他认为很糟，即使 AI 对人类友好）；政客向 AI 咨询（他认为整体是好事且难以避免）；把央行等官僚职能交给 AI、人类保留名义控制（他在一定程度上可接受）；AI 重塑世界、人类名义上控制但选择很少（类似小型开放经济体）；AI 随时告诉人该怎么做；AI 样样更强、人类很难为自己的作品争取关注（他说最终判断不清楚）。结论是：看到别人写“AI 导致无力化”时，要问对方指的是哪一组。这是分类和提问，不是结论，偏好是作者个人判断。",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Tyler Cowen",
+     "platform": "Marginal Revolution",
+     "published": "2026-12-11",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html"
+    }
+   ]
+  },
+  {
+   "title": "Rory Sutherland：送礼是“白白损耗”吗？有些东西买时开心、有些东西拥有时更开心",
+   "summary": "Rory 先谈 Waldfogel 1993 年论文《圣诞节的无谓损失》：按论文，送礼毁掉了礼物价值的十分之一到三分之一；他批评其方法有缺陷、样本不具代表性，也没考虑送礼者自己的快乐，但承认大量“为送而送”的礼物是浪费。接着他说，有些东西买时比拥有时更开心（冲动买的衣服），有些则相反（升降椅、即热水龙头）；他引用手表设计师 Giles Ellis 的词 “perdurance”（持续带来乐趣的能力），建议给老人送科技产品。专栏里“研究表明”一句没有给出具体论文，例子多为个人经验，Waldfogel 的数字为 Rory 转述，未核对原论文。",
+   "url": "https://www.spectator.com/article/how-best-to-convert-money-into-happiness/",
+   "label": "作者转述",
+   "sources": [
+    {
+     "author": "Rory Sutherland",
+     "platform": "The Spectator",
+     "published": "2026-12-10",
+     "url": "https://www.spectator.com/article/how-best-to-convert-money-into-happiness/"
+    }
+   ]
+  },
+  {
+   "title": "Matt Ridley：在 X 上连载六个十年的失败“末日预测”（1970 年代、1980 年代两条在本期窗口内）",
+   "summary": "Ridley 从 12-08 开始每个年代发一条长帖。1970 年代那条举例：1970 年《生活》杂志称十年内城市居民须戴防毒面具；1971 年有科学家警告冰期；1973 年罗马俱乐部的 World One 模型预测 2020 年前后生活质量降为零；1975 年 Ehrlich 预测三十年内九成热带雨林消失。1980 年代那条举例：酸雨将令加拿大数万个湖泊死亡、德国三分之一森林死亡，核冬天假说，Hansen 1988 年预测到 2012 年升温 0.9°C（Ridley 称实际约为一半）。这是他自己挑选的清单，只列“后来没发生”的预测，没有分母；个别预测可能因事后采取行动才没成真；帖中引语和数字未逐条核实。",
+   "url": "https://x.com/mattwridley/status/2130551988047720759",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Matt Ridley",
+     "platform": "X",
+     "published": "2026-12-09",
+     "url": "https://x.com/mattwridley/status/2130551988047720759"
+    },
+    {
+     "author": "Matt Ridley",
+     "platform": "X",
+     "published": "2026-12-10",
+     "url": "https://x.com/mattwridley/status/2130923780272734223"
+    }
+   ]
+  },
+  {
+   "title": "芝加哥大学研究：艺术家能有意做出“好记”或“好忘”的画，AI 预测得比人更准（Psychological Science，二手转述）",
+   "summary": "研究者办了一场全美艺术比赛，题目是做出人们会记住或会忘记的作品，三个月收到 86 件合格作品并在线测试。设计成“好记”的作品总体上更容易被记住，较简单、对称性较低、重复元素较少的作品更好记。他们挑出最好记和最难记各 20 件办了一个月的展览，参观者的记忆测试与线上结果一致。AI 模型 ResMem（只用照片训练）的预测比艺术家的分类和非艺术人士的预测更准。样本只有 86 件作品，测的是几分钟的记忆；本期只读到新闻稿转述，论文页面返回 403，未对照原文。",
+   "url": "https://doi.org/10.1177/09567976261483544",
+   "label": "研究者自报，二手转述",
+   "sources": [
+    {
+     "author": "Yifei Chen、Wilma Bainbridge 等（芝加哥大学）",
+     "platform": "Psychological Science",
+     "published": "2026-12-11",
+     "url": "https://doi.org/10.1177/09567976261483544"
+    },
+    {
+     "author": "SciTechDaily（转述 APS 新闻稿）",
+     "platform": "SciTechDaily",
+     "published": "2026-12-11",
+     "url": "https://scitechdaily.com/scientists-discover-artists-have-a-remarkable-ability-to-predict-what-youll-remember/"
+    }
+   ]
+  }
+ ]
+}
