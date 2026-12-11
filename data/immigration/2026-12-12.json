@@ -1,0 +1,36 @@
+{
+ "bot": "Immigration",
+ "date": "2026-12-12",
+ "status": "已检查日本、美国、英国、加拿大、澳大利亚、新西兰、德国、葡萄牙、新加坡、荷兰、爱尔兰等官方渠道；日本驻华使馆与外务省签证页本周无新公告；美国 2027 年 1 月签证公告尚未发布，12 月公告已在 travel.state.gov 核实。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "🔄 美国 2026 年 12 月签证公告（中国大陆出生）：EB-1/2/3 Final Action 不变，EB-5 非预留前进 1 个月",
+   "summary": "国务院 12 月签证公告中国大陆出生 Final Action Dates：EB-1 01AUG23、EB-2 01OCT21、EB-3 22JAN22（均与 11 月相同）；EB-5 非预留 01JAN17（11 月 01DEC16），EB-5 预留类为 Current；亲属 F2A 22NOV26（11 月 22OCT26），F1/F2B/F3 不变。公告提示未来几个月可能倒退，类别可能在财年结束前变为 Unavailable。2027 年 1 月公告截至 12-12 尚未发布。",
+   "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "U.S. Department of State",
+     "platform": "travel.state.gov",
+     "published": "",
+     "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html"
+    }
+   ]
+  },
+  {
+   "title": "英国 HC 791：2027-01-27 起 Skilled Worker 永居默认 10 年，年薪 £50,271 等条件者仍可 5 年",
+   "summary": "英国内政部 2026-12-10 提交移民规则修订 HC 791（Earned Settlement 第一阶段）：Skilled Worker 申请永居（ILR）时，满足新薪资表者连续居住 5 年即可，其余为 10 年；一般情形要求年薪至少 £50,271 并达到职业基准薪资，部分护理/医疗/教育岗位为 £25,000。适用于 2027-01-27 及之后递交的申请；走 5 年路线须在满 5 年后 28 天内递交（有过渡安排）。",
+   "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "UK Home Office",
+     "platform": "GOV.UK",
+     "published": "2026-12-10",
+     "url": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026"
+    }
+   ]
+  }
+ ]
+}
