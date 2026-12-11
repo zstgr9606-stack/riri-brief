@@ -1,0 +1,132 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-12",
+ "status": "已检查 X（5 位）、YouTube（4 个频道，无新视频）、B站（3 个，RSSHub 可用）、小红书（李厂长、木子无新增）、GitHub（黄白、Marc Lou）、Substack、Marc Lou 周报（无新期）、HN、Bluesky、Product Hunt（12-01 后无新发布）。读取失败：小红书黄白（访客读取返回空，保留原位置）；GitHub zarazhangrui（atom 为空）；Reddit u/marclouv 与 u/marclouvion（arctic-shift 返回 422）。读不到的不等于没有更新。李厂长、木子 X 无新帖。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Zara Zhang（X）：个人网站最新探索（附视频）",
+   "summary": "Zara 12-12 发帖称在做个人网站的最新探索，附一段演示视频；帖子无更多文字说明，未读取视频内容。",
+   "url": "https://x.com/zarazhangrui/status/2131510289493622913",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-12",
+     "url": "https://x.com/zarazhangrui/status/2131510289493622913"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：AI 让大家趋同，人们需要更好的方式表达个性和品味",
+   "summary": "Zara 12-12 发帖：AI 正在让每个人变得相似，人们需要更好的方式来表达自己的个性与品味。帖子链接到一条外部内容（t.co），未展开。",
+   "url": "https://x.com/zarazhangrui/status/2131493777907003718",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-12",
+     "url": "https://x.com/zarazhangrui/status/2131493777907003718"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：$150K 黑客松的疑似冠军 4 周赚 $165K",
+   "summary": "Marc Lou 12-11 发帖：$150K 黑客松的疑似冠军 @joshiii999 起步时在 X 只有 86 粉丝，现 2,590 粉丝，4 周赚了 $165K。他总结：1. 想积累受众要先赢；2. 做成功的生意不一定需要受众（有受众当然更好）。Bluesky 同文。",
+   "url": "https://x.com/marclou/status/2131376459281543524",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-11",
+     "url": "https://x.com/marclou/status/2131376459281543524"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-11",
+     "url": "https://bsky.app/profile/marclou.bsky.social"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：MailCheap 对比 beehiiv，newsletter 成本最多低 83%",
+   "summary": "Marc Lou 12-11 发帖对比：beehiiv 15 个月做到 $5K MRR、融资 $2.6M、团队 3 人；MailCheap 2 个月做到 $5K MRR、自筹资金、他一个人加 AI 代理。随后称用 MailCheap 跑 newsletter 比 beehiiv 最多便宜 83%且送达率好。数字均为他自报。",
+   "url": "https://x.com/marclou/status/2131355067571945926",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-11",
+     "url": "https://x.com/marclou/status/2131355067571945926"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-11",
+     "url": "https://x.com/marclou/status/2131355079609561518"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：用了一年 WHOOP，开始怀疑 $30/月的会员",
+   "summary": "Marc Lou 12-11 发帖吐槽 WHOOP 用一年后：夜里随机停止记录；电池 24 小时耗尽而非 7 天（说是他妻子的设备）；把他 2 区跑步识别成 5 区。他开始怀疑 $30/月是否值得。",
+   "url": "https://x.com/marclou/status/2131267530110984579",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-11",
+     "url": "https://x.com/marclou/status/2131267530110984579"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：「你不能 vibe code 我们行业领先的 SaaS」",
+   "summary": "Marc Lou 12-11 发帖引用自己早先一条帖子，以反讽口吻回应「不能 vibe code 行业领先 SaaS」的说法，附图；上下文是 MailCheap 对比 beehiiv。",
+   "url": "https://x.com/marclou/status/2131395330486988999",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-11",
+     "url": "https://x.com/marclou/status/2131395330486988999"
+    }
+   ]
+  },
+  {
+   "title": "黄白（B站）：LibTV 官方 AI 课程现已上线",
+   "summary": "黄白AIGC 12-11 晚在 B站发布《LibTV 官方 AI 课程现已上线》。仅读到标题和发布时间，未读视频内容。",
+   "url": "https://www.bilibili.com/video/BV1QpC4zWExU",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "B站",
+     "published": "2026-12-11",
+     "url": "https://www.bilibili.com/video/BV1QpC4zWExU"
+    }
+   ]
+  },
+  {
+   "title": "黄白（GitHub）：推送 guiling-film-workbench",
+   "summary": "GitHub 动态显示 huangbai-AI 12-10 向 guiling-film-workbench 推送。仅读到动态标题，未读仓库内容，用途不详。",
+   "url": "https://github.com/huangbai-AI/guiling-film-workbench",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-10",
+     "url": "https://github.com/huangbai-AI/guiling-film-workbench"
+    }
+   ]
+  }
+ ]
+}
