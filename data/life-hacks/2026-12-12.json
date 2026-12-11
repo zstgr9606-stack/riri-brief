@@ -1,0 +1,28 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-12",
+ "status": "已检查 Reddit 8 个版块（官方接口 403，改用 arctic-shift；r/organization 读取失败）及 HN、X、YouTube；收录 1 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "「首洗缩 2 厘米」不等于只缩一次：85 欧的 Merz b. Schwanen 轻薄 T 恤洗 10 次衣长缩了 8.2 厘米（11%）",
+   "summary": "楼主按品牌建议买大两码，30°C 洗、晾干：衣长 74.1→69.6 厘米（1 次）→65.9 厘米（10 次），并起球、下摆歪斜。零售商尺码说明称该款未预缩、首次冷水洗约缩 2 厘米。单人单件实测，持续缩水幅度未经核实。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1yikjau/merz_b_schwanen_lightweight_tshirt_shrank_82_cm/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/BuyItForLife",
+     "published": "2026-12-11",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1yikjau/merz_b_schwanen_lightweight_tshirt_shrank_82_cm/"
+    },
+    {
+     "author": "Mr. Derk",
+     "platform": "零售商尺码说明",
+     "published": "",
+     "url": "https://mrderk.com/pages/merz-b-schwanen-size-chart"
+    }
+   ]
+  }
+ ]
+}
