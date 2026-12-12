@@ -1,0 +1,28 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-13",
+ "status": "已检查 Hacker News、X、Reddit（官方接口失败，经 arctic-shift 读取；r/Entrepreneur、r/indiehackers 未读到）、Indie Hackers、Product Hunt、YouTube；本期 1 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "PostHog 官方：攻击者串联多个漏洞入侵内部系统，从客户发来的明文数据中拿走 329 个 AI 服务商密钥",
+   "summary": "PostHog 安全团队 12-11 博文称，12-6 至 12-8 攻击者利用其 MCP 服务器漏洞、一个已弃用接口的 SQL 注入和权限校验漏洞进入内部系统，取走 329 个第三方 AI 密钥（Google 250、OpenAI 26、Anthropic 25 等），并查看了 321 个客户的姓名和邮箱，称影响不到 0.5% 的组织。密钥来自客户粘贴进设置向导或 SQL 查询的内容、客户产品发来的 LLM 追踪记录，以及 PostHog 自家 AI 功能留存的副本。官方称已封堵全部已知漏洞、全员登出、吊销 token，邮件通知 760 名发送过泄露密钥的用户、2,365 名在设置中保存过 AI 密钥的组织管理员和 321 个客户，并将在存储 AI 事件前自动剔除密钥。影响范围与「无证据显示产品数据被下载」均为官方自述，官方也称日志未记录攻击者的全部操作。Hacker News 181 分 / 108 评论。",
+   "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "PostHog",
+     "platform": "官方博客",
+     "published": "2026-12-11",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+    },
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "",
+     "url": "https://news.ycombinator.com/item?id=50860362"
+    }
+   ]
+  }
+ ]
+}
