@@ -1,0 +1,28 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-13",
+ "status": "已检查 Reddit 8 个版块（官方接口 403，改用 arctic-shift，热评未能读取）及 HN、X；YouTube 本期未检查；收录 1 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "充电宝标签磨花了，过安检可能直接被没收：民航局规定「3C 标识不清晰」也不能带上境内航班，网友建议趁新贴透明胶护住",
+   "summary": "楼主称在北京机场安检见到大量充电宝被查后丢弃，自己的因额定能量标识快磨没被查了很久，建议贴透明胶保护标签。民航局 2025-06-26 通知：自 6 月 28 日起禁止携带无 3C 标识、3C 标识不清晰或被召回的充电宝乘坐境内航班。贴胶是否被安检认可为网友经验，无官方说法。",
+   "url": "https://www.reddit.com/r/LifeProTips/comments/1yj3ih1/lpt_protect_your_power_bank_rating_with_clear_tape/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/LifeProTips",
+     "published": "2026-12-12",
+     "url": "https://www.reddit.com/r/LifeProTips/comments/1yj3ih1/lpt_protect_your_power_bank_rating_with_clear_tape/"
+    },
+    {
+     "author": "中国民航局",
+     "platform": "官方网站",
+     "published": "2025-06-26",
+     "url": "https://www.caac.gov.cn/PHONE/XWZX/MHYW/202506/t20250626_227805.html"
+    }
+   ]
+  }
+ ]
+}
