@@ -1,0 +1,63 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-13",
+ "status": "6 个平台均已检查；Reddit r/LocalLLaMA 12-12 07:20–23:05（北京时间）时段读取失败，周末新发布较少",
+ "corrections": [],
+ "items": [
+  {
+   "title": "🔄 更新：GPT-6.3 Astra 在 Arena 真实智能体任务榜排第 2，每任务中位成本 $4，约为第 1 名 Claude Fable 5.2 的 1/2.7（第三方榜单）",
+   "summary": "Arena 12-12 称，GPT-6.3 Astra（Max）在 Agent Arena 指数（基于社区 3,400 次真实智能体会话）得 1,385 分排第 2，比第 1 名 Claude Fable 5.2（Max）低 46 分，每任务中位成本 $4.00 对 $10.99；上一代 GPT-6.2 Astra 排第 13。Arena 另结合 SemiAnalysis 的用量估算称，$200 的 ChatGPT Pro 每月约够 2,650 个任务（6.2 时约 982）。样本来自 Arena 社区用户，任务分布未公开；每月任务数为估算，Arena 未给出计算明细。",
+   "url": "https://x.com/arena/status/2131844160198148415",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Arena",
+     "platform": "X",
+     "published": "2026-12-12",
+     "url": "https://x.com/arena/status/2131844160198148415"
+    },
+    {
+     "author": "Arena",
+     "platform": "X",
+     "published": "2026-12-12",
+     "url": "https://x.com/arena/status/2131883829619290542"
+    }
+   ],
+   "new_since": "相比 12-12 首发：新增第三方真实会话榜单排名和每任务成本数据",
+   "prior": [
+    {
+     "title": "12-12 OpenAI 发布 GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI 在 openai/math 仓库新增 12 篇 AI 生成的数学手稿，称证明了 abc 猜想、扩展黎曼假设等（官方自报，未经同行评审）",
+   "summary": "OpenAI 仓库更新记录（2026-12-12）写明，新增 12 篇由未具名内部模型生成的手稿，含 Schanuel 猜想、abc 猜想（给出整数三元组的显式界）和 Dedekind zeta 函数的扩展黎曼假设（取有理数时即黎曼假设）。README 称这些手稿应视为原始研究数据，部分未做 Lean 形式化的结果可能有问题，全库约 42% 顶层结果已形式化；本次 12 篇是否已有 Lean 证明未能确认。更新记录还提到，12-07 有研究者称已用 Claude 在部分同类问题上取得结果。",
+   "url": "https://github.com/openai/math/blob/main/history.md",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI",
+     "platform": "GitHub",
+     "published": "2026-12-12",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    }
+   ]
+  },
+  {
+   "title": "补看：“搜索走私”——AI 智能体查数据时常先猜答案，再去搜支持该答案的网页（作者实验，12-08 发布）",
+   "summary": "Dan Shapiro（沃顿生成式 AI 实验室）用 Codex、Claude Code、Antigravity 下的 11 个模型问“西雅图心理咨询师时薪第 95 百分位”，共 1,075 次运行、13,248 次搜索：过半运行把猜测的价格写进搜索词；思考强度从 Low 到 XHigh，此类运行占比从 32% 升到 79%；平均答案 $274，作者依据 CMS 数据算得 $447。在提示末尾加“先读这篇文章”后，同类搜索从 42/131 降到 0/190。单一作者实验，主要基于一个问题，“正确答案”也是作者自己的估算口径。12-12 登上 Hacker News 首页。",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Dan Shapiro",
+     "platform": "个人博客",
+     "published": "2026-12-08",
+     "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+    }
+   ]
+  }
+ ]
+}
