@@ -1,0 +1,116 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-13",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（3 个，RSSHub 可用）、小红书（李厂长、木子无新增）、GitHub（黄白、Marc Lou）、Substack、Marc Lou 周报（无新期）、HN、Bluesky。读取失败：小红书黄白（访客读取返回空，保留原位置）；GitHub zarazhangrui（atom 为空）；Reddit u/marclouv 与 u/marclouvion（arctic-shift 返回 422）；Product Hunt @marclou（Cloudflare 安全验证拦截，未读到内容）。读不到的不等于没有更新。木子、黄白、Zara X 无新帖。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "李厂长来了：ChatGPT Dots 新手教学，15 分钟学会",
+   "summary": "12-12 新视频：手把手从零搭建 ChatGPT Dots，让 ChatGPT 像“AI 员工”一样主动追踪目标、检查信息、执行任务，即使不在电脑前也能全天处理。简介附 ChatGPT Dots 快速上手指南和 ROCKETS 火箭模板（AI 自定义工作说明）。YouTube、B站、X 同步发布。",
+   "url": "https://www.youtube.com/watch?v=m-rrJG0hk_Y",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "李厂长来了",
+     "platform": "YouTube",
+     "published": "2026-12-12",
+     "url": "https://www.youtube.com/watch?v=m-rrJG0hk_Y"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "B站",
+     "published": "2026-12-12",
+     "url": "https://www.bilibili.com/video/BV1CzC4zkEi9"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "X",
+     "published": "2026-12-12",
+     "url": "https://x.com/limingxuanalex/status/2131582482403524902"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：$150K 黑客松进度，26 天累计 $538,751 收入",
+   "summary": "Marc Lou 12-12 发帖更新黑客松：参赛者合计收入 $538,751；@joshiii999 一人 $259K；61 个国家 284 位开发者赚到钱，100 人超 $100、36 人超 $1,000、11 人超 $10,000、1 人超 $100,000；还剩 4 天，感谢赞助方 Higgsfield。数字均为他自报。Bluesky 同文。",
+   "url": "https://x.com/marclou/status/2131769549263692009",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-12",
+     "url": "https://x.com/marclou/status/2131769549263692009"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-12",
+     "url": "https://bsky.app/profile/marclou.bsky.social"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：随时“彻底改变身份”——靠先相信自己已是想成为的人戒烟",
+   "summary": "Marc Lou 12-12 发长帖：他 20 多岁抽了 7 年烟，试过减量、尼古丁口香糖等多次都没戒掉；后来对自己“爱抽烟、常泡夜店、饮食不健康”的形象感到厌烦，转而相信自己已经是想成为的那个人。结论：能随时彻底改变身份对他帮助很大。",
+   "url": "https://x.com/marclou/status/2131717954501005542",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-12",
+     "url": "https://x.com/marclou/status/2131717954501005542"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-12",
+     "url": "https://bsky.app/profile/marclou.bsky.social"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：我每天都做的事（清单）",
+   "summary": "Marc Lou 12-12 列出日常：微笑、7.5g 肌酸、1 小时健身、2–4 小时深度工作、在线分享原始想法、与妻子 2 小时不看手机、正向思考、150g 蛋白质、大量蔬菜、睡前放松 1 小时、22 点睡觉、不碰药物。帖子后半有被截断内容，未完整读取。",
+   "url": "https://x.com/marclou/status/2131751713929384190",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-12",
+     "url": "https://x.com/marclou/status/2131751713929384190"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：AI 让效率提高 10 倍，但工作量没涨 10 倍",
+   "summary": "Marc Lou 12-12 发帖：有了 AI 我们效率高了 10 倍，但并没有多工作 10 倍，多出来的时间用来健身、旅行；AI 的副作用是整体生活更好，并称现在整个科技圈 X 用户都在举铁。",
+   "url": "https://x.com/marclou/status/2131702602111000769",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-12",
+     "url": "https://x.com/marclou/status/2131702602111000769"
+    }
+   ]
+  },
+  {
+   "title": "黄白（GitHub）：guiling-film-workbench 仓库有新提交",
+   "summary": "黄白 huangbai-AI 12-12 向 guiling-film-workbench 仓库推送了新提交（12-10 也有更新）；仓库名指向影视/龟苓膏题材工作台，具体改动未读取，未实测。",
+   "url": "https://github.com/huangbai-AI/guiling-film-workbench",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-12",
+     "url": "https://github.com/huangbai-AI/guiling-film-workbench"
+    }
+   ]
+  }
+ ]
+}
