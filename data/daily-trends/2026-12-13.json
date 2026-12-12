@@ -1,0 +1,90 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-13",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据；Reddit、微博、Product Hunt 官方接口受限，已改用 arctic-shift、tophub、官方 Atom 等备用渠道（arctic-shift 部分子版块超时后重试成功）；产品、AI 工具和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "塞尔维亚贝尔格莱德近郊炸药厂连环爆炸，总理称 11 死、近 1800 伤，全国哀悼三天",
+   "summary": "据 BBC 实时报道，12-12 凌晨（当地时间约 3 点），位于贝尔格莱德西南郊巴里奇（Baric）的炸药厂 Prva Iskra 发生多次爆炸。总理马楚特称 11 人死亡、近 1800 人受伤，宣布自周日起全国哀悼三天；工厂位于居民区，数千人被疏散。爆炸原因未定，代理国防部长称不排除「破坏」。伤亡数字一天内多次上调，各媒体口径不一，以官方最新通报为准。",
+   "url": "https://www.bbc.com/news/live/cv5y1kekj08jt",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "BBC News",
+     "platform": "bbc.com",
+     "published": "2026-12-12",
+     "url": "https://www.bbc.com/news/live/cv5y1kekj08jt"
+    }
+   ]
+  },
+  {
+   "title": "🔄 美国停摆危机解除：参院 82:14 通过临时拨款，特朗普 12-12 签署，多数机构经费撑到 2027-03-19",
+   "summary": "据 AP，参议院 12-11 晚以 82:14 通过众院已过的临时拨款法案（持续决议），特朗普 12-12 签署成为法律。退伍军人事务、军事建设和立法分支获全年经费，其余机构经费 2027-03-19 到期，届时两院将由民主党控制。路透报道该法案还把美国版权局的控制权交给总统；法案原文未读。",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Associated Press",
+     "platform": "PBS News",
+     "published": "2026-12-12",
+     "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown"
+    },
+    {
+     "author": "The White House",
+     "platform": "whitehouse.gov",
+     "published": "2026-12-12",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+    }
+   ],
+   "new_since": "相比 12-08 的停摆倒计时：参院已通过、总统已签署，停摆未发生；多数机构经费延至 2027-03-19。",
+   "prior": [
+    {
+     "title": "12-08 美国政府停摆倒计时",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-threat-democrats-government-shutdown-b3098331.html"
+    }
+   ]
+  },
+  {
+   "title": "🔄 密尔沃基清真寺枪击次日：极右翼活动人士杰克·兰在现场集会后被拘，其所乘皮卡撞伤一名警察",
+   "summary": "据 CBS 58 援引格伦代尔警方，12-12 约 13:30（当地时间），一辆从清真寺附近「骚乱」现场逃离的皮卡撞到一名密尔沃基警察，车上 6 人被拘，其中一人自称杰克·兰（1·6 国会骚乱案被告，后获特赦）。兰此前为枪手家属发起的众筹已被 GiveSendGo 下架。警察伤情和是否起诉均未公布。",
+   "url": "https://www.cbs58.com/news/far-right-activist-jake-lang-among-6-detained-after-pickup-truck-reportedly-strikes-milwaukee-police-officer",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Indiana Schilz（CBS 58）",
+     "platform": "cbs58.com",
+     "published": "2026-12-12",
+     "url": "https://www.cbs58.com/news/far-right-activist-jake-lang-among-6-detained-after-pickup-truck-reportedly-strikes-milwaukee-police-officer"
+    },
+    {
+     "author": "NBC Chicago",
+     "platform": "nbcchicago.com",
+     "published": "2026-12-12",
+     "url": "https://www.nbcchicago.com/news/local/jake-lang-detained-driver-strikes-officer-fleeing-milwaukee-mosque-demonstration/4028787/"
+    }
+   ],
+   "new_since": "相比上期：枪击次日现场发生冲突，6 人被拘、一名警察被车撞；遇难者确认为 21 岁志愿保安戴维·奥尔斯顿。",
+   "prior": [
+    {
+     "title": "12-12 密尔沃基伊斯兰中心枪击",
+     "url": "https://www.cnn.com/2026/12/11/us/live-news/shooting-milwaukee-islamic-center"
+    }
+   ]
+  },
+  {
+   "title": "据 FT 报道：特朗普在 50 分钟通话中敦促泽连斯基「去莫斯科」与普京直接谈判（转述，未读到 FT 原文）",
+   "summary": "乌克兰真理报转述 FT：12-11 通话中，特朗普多次催促泽连斯基尽快与普京达成协议，并称其应「去莫斯科」谈判；匿名乌方和欧洲官员称特朗普一度提高嗓门，并表示乌方不应期待更多「爱国者」拦截弹。信息来自匿名官员，白宫和乌方未公开证实通话细节；FT 原文未读。",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067477/",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Kateryna Tyshchenko（Ukrainska Pravda）",
+     "platform": "pravda.com.ua",
+     "published": "2026-12-12",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067477/"
+    }
+   ]
+  }
+ ]
+}
