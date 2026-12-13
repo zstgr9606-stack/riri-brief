@@ -1,0 +1,36 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-14",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子，RSSHub cups.moe）、小红书（李厂长、木子）、GitHub（黄白、Marc Lou）、Zara Substack、Marc Lou 周报、HN、Bluesky。读取失败：B站黄白（RSSHub 全部实例不可用）；小红书黄白（访客读取返回空）；GitHub zarazhangrui（atom 为空）；Reddit u/marclouv 与 u/marclouvion（arctic-shift 返回 422）；Product Hunt @marclou（本期未读取：浏览器登录态当前不可用，此前也被 Cloudflare 拦截）。读不到的不等于没有更新。李厂长、木子、黄白 X 无新帖，YouTube/B站/小红书无新增。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Marc Lou：做了个 WoW Forever 站点，按实时拍卖行供需显示最值得刷的怪",
+   "summary": "12-13 在 X 发帖，称自己做了一个网站，根据实时拍卖行供给与需求，展示 WoW Forever 里最值得农的怪物，附产品链接和截图。Bluesky 同文。",
+   "url": "https://x.com/marclou/status/2132079844431405340",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-13",
+     "url": "https://x.com/marclou/status/2132079844431405340"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang：分享今年读过的两本最好的书",
+   "summary": "12-13 在 X 发帖「Two best books I read this year」，附链接，仅给出推荐，帖文未见书名文字。",
+   "url": "https://x.com/zarazhangrui/status/2132219377592483942",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-13",
+     "url": "https://x.com/zarazhangrui/status/2132219377592483942"
+    }
+   ]
+  }
+ ]
+}
