@@ -1,0 +1,68 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-14",
+ "status": "6 个平台均已检查；Reddit r/MachineLearning、r/artificial 读取失败，部分版块只取到最新帖；周末新发布较少",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Overtone：开源小模型把低码率音乐修复成 48 kHz 立体声（作者自报，实验版）",
+   "summary": "开发者 mrfakename 发布 Overtone 音频带宽扩展/编解码修复模型，可把有损压缩或被低通的音乐（MP3、AAC、Opus 等，作者称低至 32 kbps MP3）恢复到 48 kHz 立体声，只需 2 步推理；base 版 30.8M 参数、small 版 18.7M 参数，作者称在 Mac（MPS FP16）上分别约 1.4 倍、4.2 倍实时速度。权重 Apache 2.0，附推理代码和在线试听 Space。作者写明是实验版、输出仍有可听见的伪影，更大的版本将在未来几周发布；音质提升目前只有作者样例，未见独立对比。",
+   "url": "https://huggingface.co/mrfakename/overtone",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "mrfakename",
+     "platform": "Hugging Face",
+     "published": "2026-12-12",
+     "url": "https://huggingface.co/mrfakename/overtone"
+    },
+    {
+     "author": "mrfakename",
+     "platform": "Reddit r/LocalLLaMA",
+     "published": "2026-12-13",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjht1l/overtone_realtime_music_restoration_models/"
+    }
+   ]
+  },
+  {
+   "title": "GPT-6.3 Astra：Simon Willison 实测用代码加生图做出 30 秒动画视频和 3D 场景，适合想用 AI 做动画的人参考",
+   "summary": "Simon Willison 12-13 用 ChatGPT iOS 的 Astra Ultra 模式输入“做一个尽可能 AI 味的视频”，Astra 先生成 6 张参考图，再写了 1,635 行 C++ 动画引擎，加 Python 配音、配乐，拼出 30 秒视频；他还在 Codex 里让它改进自己的 RTS 小游戏，并用 Blender 做鸮鹦鹉 3D 视频。原文提到的局限：Blender 鹦鹉一播放脸部动作与身体脱节，模型只建了镜头内的部分；多个 Astra 做的游戏美术风格高度雷同；ChatGPT 记忆功能把他的个人信息悄悄注入了对话。他使用 $200/月方案。",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "label": "AI 产品实测 · 独立实测",
+   "sources": [
+    {
+     "author": "Simon Willison",
+     "platform": "个人博客",
+     "published": "2026-12-13",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+     "author": "OpenAI",
+     "platform": "官方博客",
+     "published": "",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ]
+  },
+  {
+   "title": "补看：不会做游戏的开发者用语音指挥 Codex，三周做出家乡 144 平方公里的可玩 3D 小镇（作者自述，12-10 发布）",
+   "summary": "Bartosz Kotrys 在 Quesma 博客称，他把旧 Echo Dot 改成语音入口，经 OpenClaw 调度 Codex（主要用 GPT-6.2 Astra），用 OpenStreetMap、激光雷达数据、Blender 和 Three.js 做出波兰小镇 Kudowa-Zdrój 的开放世界，并让模型在浏览器里自动试玩找问题，单次最长无人值守运行 7 小时 51 分；首周约 1,000 人玩过。他付了不到 $100 的 Codex Pro 月费，按 API 标价估算两周用量约 $2,791；作者提到用了多次额度重置和一次计费 bug 折扣，成本不可直接照搬。该文 12-13 登上 Hacker News 首页。",
+   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Bartosz Kotrys",
+     "platform": "Quesma 博客",
+     "published": "2026-12-10",
+     "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot"
+    },
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "2026-12-13",
+     "url": "https://news.ycombinator.com/item?id=50876644"
+    }
+   ]
+  }
+ ]
+}
