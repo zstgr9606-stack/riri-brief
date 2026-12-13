@@ -1,0 +1,48 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-14",
+ "status": "已检查 8 个 Reddit 版块（经 arctic-shift，官方接口 403）、HN、X；r/HomeImprovement 读取失败（422），YouTube 未查",
+ "corrections": [],
+ "items": [
+  {
+   "title": "衣服耐不耐穿，看成分和产地都不准：服装从业者说要看缝份和做工",
+   "summary": "r/BuyItForLife 热评：成分和产地说明不了质量，要看做工、收尾和布料克重。包缝（锁边）最弱、平缝最结实；T 恤下摆应绷缝、后领有牵条，纽扣要绕脚。「好衣服必用 YKK 拉链」有人反驳，只作参考。网友经验，无统一检测数据。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1yk0j5o/what_tells_you_a_garment_is_well_made_before_you_buy_it/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/BuyItForLife",
+     "published": "2026-12-14",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1yk0j5o/what_tells_you_a_garment_is_well_made_before_you_buy_it/"
+    }
+   ]
+  },
+  {
+   "title": "熟牛油果冷藏可多放约一周；「泡水保鲜」不建议：FDA 抽检 17.73% 果皮带李斯特菌",
+   "summary": "r/LifeProTips 楼主自报：牛油果刚变软就冷藏，可在熟度合适时保持一到两周，吃前回温约 30 分钟。热评有人建议泡水保存；FDA 2014–2016 抽检整颗牛油果，果皮李斯特菌检出率 17.73%、果肉 0.24%。FDA 发言人对 Fox News 表示不建议泡水存放（转述，未读到 FDA 原始声明）。",
+   "url": "https://www.reddit.com/r/LifeProTips/comments/1yjosio/lpt_buy_your_avocados_green_then_stick_them_in_the/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/LifeProTips",
+     "published": "2026-12-13",
+     "url": "https://www.reddit.com/r/LifeProTips/comments/1yjosio/lpt_buy_your_avocados_green_then_stick_them_in_the/"
+    },
+    {
+     "author": "FDA",
+     "platform": "官方",
+     "published": "",
+     "url": "https://www.fda.gov/food/sampling-protect-food-supply/microbiological-surveillance-sampling-fy14-16-whole-fresh-avocados"
+    },
+    {
+     "author": "Fox News",
+     "platform": "媒体（转述）",
+     "published": "2022-05-31",
+     "url": "https://www.foxnews.com/lifestyle/fda-warns-against-avocado-hack-jar-water"
+    }
+   ]
+  }
+ ]
+}
