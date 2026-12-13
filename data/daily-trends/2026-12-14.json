@@ -1,0 +1,56 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-14",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源；Reddit 的 r/news 经多个备用渠道均未取到（官方接口受限、arctic-shift 超时），其余子版块已用 arctic-shift 取到；微博、Product Hunt 用 tophub、官方 Atom 备用；产品、AI 工具和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "微软 Azure 存储多区域故障：官方称疑与近期软件或配置变更有关，全面恢复预计至少 3 小时",
+   "summary": "据 Azure 状态页，自 2026-12-13 17:30 UTC 起，多区域部分 Azure Storage 资源不可用，依赖它的 Azure SQL Database 等服务受影响。原因是管理底层服务器的 Host Agent（RDAgent）异常终止或无法启动，有内存损坏迹象，初步未发现网络安全事件；微软称故障可能与近期软件或配置变更有关，但根因尚未确认。微软已暂停部署并推广恢复程序，初步估计全部客户恢复至少还需 3 小时。状态页持续更新，以上为北京时间 12-14 06:53 读取的版本。",
+   "url": "https://azure.status.microsoft/en-us/status",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Microsoft Azure",
+     "platform": "Azure 状态页",
+     "published": "2026-12-13",
+     "url": "https://azure.status.microsoft/en-us/status"
+    }
+   ]
+  },
+  {
+   "title": "据《大西洋月刊》报道：特朗普政府已拟定针对古巴领导层的军事行动计划（转述，未读到原文）",
+   "summary": "乌克兰 Militarnyi 网站转述《大西洋月刊》援引 6 名知情人士：特朗普政府已拟定旨在更换古巴领导层的军事行动计划，待国务卿鲁比奥和特朗普批准；3 名消息人士认为可能在新国会开始工作前作出决定，特朗普也可能继续与古巴领导层谈判。信息来自匿名信源，《大西洋月刊》原文未读，白宫是否回应未核实。",
+   "url": "https://militarnyi.com/en/news/us-prepares-plan-military-operation-in-cuba/",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Militarnyi",
+     "platform": "militarnyi.com",
+     "published": "2026-12-13",
+     "url": "https://militarnyi.com/en/news/us-prepares-plan-military-operation-in-cuba/"
+    }
+   ]
+  },
+  {
+   "title": "G20 迈阿密峰会 12-14 至 15 日举行：普京视频参会，泽连斯基批评美方欢迎俄罗斯",
+   "summary": "据《基辅独立报》，峰会在特朗普旗下高尔夫度假村举行，普京以视频参加，俄代表团由外长拉夫罗夫率领；特朗普以「乌克兰不是 G20 成员」为由不邀请泽连斯基。泽连斯基 12-13 称俄方过去一周对乌使用约 1740 架攻击无人机、近 1500 枚航空炸弹和 80 多枚导弹（乌方自报），批评伙伴在此时欢迎俄罗斯登上国际舞台。",
+   "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Tim Zadorozhnyy（The Kyiv Independent）",
+     "platform": "kyivindependent.com",
+     "published": "2026-12-13",
+     "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/"
+    },
+    {
+     "author": "Andrew Roth（The Guardian）",
+     "platform": "theguardian.com",
+     "published": "2026-12-12",
+     "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+    }
+   ]
+  }
+ ]
+}
