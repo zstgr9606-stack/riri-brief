@@ -1,0 +1,94 @@
+{
+ "bot": "AI Tools",
+ "date": "2026-12-14",
+ "status": "已检查 Hacker News Show HN、GitHub、Product Hunt Atom、X；Product Hunt 网页、There's An AI For That、Futurepedia 返回 403，PH 候选取不到票数未收。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Underlay 把 Arch Linux 装成一个 Mac 应用：全屏接管键盘、触控板和 GPU，不用双系统，一键切回 macOS",
+   "summary": "开发者 seg6 想在 Apple 芯片 Mac 上用 Linux 又不想自己配虚拟机，于是做了 Underlay：打开应用、选好用户名、桌面和要共享的 Mac 文件夹，首次自动下载安装 Arch Linux ARM，之后全屏运行，⌃⌥⌘H 切回 macOS 时 Linux 继续运行，还能共享剪贴板、用 Touch ID 执行 sudo；要求 macOS 26，安装包未经苹果公证。12 月 14 日查看时 Hacker News 107 分、54 条评论，GitHub 159 星标；GitHub Releases 安装包合计 392 次下载（含重复下载，不等于用户数），0.75 秒冷启动等性能数字为作者在 M4 Pro 上自测。",
+   "url": "https://seg6.space/underlay/",
+   "label": "关注度 12/14 观察，下载数已核实，性能作者自报",
+   "sources": [
+    {
+     "author": "seg6",
+     "platform": "官网",
+     "published": "",
+     "url": "https://seg6.space/underlay/"
+    },
+    {
+     "author": "seg6",
+     "platform": "Hacker News",
+     "published": "2026-12-11",
+     "url": "https://news.ycombinator.com/item?id=50848651"
+    },
+    {
+     "author": "seg6",
+     "platform": "GitHub",
+     "published": "2026-12-11",
+     "url": "https://github.com/seg6/underlay"
+    }
+   ]
+  },
+  {
+   "title": "ALPSTUGA ESPHome 给 IKEA 空气监测仪加一块 ESP32 小板，直接改传感器设置：修正温度偏差、校准 CO₂，数据接入 Home Assistant",
+   "summary": "开发者 tuct 的 IKEA ALPSTUGA 温度比参考温度计高约 1.7 °C 且无法修正，他把 XIAO ESP32-C3 接到内部 SEN63C 传感器的 I²C 总线，在 Home Assistant 里设温度偏移、用开窗后的室外值校准 CO₂，屏幕和 Matter 也显示修正值；需要拆机接线。12 月 14 日查看时 Hacker News 121 分、47 条评论，GitHub 44 星标；暂无公开的使用或收入数据。",
+   "url": "https://github.com/tuct/alpstuga-esphome",
+   "label": "关注度 12/14 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "tuct",
+     "platform": "GitHub",
+     "published": "2026-12-12",
+     "url": "https://github.com/tuct/alpstuga-esphome"
+    },
+    {
+     "author": "tuct",
+     "platform": "Hacker News",
+     "published": "2026-12-12",
+     "url": "https://news.ycombinator.com/item?id=50868134"
+    }
+   ]
+  },
+  {
+   "title": "Relecture 是本地运行的多语言校对工具：自训 2B 小模型查语法拼写，内存不到 1.7 GB，可接 LibreOffice",
+   "summary": "开发者 arnaudsm 不满校对应用转向云端且变贵，基于 Qwen3.5 训练了 2B 参数模型，在本地用 llama.cpp 做上下文相关的语法和拼写检查，支持 Linux、Windows 及 LibreOffice、OnlyOffice。12 月 14 日查看时 Hacker News 25 分、8 条评论，GitHub 34 星标；GitHub Releases 安装包合计 61 次下载（不等于用户数），校对效果仅作者自报、未见评测。",
+   "url": "https://github.com/arnaudsm/Relecture",
+   "label": "关注度 12/14 观察，下载数已核实，效果作者自报",
+   "sources": [
+    {
+     "author": "arnaudsm",
+     "platform": "GitHub",
+     "published": "2026-12-07",
+     "url": "https://github.com/arnaudsm/Relecture"
+    },
+    {
+     "author": "arnaudsm",
+     "platform": "Hacker News",
+     "published": "2026-12-08",
+     "url": "https://news.ycombinator.com/item?id=50807740"
+    }
+   ]
+  },
+  {
+   "title": "Muscle.fyi 是网页版 3D 肌肉图谱：点一块肌肉看作用和练法，选一个动作看哪些肌肉在发力",
+   "summary": "开发者 kontsedal 找不到免费展示不同动作肌肉发力的工具，于是做了这个网页：收录 191 块肌肉和 168 个动作，动作在 3D 人体上播放并按肌肉做功上色，每个条目有独立页面。12 月 14 日查看时 Hacker News 57 分、18 条评论；暂无公开的使用或收入数据。",
+   "url": "https://muscle.fyi/",
+   "label": "关注度 12/14 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "kontsedal",
+     "platform": "官网",
+     "published": "",
+     "url": "https://muscle.fyi/"
+    },
+    {
+     "author": "kontsedal",
+     "platform": "Hacker News",
+     "published": "2026-12-10",
+     "url": "https://news.ycombinator.com/item?id=50837739"
+    }
+   ]
+  }
+ ]
+}
