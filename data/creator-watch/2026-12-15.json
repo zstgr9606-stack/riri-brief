@@ -1,0 +1,64 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-15",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（木子，RSSHub wudifeixue）、小红书（李厂长、木子）、GitHub（黄白、Marc Lou）、Zara Substack、Marc Lou 周报、Reddit、HN、Bluesky、Product Hunt @marclou（无新发布）。读取失败：B站李厂长与黄白（RSSHub 全部实例不可用）；小红书黄白（访客读取返回空）；GitHub zarazhangrui（atom 为空）。读不到的不等于没有更新。李厂长、木子、黄白 X 无新帖；YouTube、小红书、Marc Lou 周报、Reddit、HN 无新增（Reddit 仅有 12-08 已被版主删除的帖子）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "黄白：GitHub 仓库 HappyWan 持续更新（《友善小镇》短片拍摄教程）",
+   "summary": "12-14 向 huangbai-AI/HappyWan 多次推送并新建分支。仓库简介为《友善小镇》短片与 HappyWan 拍摄教程，含分镜、提示词、制作素材与剪辑进度。具体提交内容未逐条核对。",
+   "url": "https://github.com/huangbai-AI/HappyWan",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-14",
+     "url": "https://github.com/huangbai-AI/HappyWan"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang：发布「My 2026 in review」年度回顾",
+   "summary": "12-15 凌晨（北京时间）在 X 发帖「My 2026 in review」并附链接，帖文本身无更多文字，回顾正文未读取。",
+   "url": "https://x.com/zarazhangrui/status/2132566217642926399",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-15",
+     "url": "https://x.com/zarazhangrui/status/2132566217642926399"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang：引 Harvard Magazine，哈佛计算机专业人数 2025–2026 下降 25%，哲学专业增长",
+   "summary": "12-14 在 X 转述 Harvard Magazine 的数据：哈佛计算机科学专业人数在 2025 到 2026 年间下降 25%，哲学专业人数在增长。数字为转述，未核对原文。",
+   "url": "https://x.com/zarazhangrui/status/2132319249083588905",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-14",
+     "url": "https://x.com/zarazhangrui/status/2132319249083588905"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang：连看 10+ 个 xQc 片段后感觉影响了自己的 prompt 风格",
+   "summary": "12-14 在 X 引用 lauren（@poteto）的「generational prompter」帖，自述周末看了 10 多个 xQc 片段，已感觉影响到自己写提示词的风格。",
+   "url": "https://x.com/zarazhangrui/status/2132384340046930060",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-14",
+     "url": "https://x.com/zarazhangrui/status/2132384340046930060"
+    }
+   ]
+  }
+ ]
+}
