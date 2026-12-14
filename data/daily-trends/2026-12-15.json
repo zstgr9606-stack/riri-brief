@@ -1,0 +1,85 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-15",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源；Reddit 的 r/technology 经多个备用渠道均未取到（官方接口受限、arctic-shift 超时），其余子版块已取到；知乎、微博、Product Hunt 用官方 API、tophub、官方 Atom 备用；产品、AI 工具和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "财政部等三部门：2027-01-01 起小汽车、摩托车、游艇、贵重首饰和珠宝玉石消费税改在零售环节征收",
+   "summary": "财政部、海关总署、税务总局有关司负责人答记者问称：自 2027 年 1 月 1 日起，小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石的消费税征收环节由生产（进口）环节后移至零售环节，烟花爆竹改为生产和批发双环节；小汽车、摩托车税率不变，烟花爆竹全环节仍为 15%。同时取消一次性木筷和实木复合、指接地板的消费税，游艇改为艇身 5 米以上全部征税（5–24 米 10%、24 米及以上 15%），人工宝石不再征收。改革初期收入仍归中央，下划地方的安排待后续研究。以上依据答记者问，《公告》全文未读。",
+   "url": "https://www.gov.cn/zhengce/202612/content_7088782.htm",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "财政部",
+     "platform": "中国政府网",
+     "published": "2026-12-14",
+     "url": "https://www.gov.cn/zhengce/202612/content_7088782.htm"
+    }
+   ]
+  },
+  {
+   "title": "🔄 更新 G20 迈阿密峰会开幕：普京视频讲话否认入侵，提出须先确认乌克兰宪法法院合法性才能达成和平协议",
+   "summary": "据《基辅独立报》，普京 12-14 在 G20 首场全体会议上视频发言，称没有乌克兰宪法法院的合法性就无法举行公投、无法达成和平协议，并以「自决权」为战争辩护。加拿大总理卡尼援引《联合国宪章》第 2 条反驳，法国总统马克龙称结束战争即可解除制裁。该报道为持续更新稿，讲话内容为媒体转译。",
+   "url": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Martin Fornusek（The Kyiv Independent）",
+     "platform": "kyivindependent.com",
+     "published": "2026-12-14",
+     "url": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/"
+    }
+   ],
+   "new_since": "相比 12-14 期新增：峰会已正式开幕，普京在视频讲话中提出须先确认乌克兰宪法法院合法性的新前提，加拿大、法国领导人当场反驳。",
+   "prior": [
+    {
+     "title": "G20 迈阿密峰会 12-14 至 15 日举行：普京视频参会，泽连斯基批评美方欢迎俄罗斯",
+     "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/"
+    }
+   ]
+  },
+  {
+   "title": "美最高法院拒绝受理得州、路易斯安那州「教室张贴十诫」法律的挑战案，相关法律继续有效",
+   "summary": "据 SCOTUSblog，美国最高法院 12-14 在命令清单中拒绝审查第五巡回上诉法院维持得州、路易斯安那州相关法律的裁决（该庭全院曾以 9:8 维持得州法律）。拒绝受理不等于对合宪性作出裁决，法院未说明理由；1980 年 Stone v. Graham 判例未被推翻。",
+   "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Amy Howe（SCOTUSblog）",
+     "platform": "scotusblog.com",
+     "published": "2026-12-14",
+     "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/"
+    }
+   ]
+  },
+  {
+   "title": "转述：爱沙尼亚外长称欧盟第 22 轮对俄制裁将禁止约 65 万名参战俄军人员入境（未读到官方文件）",
+   "summary": "《乌克兰真理报》援引爱沙尼亚外长察赫纳 12-14 欧盟外长会前讲话：第 22 轮制裁包含对约 65 万名参与对乌战争的俄军人员的签证禁令；各成员国常驻代表委员会（Coreper）12-11 已就制裁包内容达成一致。65 万为外长口头数字，外长会是否正式通过未核实，欧盟理事会原文未读。",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067653/",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Ukrainska Pravda",
+     "platform": "pravda.com.ua",
+     "published": "2026-12-14",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067653/"
+    }
+   ]
+  },
+  {
+   "title": "开发者称 GitHub Sponsors 长期拖欠赞助款：本人被扣 131 天，统计到至少 5553 澳元未付或迟付（作者自报）",
+   "summary": "开发者 Tadhg Lewis 撰文称，2025 年一笔 750 澳元赞助被扣 131 天，超出服务条款写明的 60 天，投诉后才到账；他从公开投诉中统计到至少 5553 澳元未付或迟付，并称联系 GitHub 高管未获回复。金额为作者自行统计，未见 GitHub 回应。",
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Tadhg Lewis",
+     "platform": "个人博客",
+     "published": "2026-12-14",
+     "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
+    }
+   ]
+  }
+ ]
+}
