@@ -1,0 +1,108 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-15",
+ "status": "6 个平台均已检查；Reddit r/MachineLearning、r/claudecode、r/singularity 只读到最新 25–50 条（arctic-shift 超时），Product Hunt 未解析出票数",
+ "corrections": [],
+ "items": [
+  {
+   "title": "OpenAI 推出 Skydive：ChatGPT Mac 版用语音或文字实时操作电脑（官方自报快 5 倍以上）",
+   "summary": "OpenAI 12-14 发布 Skydive，在 ChatGPT macOS 桌面版里看屏幕、点击、输入，可随时用语音或文字插话改方向，并能在屏幕上画圈标注操作位置；首批面向 EEA/英国/瑞士以外的 Pro 用户和全球 Business Premium 用户，Windows 稍后。官方称在 OSWorld 2.1（桌面软件任务基准）上准确率与原电脑操作功能相近，每个任务约 2 分钟（原 11 分钟）；用量计入 ChatGPT/Codex 额度，Pro 200 全用于 Skydive 约 10 小时/周。速度与准确率均为官方自测；官方称应用响应慢时会被拖慢，发消息、永久删除等操作前会暂停等待确认。",
+   "url": "https://openai.com/index/meet-skydive/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI",
+     "platform": "官方博客",
+     "published": "2026-12-14",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "author": "OpenAI",
+     "platform": "X",
+     "published": "2026-12-14",
+     "url": "https://x.com/OpenAI/status/2132557293476823050"
+    }
+   ]
+  },
+  {
+   "title": "Google 推出新 Gemini agent：一条持续对话处理日程、邮件和跑腿任务，美加澳韩免费（官方自报）",
+   "summary": "Google 12-14 在 Gemini App 新增「Agent」标签：提问和后台任务放在同一条持续对话里，每天早上汇总日程冲突和重要邮件，可起草 Gmail 回复、比价、在部分地区替用户致电商家，发消息或付款前需确认；后台网页任务在隔离虚拟机中运行。首批在美国、加拿大、澳大利亚、韩国免费推出，明年初扩展到更多国家；Gemini Live 同日在全球 70+ 语言上线可执行任务的新能力。英国和 EEA 暂不提供，效果目前只有官方描述。",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Google（Josh Woodward）",
+     "platform": "官方博客",
+     "published": "2026-12-14",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+     "author": "Gemini App",
+     "platform": "X",
+     "published": "2026-12-14",
+     "url": "https://x.com/GeminiApp/status/2132521556450701476"
+    }
+   ]
+  },
+  {
+   "title": "Claude 手机版可用一句话生成主屏幕小组件，Pro/Max/Ultra 测试版（官方自报）",
+   "summary": "Anthropic 12-14 在 Claude iPhone、iPad 和 Android 应用上线测试功能：在对话里描述想看的内容，Claude 生成个人主屏幕小组件；授权后小组件可调用连接器或网站，App 关闭时也会更新。仅限 Pro、Max、Ultra 方案，要求 iOS 26.4+ 或 Android 12+，调用计入用量限额，开启额度后会消耗额度。刷新频率和用量消耗官方未说明。",
+   "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "Claude 官方 changelog",
+     "published": "2026-12-14",
+     "url": "https://claude.com/changelog/home-screen-widgets-from-claude"
+    },
+    {
+     "author": "Claude",
+     "platform": "X",
+     "published": "2026-12-14",
+     "url": "https://x.com/claudeai/status/2132534213522149429"
+    }
+   ]
+  },
+  {
+   "title": "DeepSeek-V4.1-Flash-1214 更新并以 MIT 许可开源，API 调用方式和价格不变（官方自报）",
+   "summary": "DeepSeek 12-14 把网页、App 和 API 的 deepseek-flash 切换为 V4.1-Flash-1214，调用方式与价格不变，权重以 MIT 许可上传 Hugging Face（模型页显示 763B 参数）。官方称输出长度与 1017 版相近，借并行工具调用缩短端到端耗时；自测 Terminal-Bench 4.1 为 61.1（1017 版 39.2），OSWorld V2.1 离线 82 题子集 83.3，编程智能体分数在 Claude Code 框架下测得，并强化了电脑操作能力。基准均为官方自测，官方也称仍落后领先闭源模型。",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "DeepSeek",
+     "platform": "API 文档更新日志",
+     "published": "2026-12-14",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
+    {
+     "author": "DeepSeek",
+     "platform": "Hugging Face",
+     "published": "",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    }
+   ]
+  },
+  {
+   "title": "补看：Antigravity CLI 后台跑刷屏命令会大量写硬盘，用户实测 25 MB 日志 3.5 小时写入 287 GB（用户报告）",
+   "summary": "GitHub 用户 FaridSafi 11-18 在 google-antigravity/antigravity-cli 提交 issue #1641：后台命令每秒刷新输出时，agy 每秒把整个任务日志重写一遍，25 MB 日志累计写入 287 GB；其他用户在 macOS 1.5.23 和 1.5.30 版上报告复现。issue 仍为 open，已标 bug 并指派处理人，官方尚未在 issue 中给出原因或修复时间。该 issue 12-14 登上 Hacker News 首页。",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "FaridSafi",
+     "platform": "GitHub",
+     "published": "2026-11-18",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-14",
+     "url": "https://news.ycombinator.com/item?id=50888073"
+    }
+   ]
+  }
+ ]
+}
