@@ -1,0 +1,71 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-15",
+ "status": "已检查 X、Reddit（经 arctic-shift，官方接口 403）、Hacker News、Product Hunt（首页 403，feed 无票数）、YouTube、Indie Hackers；收录 4 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "独立开发者复盘：X 广告花 26 加元换来 69 次点击、0 安装，自称问题出在「用的人不是买单的人」",
+   "summary": "Meterbell（向技术负责人展示团队 Claude Code/Cursor 花费的只读 Slack 应用）作者自述上线两周：X 广告花 26 加元、41,971 次展示、69 次点击、0 安装；20 多条 X 回复无线索，唯一安装是自己团队。他总结：触达的是开发者而买单的是团队负责人；展示多在手机，安装却需电脑、Slack 管理员权限和厂商密钥；太早要求安装。现改为在 Cursor 论坛回答管理员的账单问题，早期免费。样本很小，网站无追踪。",
+   "url": "https://www.indiehackers.com/post/69-ad-clicks-0-installs-what-i-got-wrong-launching-a-slack-app-7Fkggb2zlQxAc29EkqPT",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Meterbell",
+     "platform": "Indie Hackers",
+     "published": "2026-12-14",
+     "url": "https://www.indiehackers.com/post/69-ad-clicks-0-installs-what-i-got-wrong-launching-a-slack-app-7Fkggb2zlQxAc29EkqPT"
+    }
+   ]
+  },
+  {
+   "title": "独立开发者复盘：两个月写 170 篇文章 0 注册归因，30 天约 87 个注册里 75 个来自 Facebook 广告，但 0 付费",
+   "summary": "Appie 作者自述 10 月中至 12 月初在 Medium、Substack、Dev.to 共发 170 篇并上目录站；11-30 至 12-06 的 14 个注册中 11 个来自 Facebook 广告、2 个来自 Instagram，文章与目录 0 个；截至 12-06 的 30 天约 87 个注册，8 人激活、5 人进入结账、0 人付款，MRR 为 0。他决定减少发文、改进首次使用体验。数据为该产品自身后台归因，评论指出未做 UTM 拆分，文章可能先触达后被 Meta 归因。",
+   "url": "https://www.indiehackers.com/post/170-articles-since-mid-october-0-attributed-signups-13-of-my-last-14-came-from-meta-HMjmzvCxrqAHVZ78JaCs",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "appie_run",
+     "platform": "Indie Hackers",
+     "published": "2026-12-14",
+     "url": "https://www.indiehackers.com/post/170-articles-since-mid-october-0-attributed-signups-13-of-my-last-14-came-from-meta-HMjmzvCxrqAHVZ78JaCs"
+    }
+   ]
+  },
+  {
+   "title": "🔄 更新｜开源开发者自述：GitHub Sponsors 另一处 bug 让账户卡在「手动打款」，他统计至少 13 人约 5,553 澳元被拖欠或迟付",
+   "summary": "Tadhg Lewis 称 2025 年收到的 750 澳元赞助 131 天后才到账（GitHub 条款写 60 天），客服称账户处于待人工审核的手动打款状态；他在 GitHub 社区讨论区统计到同类情况至少 13 人、约 5,553 澳元未付或迟付（按公开抱怨帖手工统计的下限），称联系 GitHub 员工未获回复。GitHub 尚未公开回应。",
+   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Tadhg Lewis",
+     "platform": "个人博客",
+     "published": "2026-12-14",
+     "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
+    }
+   ],
+   "new_since": "与 12-11「一次性赞助被扣成手续费」不是同一个 bug：作者披露手动打款状态导致的拖欠，并统计了受影响人数与金额下限",
+   "prior": [
+    {
+     "title": "12-11 OpenFreeMap 作者自述：GitHub Sponsors 把一次性赞助记成手续费",
+     "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+    }
+   ]
+  },
+  {
+   "title": "HashiCorp 官方：HCP Terraform 发现未授权访问后停服约 5 天，预计北京时间 12-15 09:00 恢复，客户需自行重新启用",
+   "summary": "HashiCorp 状态页称在 HCP Terraform（原 Terraform Cloud）环境中发现未授权访问，事件已持续 5 天；预计美东 12-14 晚 8 点恢复，恢复后客户需为自己的租户手动重新启用操作。HCP Vault Dedicated 部分功能降级 3 天（不能从备份恢复、新建或扩容集群）。入侵范围、是否涉及客户数据官方尚未说明；恢复时间为官方预计。",
+   "url": "https://status.hashicorp.com",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "HashiCorp",
+     "platform": "官方状态页",
+     "published": "",
+     "url": "https://status.hashicorp.com"
+    }
+   ]
+  }
+ ]
+}
