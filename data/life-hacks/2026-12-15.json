@@ -1,0 +1,28 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-15",
+ "status": "已检查 8 个 Reddit 版块（经 arctic-shift，官方 JSON/RSS 403）、HN、X；r/CleaningTips 返回 0 条、r/organization 仅 1 条，YouTube 未查",
+ "corrections": [],
+ "items": [
+  {
+   "title": "皮靴的「层压真皮跟」可能是空心人造跟贴皮面：网友称鞋匠无法翻修（官网描述与之不符）",
+   "summary": "r/BuyItForLife 楼主称 Thursday 女款 Duchess 切尔西靴穿不到一年鞋跟磨坏，发现是空心人造跟外贴皮面，而非层压皮跟。热评称这种跟鞋匠修不好，真层压皮跟换跟片约 20 美元；另有热评说同款女版配置常比男版少。Thursday 官网该款写的是 1.25 英寸层压皮跟，与楼主所见冲突；单个案例，网友经验。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1ykrb4w/another_down_vote_for_thursday_boots_quality/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/BuyItForLife",
+     "published": "2026-12-15",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1ykrb4w/another_down_vote_for_thursday_boots_quality/"
+    },
+    {
+     "author": "Thursday Boot Company",
+     "platform": "官网产品页",
+     "published": "",
+     "url": "https://thursdayboots.com/products/womens-duchess-chelsea-boot-dark-brown-suede"
+    }
+   ]
+  }
+ ]
+}
