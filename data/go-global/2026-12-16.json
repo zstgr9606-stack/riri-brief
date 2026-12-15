@@ -1,0 +1,50 @@
+{
+ "bot": "Go Global",
+ "date": "2026-12-16",
+ "status": "已检查 Reddit 9 个子版、X、Indie Hackers、Hacker News、Starter Story、Lenny's Newsletter；部分来源读取不全：r/SideProject 只读到 12-15 之后、r/AppBusiness 缺 12-09 至 12-10（arctic-shift 422 超时）。符合跨市场边界的 3 条。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "作者称 AI 头像工具给印度、巴西半价后「印度」订单从每周约 3 单涨到 20+，实为美英用户开 VPN 套价；改按 IP 判断后回落到每周约 6 单，次月营收约 +15%",
+   "summary": "市场：印度、巴西、印尼、菲律宾等 vs 美国。差异：区域定价约为美国 $29 的一半，但不少美国、英国用户用 VPN 切到孟买拿低价，用本国卡付款。做法：定价页查访客 IP，VPN/代理/机房 IP 显示原价；iCloud 私密转发仍按所在国；折扣订单的卡国家不符时人工复查。结果（作者自报，单个产品）：印度从每周 20+ 回到约 6 单，次月营收约 +15%，未给对照。帖子点名了一款 VPN 检测服务，有软广可能。",
+   "url": "https://www.reddit.com/r/EntrepreneurRideAlong/comments/1ylqrjf/added_half_price_for_india_and_brazil_most_of_the/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "u/MistyCore9898",
+     "platform": "Reddit r/EntrepreneurRideAlong",
+     "published": "2026-12-15",
+     "url": "https://www.reddit.com/r/EntrepreneurRideAlong/comments/1ylqrjf/added_half_price_for_india_and_brazil_most_of_the/"
+    }
+   ]
+  },
+  {
+   "title": "App 开发者称 2024 年本地化后营收 +81%，但约 80% 增量来自英语国家；今年再加 10 种语言，只有中日韩用户明显增长",
+   "summary": "市场：英语国家 vs 新增的 10 种语言市场。作者称 2024 年花约 $70 做本地化，当年营收增长 81%，其中约 80% 增量来自英语国家；10 月 App 内新增 10 种语言后，只有中文、日文、韩文用户明显增长，这三种也是他在 Threads 上发帖使用的语言。商店页早已多语言，最难的是翻译 App 内内容。未给 App 名称、绝对营收和分语言数字。",
+   "url": "https://x.com/Stafox/status/2132477884145041458",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "@Stafox",
+     "platform": "X",
+     "published": "2026-12-14",
+     "url": "https://x.com/Stafox/status/2132477884145041458"
+    }
+   ]
+  },
+  {
+   "title": "开发者称 ChoreDivider 在德国区搜「hausarbeit aufteilen」排第 2，但热门词「putzplan」几乎搜不到；2 周 29 次下载、17 次来自 Apple Ads",
+   "summary": "市场：德国 App Store。差异：当地最常用的搜索词是「putzplan」（清洁计划表），不是功能直译「hausarbeit aufteilen」（家务分工）。做法与结果（作者自报）：细分词排第 2，热门词基本不露出；2 周 29 次下载，其中 17 次来自 Apple Ads（广告花费未给）。作者打算先做细分词和评价，再冲热门词。样本很小。",
+   "url": "https://x.com/PeterEsser_/status/2131306241062326548",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "@PeterEsser_",
+     "platform": "X",
+     "published": "2026-12-11",
+     "url": "https://x.com/PeterEsser_/status/2131306241062326548"
+    }
+   ]
+  }
+ ]
+}
