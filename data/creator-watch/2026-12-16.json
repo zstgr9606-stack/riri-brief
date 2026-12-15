@@ -1,0 +1,70 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-16",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（木子、黄白，RSSHub ktachibana）、小红书（李厂长、木子）、GitHub（黄白、Marc Lou）、Zara Substack、Marc Lou 周报、Reddit、HN、Bluesky、Product Hunt @marclou（读到 1 条新发布）。读取失败：B站李厂长（RSSHub 全部实例不可用）；小红书黄白（访客读取返回空）；GitHub zarazhangrui（atom 为空）。读不到的不等于没有更新。李厂长 X/YouTube、木子 YouTube/B站、黄白 X/B站/GitHub、Marc Lou 周报/YouTube/Reddit/HN 无新增；木子 X 仅有游戏与回复类帖，未收录。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Zara Zhang：发布「How I made my personal website」个人网站全流程教程",
+   "summary": "12-15 在 YouTube 发布视频，展示她重新设计的个人网站 zarazhang.com，并详细讲解制作过程；同日在 X 发帖附教程链接与 YouTube 链接。视频内容仅据简介，未看完整视频。",
+   "url": "https://www.youtube.com/watch?v=4Jm0SXocybg",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "YouTube",
+     "published": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=4Jm0SXocybg"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-15",
+     "url": "https://x.com/zarazhangrui/status/2132711133861847322"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：MailCheap 在 Product Hunt 发布",
+   "summary": "Product Hunt 产品页介绍：邮件通讯工具，按实际发送量计费而非订阅者数，称 4,000 订阅者规模下比 beehiiv 便宜 83%、比 Mailchimp 便宜 75%，月费 $19 起；支持导入 beehiiv/Substack/Mailchimp，可经 MCP server 和 API 被 ChatGPT、Claude、Cursor、Codex 操作，AGPL-3.0 开源。页面未显示精确发布日期，约在 12-15。",
+   "url": "https://www.producthunt.com/products/mailcheap-3",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "Product Hunt",
+     "published": "2026-12-15",
+     "url": "https://www.producthunt.com/products/mailcheap-3"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：花 $550 买下 TrustMRR.co 域名",
+   "summary": "12-15 在 X 和 Bluesky 发帖称买下 TrustMRR.co，.com 月访问约 26.6 万，好奇 typo 域名有多少流量；他把 .co 重定向到 .com 并带 ?via=dotco 参数，用来判断这笔买入值不值。",
+   "url": "https://x.com/marclou/status/2132803109059748167",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-15",
+     "url": "https://x.com/marclou/status/2132803109059748167"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：WoW 刷怪站新增农怪路线、金币/小时计算等功能",
+   "summary": "12-15 在 X 发帖列出更新：刷怪路线、怪物头像、职业和等级难度估算、区域筛选与交互式路线、一键跳转 Wowhead 地图与掉落、个性化金币每小时计算、每小时更新拍卖行数据、更准确的掉率。",
+   "url": "https://x.com/marclou/status/2132768676541579472",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-15",
+     "url": "https://x.com/marclou/status/2132768676541579472"
+    }
+   ]
+  }
+ ]
+}
