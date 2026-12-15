@@ -1,0 +1,68 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-16",
+ "status": "已检查 8 个来源，均读到数据（微博、Reddit、Product Hunt 走备用接口）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "明尼苏达检方以二级谋杀罪起诉边境巡逻队员 Jesus Ochoa，指其在 1 月枪杀护士 Alex Pretti",
+   "summary": "亨内平县检察官 Mary Moriarty 12-15 提起诉讼，指控海关与边境保护局（CBP）探员 Ochoa 犯故意及非故意二级谋杀罪，并发出全国通缉令。据媒体转述的 23 页起诉书，Pretti 身中 10 枪，其中 8 枪由 Ochoa 开出，他是现场唯一未佩戴执法记录仪的探员；另一名开枪探员暂未被起诉。起诉书原文未读，Ochoa 尚未出庭答辩。",
+   "url": "https://kstp.com/kstp-news/top-news/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "KSTP",
+     "platform": "新闻网站",
+     "published": "2026-12-15",
+     "url": "https://kstp.com/kstp-news/top-news/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti/"
+    },
+    {
+     "author": "The Guardian",
+     "platform": "新闻网站",
+     "published": "2026-12-15",
+     "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
+    }
+   ]
+  },
+  {
+   "title": "转述：联合国乌克兰问题调查委员会报告称俄当局在占领区强推俄式教育构成「迫害」危害人类罪（未读到 OHCHR 原文）",
+   "summary": "据自由欧洲电台和《基辅邮报》报道，联合国乌克兰问题独立国际调查委员会 12-15 发布 29 页报告，基于对 161 人的访谈，认定俄当局强制推行俄罗斯学制、取消乌克兰语教学、扩大军事训练，构成危害人类罪中的迫害罪和「非人道待遇」战争罪，并称这是由克里姆林宫高层协调的国家政策；委员会称俄方未回应报告草稿。联合国原文未读。",
+   "url": "https://www.ohchr.org/en/press-releases/2026/12/un-commission-russian-authorities-committed-crime-against-humanity",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "RFE/RL",
+     "platform": "新闻网站",
+     "published": "2026-12-15",
+     "url": "https://www.rferl.org/a/un-report-russia-militarization-children-ukraine-war-crime/33920464.html"
+    },
+    {
+     "author": "Kyiv Post",
+     "platform": "新闻网站",
+     "published": "2026-12-15",
+     "url": "https://www.kyivpost.com/post/93038"
+    }
+   ]
+  },
+  {
+   "title": "FDA 批准首个多癌种血液筛查检测 Galleri，用于 50 岁及以上、未被怀疑患癌的成年人",
+   "summary": "FDA 12-15 公告批准 Grail 公司的处方血液检测 Galleri，通过分析血液中游离 DNA 的甲基化特征筛查多种癌症信号并提示可能来源部位；FDA 引用美国癌症协会数据称，2026 年美国约 58% 的癌症死亡来自没有指南推荐筛查手段的癌种。CNN 转述研究称该检测一年内检出约 35% 的癌症（研究原文未读），并引专家称尚无临床试验证明此类检测能挽救生命；官方定位为补充而非替代现有筛查。",
+   "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "U.S. FDA",
+     "platform": "官网",
+     "published": "2026-12-15",
+     "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+    },
+    {
+     "author": "CNN",
+     "platform": "新闻网站",
+     "published": "2026-12-15",
+     "url": "https://www.cnn.com/2026/12/15/health/fda-first-multicancer-detection-approval"
+    }
+   ]
+  }
+ ]
+}
