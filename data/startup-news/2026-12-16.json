@@ -1,0 +1,42 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-16",
+ "status": "已检查 X、Reddit（经 arctic-shift，官方接口 403）、Hacker News、Product Hunt（首页 403，feed 无票数）、YouTube、Indie Hackers；收录 2 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "博主整理 Stripe 基准数据：12 月中 48 个 ARR 10 万美元以上订阅业务分组里 39 个在收缩，中位数月增长 −0.89%（博主整理，Stripe 原始数据未读）",
+   "summary": "Mack Grenfell 按月保存 Stripe Billing 基准数据（约 18.2 万家订阅业务），12-15 更新称：ARR 10 万美元以上的 48 个分组，中位公司月收入增长从 9 月 +0.45% 降到 12 月中 −0.89%，为数据最低；收缩分组从 9 月 1 个增至 39 个；月客户流失率 11 月升至 7.62%，净收入流失率从 4.62% 升至 5.64%；ARR 500 万美元以上组从 +1.93% 降到 −0.09%；B2C −1.24%、B2B −0.57%。他称不知道 10 月为何突变，猜测与 AI 工具挤占预算、竞品增多有关，但无法证明。数据只覆盖 Stripe Billing 订阅，Stripe 会上修最近月份。",
+   "url": "https://mackgrenfell.com/writing/saas-growth-2026",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Mack Grenfell",
+     "platform": "个人网站",
+     "published": "2026-12-15",
+     "url": "https://mackgrenfell.com/writing/saas-growth-2026"
+    },
+    {
+     "author": "Mack Grenfell",
+     "platform": "X",
+     "published": "2026-12-15",
+     "url": "https://x.com/MackGrenfell/status/2132787444814680464"
+    }
+   ]
+  },
+  {
+   "title": "HN 热议：团队里人人都用 AI 做内部小工具，却几乎没人用同事做的",
+   "summary": "发帖人称常看同事演示用 vibe coding 做的内部自动化工具，团队约 10 个小工具但每人只用自己的。高赞回复认为：自己 20 分钟能做一个，学同事工具成本更高；把工具打磨到别人愿用需考虑界面、衔接和维护，工作量是自用版数倍；一位内部工具团队成员把工具分为只给自己、告诉少数人、给所有人三类。均为个人经验，无数据。",
+   "url": "https://news.ycombinator.com/item?id=50908326",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "Hacker News 用户",
+     "platform": "Hacker News",
+     "published": "2026-12-15",
+     "url": "https://news.ycombinator.com/item?id=50908326"
+    }
+   ]
+  }
+ ]
+}
