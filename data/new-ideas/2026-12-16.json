@@ -1,0 +1,176 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-16",
+ "status": "窗口 12-12 06:40 至 12-16 06:50（北京时间）：16 位思想者均已查主渠道、X、网络搜索和 YouTube 四项，X 账号 13/13；热议 5/5（Hacker News、X 搜索、LessWrong/Substack/Works in Progress/Construction Physics、Reddit、新研究）。受限项：Taleb 的 Medium 返回 403，已改用 Substack API；mattridley.co.uk 无法连接，已改用 Rational Optimist Society、X 和搜索；The Free Press 作者页 404、Works in Progress feed 404，已改用搜索和首页；YouTube 字幕和音频下载 429/403，Mastroianni 一期改读 EconTalk 官方转录，Rory Sutherland 12-15 播客未读到内容；econtalk.org 直连 403，改用网页抓取读到；X 搜索接口不支持点赞筛选，热帖主要来自各人时间线。热度数字为 12-16 06:45 左右（北京时间）采集。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Gurwinder Bhogal：好信息有三个特征——出乎意料、能压缩、能预测；AI 文本把世界推向“不意外”，而人们恰恰更喜欢这种文本",
+   "summary": "约 8,700 词长文，用博尔赫斯的“巴别图书馆”串起三层论证。信息即意外：按香农信息论，信息量等于消除了多少不确定性，但最大意外是乱码，对人有用的是“说得通的意外”。LLM 按统计上最可能的方式续写，又经后训练压低多样性，文字比人写的更可预测；他引用研究称 ChatGPT 发布后 88 万篇文本的文风更单一、40 万篇论文的风格与内容趋同，并说人们知道是 AI 写的就不喜欢、不知道时反而常打更高分。理解即压缩：“易压缩”（符合已有模板、读着顺）不等于“有压缩力”（用小解释覆盖大量现象），越容易压缩的解释越让人产生“懂了”的错觉。真即预测：好解释能做出事后无法圆回来的预测；他引用 Tetlock 跟踪 284 位专家 8.2 万次预测的研究，并说 LLM 同时擅长事前模糊和事后圆说。结论是读者要练“可被告知性”：读时先猜下一步、把主张展开推到起源和推论、改写成可检验的预测、留意让自己意外的东西。这是论说文；文中引用的研究数字为作者转引，未逐一核实。",
+   "url": "https://www.gurwinder.blog/p/the-most-enlightening-words-youll",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Gurwinder Bhogal",
+     "platform": "The Prism（Substack）",
+     "published": "2026-12-13",
+     "url": "https://www.gurwinder.blog/p/the-most-enlightening-words-youll"
+    },
+    {
+     "author": "Gurwinder Bhogal",
+     "platform": "X",
+     "published": "2026-12-13",
+     "url": "https://x.com/G_S_Bhogal/status/2132085245826740416"
+    },
+    {
+     "author": "Gurwinder Bhogal",
+     "platform": "UnHerd（节选版）",
+     "published": "",
+     "url": "https://unherd.com/2026/12/how-to-survive-ai-babel/"
+    }
+   ]
+  },
+  {
+   "title": "Taleb：想被未来的人读，就写“过去和现在的人都会读”的东西——林迪效应用在写作上",
+   "summary": "新书《The Lydian Stone》“Chronos：时间及其动态”部分的一章。常见误区是“想被未来读者读，就要写未来、写新潮”；他认为一本书若 30 年前就有人读、今天仍有人读，30 年后仍被读的概率更大。依据是他的经历：《随机漫步的傻瓜》当年被出版社一致否定，后来靠互联网口碑流传——他把这比作从黎曼积分换成勒贝格积分：读者不再按住在哪里聚合，而按兴趣聚合。一位意大利出版人告诉他，自家最畅销的《忧郁的热带》意大利文版卖出 25 万册，是近 50 年每年约 5,000 册累积出来的。另一条原则：写作要有庄重感，所以邮件和非书摘的社交帖只写一两句，也不读长于明信片的邮件。这是作者自述和创作原则，不是研究，更适合随笔、思想类写作。",
+   "url": "https://nntaleb.substack.com/p/how-i-write",
+   "label": "作者自述",
+   "sources": [
+    {
+     "author": "Nassim Nicholas Taleb",
+     "platform": "Substack",
+     "published": "2026-12-15",
+     "url": "https://nntaleb.substack.com/p/how-i-write"
+    },
+    {
+     "author": "Nassim Nicholas Taleb",
+     "platform": "X",
+     "published": "2026-12-15",
+     "url": "https://x.com/nntaleb/status/2132806562058326143"
+    }
+   ]
+  },
+  {
+   "title": "Scott Alexander：一个比喻如果正反两方都能拿来用，它在论证里就没起作用",
+   "summary": "Scott 拿三个常见比喻开刀。“精灵放不回瓶子”：其实可以许愿让它回去。“魔戒——唯一安全的做法是不碰它”：他认为弗罗多恰恰拿起了戒指，只是为了销毁它；真正的选项有三个（像波罗莫那样用它、像弗罗多那样拿起来去销毁、出于道德洁癖完全不碰），而把它套到核武器或 AI 上时，正反双方都能说自己才是弗罗多——“如果比喻能同时支持两边，这个比喻还有什么用？”“付丹麦金”：他举诺森布里亚国王埃拉拒绝付钱、最后被维京人以“血鹰”处死的故事，说这让他更同情那些选择付钱的中世纪领主。作者说明这是 Inkhaven 日更挑战的一篇，篇幅和严谨度都下降。",
+   "url": "https://www.astralcodexten.com/p/questionable-metaphors",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Scott Alexander",
+     "platform": "Astral Codex Ten",
+     "published": "2026-12-11",
+     "url": "https://www.astralcodexten.com/p/questionable-metaphors"
+    }
+   ]
+  },
+  {
+   "title": "Adam Mastroianni（EconTalk）：“劳动总量谬误”其实是“欲望有限谬误”；声称“这次不一样”的人要背上举证的债",
+   "summary": "他认为“机器会把工作清单越划越短”的担忧默认了人的欲望有限：每划掉一项，人们都会生出此前想象不到的新欲望，所以工作清单从未缩短。他承认 AI 替代是真实的（一位数学教授朋友说研究计划已被迫全改），也承认最强的反方是“我们从未把智能推到超过人类的地步”，但他对此打了很大折扣：“这次不一样”的说法人们听过太多次；人能想象从未发生的事，是因为未来不确定、必须先想象再判断可能与否，这也让人容易把生动的想象当成证据。他认为人类在科学里仍有位置：提出会被训练剪掉的离谱想法——1904 年训练出来的 GPT 会告诉你人类不可能飞。EconTalk 评论区有听众指出，嘉宾对“最强论证”只说“不太看重”，并没有正面反驳。",
+   "url": "https://www.econtalk.org/desire-ai-and-the-future-of-work-with-adam-mastroianni/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Russ Roberts、Adam Mastroianni",
+     "platform": "EconTalk（官方转录）",
+     "published": "2026-12-14",
+     "url": "https://www.econtalk.org/desire-ai-and-the-future-of-work-with-adam-mastroianni/"
+    },
+    {
+     "author": "Hoover Institution",
+     "platform": "YouTube",
+     "published": "2026-12-14",
+     "url": "https://www.youtube.com/watch?v=70lwz2BBhyM"
+    }
+   ]
+  },
+  {
+   "title": "Paul Graham：自己创造的工作，比别人设计的工作更可能用上你知道的一切",
+   "summary": "PG 写道：一位创始人说他爱做自己的创业，因为这是他第一次做到能把自己知道的所有东西连起来的工作；PG 认为这常常是真的。回复里有人认为创业失败的人不好再就业，PG 回复说经验上不成立，失败的 YC 创始人很好找工作，有公司（如 Rippling）专门招他们——这是他的自报观察。这是经验判断，没有数据；也有回复调侃，自己的事同样会用上你不懂的东西，比如凌晨两点算工资税。",
+   "url": "https://x.com/paulg/status/2132163851630317953",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Paul Graham",
+     "platform": "X",
+     "published": "2026-12-13",
+     "url": "https://x.com/paulg/status/2132163851630317953"
+    },
+    {
+     "author": "Paul Graham",
+     "platform": "X（回复）",
+     "published": "2026-12-13",
+     "url": "https://x.com/paulg/status/2132220309667475750"
+    }
+   ]
+  },
+  {
+   "title": "Paul Graham：新创业被无知者否定，几乎是成功的必要条件（不是充分条件）；“什么东西会被人否定？”可以当找点子的启发",
+   "summary": "PG 写道，他越来越相信新创业被不懂行的人否定不仅无害，而且是必需的，这已成为他有时用来想点子的启发：你能做出什么会被人否定的东西？3 分钟后他补充：为避免误读，说的是被否定（几乎）是成功的必要条件，不是充分条件。这条针对新创业点子，是经验判断，没有数据；被否定的点子大多数仍然是坏点子。帖子发布于本期窗口起点前约 10 分钟，之后热度上升，本期补收。",
+   "url": "https://x.com/paulg/status/2131516397906006161",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Paul Graham",
+     "platform": "X",
+     "published": "2026-12-11",
+     "url": "https://x.com/paulg/status/2131516397906006161"
+    },
+    {
+     "author": "Paul Graham",
+     "platform": "X（补充帖）",
+     "published": "2026-12-11",
+     "url": "https://x.com/paulg/status/2131517125642879060"
+    }
+   ]
+  },
+  {
+   "title": "Cal Newport：大平台被 AI 垃圾内容淹没，也许会逼出一个更好的“反叛互联网”",
+   "summary": "起因是 YouTuber Mrwhosetheboss 的视频《Why the Internet is Dying》一天内超过 600 万播放。Cal 概括“互联网正在死去”理论：注意力平台上 AI 生成内容越来越多、互相改写、评论也多是机器人，人类转向私信和群聊。他认为这些平台约十年前开始“劣化”，从连接和评论变成算法喂养，本来就容易被自动化垃圾利用；崩坏也许会催生更好的东西——小到不值得机器人关注的社群、订阅制平台、只对验证过的真人开放、内容标注不许拿去训练模型。博客评论区的反方：使用数据并没有下降，评论者称 YouTube Shorts 日播放从 2023 年 2 月的 500 亿涨到 2026 年 8 月的 2,000 亿，人们嘴上说要离线、行为上仍在刷（该数据未核实）。这是观点短文，“会出现更好的东西”是他的希望，不是预测。",
+   "url": "https://calnewport.com/the-internet-is-dying-maybe-thats-okay/",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Cal Newport",
+     "platform": "博客",
+     "published": "2026-12-14",
+     "url": "https://calnewport.com/the-internet-is-dying-maybe-thats-okay/"
+    },
+    {
+     "author": "Cal Newport",
+     "platform": "YouTube（配套播客）",
+     "published": "2026-12-14",
+     "url": "https://www.youtube.com/watch?v=uQ9bfWxvsQ8"
+    }
+   ]
+  },
+  {
+   "title": "Cedric Chin：生意里“最重要的一件事”取决于情境——需求被锁死时，胜负在降成本",
+   "summary": "Cedric 说他读过的商业传记里只有一个人几乎不考虑客户需求：铁路扭亏专家 Hunter Harrison。原因在行业结构：北美不再建新铁路，现有线路近乎垄断，离不开铁路的客户（如大宗液体运输，卡车成本约为铁路的三倍）使需求几乎固定，于是成功主要靠降成本，他发明的“精准调度铁路”由此扩散。传记里的例子：一位占营收约 17–18% 的化工客户要求降价 17%，被他顶回；两年后对方回头求运。Cedric 把它概括成可推广的模式：需求不会消失、又没有自然增长空间的行业，增长靠并购，利润主要来自降成本。依据是一本传记和一个行业，不适用于需求不确定的新生意；完整案例为会员内容，未读。",
+   "url": "https://commoncog.com/when-can-you-ignore-demand/",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Cedric Chin",
+     "platform": "Commoncog",
+     "published": "2026-12-15",
+     "url": "https://commoncog.com/when-can-you-ignore-demand/"
+    }
+   ]
+  },
+  {
+   "title": "Buck Shlegeris（LessWrong）：替代弹性是被严重低估的思考工具——“必要”“瓶颈”其实是“互补”的极端情况",
+   "summary": "替代弹性衡量两种投入在当前边际上有多可替代：一种投入相对另一种贵 1% 时，两者数量比例移动多少。大于 1 是替代品（涨价后在它上面的花费减少），小于 1 是互补品（如左鞋和右鞋，涨价后反而花更多），等于 1 是 Cobb-Douglas 情形（预算分配不随价格变）。他说学会这个概念后，到处看到人们对可替代性做隐含假设：例如“在 AI 公司内部工作效率更高，所以应该去内部”，只有当内外工作是替代关系时才成立；如果互补（外部压力决定公司是否采取安全措施），结论可能相反——他本人说对这个例子不太确定。他建议把“必要”“缺一不可”在脑中换成“互补”：多数时候意思是弹性小于 1，不一定是 0。初版定义有误，经评论者指出后作者已改正。",
+   "url": "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Buck Shlegeris",
+     "platform": "LessWrong",
+     "published": "2026-12-15",
+     "url": "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept"
+    }
+   ]
+  }
+ ]
+}
