@@ -1,0 +1,42 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-16",
+ "status": "已检查 Reddit 8 个版块（经 arctic-shift 镜像；r/CleaningTips、r/organization 返回 0 条）、HN、X；YouTube 未查",
+ "corrections": [],
+ "items": [
+  {
+   "title": "饼干吃出「空气清新剂味」：网友称香精脂溶，会被黄油、面包等含油食物吸附",
+   "summary": "r/Cooking 楼主称空气清新剂、柔顺剂等合成香精脂溶性强，常用香氛的家庭烤出的点心会带香精味而自己闻不出；热评有人说用浓柔顺剂味茶巾包的酸面包串味到只能扔掉。原理为楼主说法，未见专门研究核实。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1yllrxr/psa_synthetic_fragrances_are_fat_soluble/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/Cooking",
+     "published": "2026-12-16",
+     "url": "https://www.reddit.com/r/Cooking/comments/1yllrxr/psa_synthetic_fragrances_are_fat_soluble/"
+    }
+   ]
+  },
+  {
+   "title": "新 iPhone 默认可能只录 1080p 而非 4K（楼主称 Pro 也一样）",
+   "summary": "r/YouShouldKnow 楼主称新 iPhone 默认录 1080p，可在「设置 → 相机 → 录制视频」改 4K，或在相机里点「HD」临时切换；4K 更占存储。苹果官方页确认了设置路径，但未写出厂默认分辨率。",
+   "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yl45ga/ysk_your_new_iphone_records_video_in_1080p_by/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/YouShouldKnow",
+     "published": "2026-12-15",
+     "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yl45ga/ysk_your_new_iphone_records_video_in_1080p_by/"
+    },
+    {
+     "author": "Apple",
+     "platform": "Apple 支持",
+     "published": "",
+     "url": "https://support.apple.com/guide/iphone/change-video-recording-settings-iphc1827d32f/ios"
+    }
+   ]
+  }
+ ]
+}
