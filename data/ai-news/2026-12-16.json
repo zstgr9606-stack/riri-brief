@@ -1,0 +1,76 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-16",
+ "status": "6 个平台均已检查；部分信源读取失败：Reddit r/ClaudeAI、r/MachineLearning（arctic-shift 超时），Product Hunt 未解析票数",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Google 发布 Lyria 4 音乐模型：可基于自己的录音编曲，单独改段落、换乐器分轨或整首换曲风（官方自报）",
+   "summary": "Google DeepMind 12-15 发布 Lyria 4：生成前先列出带时间戳的歌曲结构（段落、BPM、配器、歌词），可上传鼓点、吉他 loop 等分轨或哼唱作起点，局部重写某段、替换分轨、整首换曲风，歌词可在英西法意葡日间翻译并保留原唱腔；48kHz，最长 5 分钟。即日在 Flow Music、Gemini API、AI Studio 上线，Gemini App 仅限部分 AI Ultra 订阅者预览。限制：Gemini API 目前只支持上传器乐；官方称密集混音里的细微改动、复杂拍号和部分语言歌词发音仍在改进。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Google DeepMind",
+     "platform": "Google 官方博客",
+     "published": "2026-12-15",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 报告：内部约 43,000 个智能体同时运行，约是员工数的 8 倍（官方自报）",
+   "summary": "Anthropic Institute 12-15 发文称，截至 2026 年 10 月，内部最常用的智能体平台同时运行约 43,000 个智能体，员工约 5,300 人，约四分之三的智能体以 10 个以上组队工作；3 月到 10 月，相当于一个人干一周以上的任务占智能体产出比例从 4% 升到约 70%。官方称在模拟早期药物研发的测试里，100 个智能体用约一半时间达到 10 个智能体的抗体设计质量。数据均为 Anthropic 内部统计，外部无法核对口径。",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic Institute",
+     "platform": "Anthropic 官网",
+     "published": "2026-12-15",
+     "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+     "author": "Anthropic",
+     "platform": "X",
+     "published": "2026-12-15",
+     "url": "https://x.com/AnthropicAI/status/2132907661876142081"
+    }
+   ]
+  },
+  {
+   "title": "Grok Bot 把 routine（定时任务）转成可复用脚本，官方称运行快一倍、复杂任务少用 30% token（官方自报）",
+   "summary": "Grok Bot 官方账号 12-15 发帖称，用 code mode 把 routines 转成可重复运行的脚本，routines 运行速度提升一倍，复杂任务少用 30% token。目前只有官方帖文，未见说明页或第三方测量，测试任务未公开。",
+   "url": "https://x.com/bot/status/2132945446033133958",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Grok Bot",
+     "platform": "X",
+     "published": "2026-12-15",
+     "url": "https://x.com/bot/status/2132945446033133958"
+    }
+   ]
+  },
+  {
+   "title": "补看：ChatGPT 合并 Chat 与 Work 标签，ChatGPT 和 Codex 改为共用一份用量额度（官方自报）",
+   "summary": "OpenAI 帮助中心 12-14 更新：取消 Chat 和 Work 分栏，复杂任务可自动从 Instant 切到更高推理档；ChatGPT 与 Codex 共用一份用量额度，Instant 文本对话达到上限后仍不限量，剩余额度和重置时间在 Settings → Usage 查看；Plus、Pro、Business 分批推送，Enterprise 先以测试版开放。官方未公布各档额度数值。12-15 起 Reddit 和 Hacker News 集中讨论撞限问题。",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI",
+     "platform": "OpenAI 帮助中心",
+     "published": "2026-12-14",
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "2026-12-15",
+     "url": "https://news.ycombinator.com/item?id=50906936"
+    }
+   ]
+  }
+ ]
+}
