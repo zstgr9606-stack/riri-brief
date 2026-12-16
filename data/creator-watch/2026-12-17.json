@@ -1,0 +1,70 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-17",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（李厂长、黄白）、GitHub（黄白、Marc Lou）、Zara Substack、Marc Lou 周报、Reddit、HN、Bluesky、Product Hunt @marclou（无比 MailCheap 更新的内容）。读取失败：小红书木子（访客读取返回空）；GitHub zarazhangrui（atom 为空）。读不到的不等于没有更新。李厂长、木子、Zara（仅一条图片提示词短帖未收录）无新作品；Marc Lou 的 X 其余为回复和个人运动帖，未收录。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "黄白：「没人喜欢，你就会消失…」（HappyWan 制作的小镇短片）",
+   "summary": "12-16 在 B站发布，小红书同日发布同题「HappyWan制作」没人喜欢，就会消失的小镇；据标题，作品用其 HappyWan 项目制作。仅据标题和简介，未看视频。",
+   "url": "https://www.bilibili.com/video/BV1xKmUzJEnU",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "B站",
+     "published": "2026-12-16",
+     "url": "https://www.bilibili.com/video/BV1xKmUzJEnU"
+    },
+    {
+     "author": "黄白",
+     "platform": "小红书",
+     "published": "2026-12-16",
+     "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86"
+    }
+   ]
+  },
+  {
+   "title": "黄白（小红书）：当完黑客松评委，我做了个3D修手机模拟器",
+   "summary": "12-13 在小红书发布视频，据标题：评审完黑客松后做了一个 3D 修手机模拟器。小红书访客读取拿不到单条链接，链接为本人主页；B站和 X 暂无同题。",
+   "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "小红书",
+     "published": "2026-12-13",
+     "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86"
+    }
+   ]
+  },
+  {
+   "title": "黄白（小红书）：不用 Opus，也能做出专业 MG 动效视频",
+   "summary": "12-10 在小红书发布视频，据标题：不使用 Opus 模型也能做出专业 MG 动效视频。链接为本人主页（单条链接读不到）。",
+   "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "小红书",
+     "published": "2026-12-10",
+     "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：$150K 黑客松收官，公布 7,898 人参与的结果数据",
+   "summary": "12-16 在 X 和 Bluesky 发帖：黑客松当天结束，7,898 名参赛者、131 个国家，总收入 $904,130，312 人赚到钱，118 人 $100+，42 人 $1,000+，11 人 $10,000+；并按类别列出获收入的作品（营销销售工具 53 个、照片视频产品 50 个、效率工具 46 个、开发者工具 28 个等），感谢赞助方 Higgsfield。数字为他自报。",
+   "url": "https://x.com/marclou/status/2133165997481976078",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-16",
+     "url": "https://x.com/marclou/status/2133165997481976078"
+    }
+   ]
+  }
+ ]
+}
