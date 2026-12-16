@@ -1,0 +1,95 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-17",
+ "status": "6 个平台均已检查；Product Hunt 已拉取 hunted.space 但未解析票数",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Google 发布实时语音模型 Gemini Live 1 和全双工 Gemini Live Duplex 1：能边听边看边说（官方自报）",
+   "summary": "Google 12-16 发布两款实时音视频对话模型：Gemini Live Duplex 1 是其首个全双工（对方说话时也能同时听和插话）模型，主要针对英语；Gemini Live 1 是生产级语音智能体模型，支持 70+ 语言、2000+ 音色。两者即日可在 Google AI Studio 试用并经 Live Interactions API 调用，Live 1 同时上线 Gemini App 手机端 Gemini Live；缓存输入 token 降价 95%。官方称 Duplex 1 在 Artificial Analysis 语音对话榜排第 1、Live 1 排第 3，暂无第三方独立复测。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Google DeepMind（Slav Petrov、Tara Sainath）",
+     "platform": "Google 官方博客",
+     "published": "2026-12-16",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+     "author": "Logan Kilpatrick",
+     "platform": "X",
+     "published": "2026-12-16",
+     "url": "https://x.com/OfficialLoganK/status/2133291819282886742"
+    }
+   ]
+  },
+  {
+   "title": "Meta 发布 Muse Video 2 / Muse Image 2：单段视频最长 30 秒带同步音效，API 每秒 0.08 美元（官方自报）",
+   "summary": "Meta 12-16 发布两款媒体模型：Muse Video 2 单段最长 30 秒、音频与画面同步，可续写片段、按时间点用自然语言改关键帧，并能把一句需求拆成多个场景拼成长片；Muse Image 2 提升写实度和单图编辑。即日在 Muse、Meta AI、Instagram、Edits、WhatsApp 和 Meta Model API 逐步上线，API 标价 Video 2 每秒 0.08 美元（输入和输出视频）、Image 2 每张 0.01 美元。官方展示片由受邀创作者结合其他工具完成，不等于单模型直出效果。",
+   "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Meta",
+     "platform": "Meta 新闻中心",
+     "published": "2026-12-16",
+     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+     "author": "Meta AI",
+     "platform": "Meta 研究博客",
+     "published": "2026-12-16",
+     "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+    }
+   ]
+  },
+  {
+   "title": "Codex 桌面版默认改为「Approve for me」：由另一个 AI 审查员代为批准操作（官方自报）",
+   "summary": "OpenAI 开发者账号 12-16 宣布，Codex 桌面版默认审批设置改为「Approve for me」；已自选设置或受企业管理员策略约束的不变。官方文档说明，此模式由独立的 AI 审查员（Auto-review）检查需要提权、联网或在允许范围外写文件的操作是否符合请求和策略，通过就继续，否决则换更安全的做法或暂停询问；用 ChatGPT 登录时审查不计入 Codex 用量。文档写明审查员可能出错，敏感任务仍应保留沙盒限制并检查结果；CLI 默认仍是人工审批。",
+   "url": "https://x.com/OpenAIDevs/status/2133268232807358505",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI Developers",
+     "platform": "X",
+     "published": "2026-12-16",
+     "url": "https://x.com/OpenAIDevs/status/2133268232807358505"
+    },
+    {
+     "author": "OpenAI",
+     "platform": "Codex 官方文档",
+     "published": "",
+     "url": "https://developers.openai.com/codex/concepts/sandboxing/auto-review"
+    }
+   ]
+  },
+  {
+   "title": "补看：Gemini Mac 版电脑操作对免费用户开放，并可连接苹果邮件、备忘录、提醒事项、日历、信息（官方自报）",
+   "summary": "Gemini 官方发布说明（2026.12.15）称，Mac 版 computer use（代为点击、输入、填表）向免费个人账号开放，在独立虚拟显示器里运行，限 18 岁以上、英语，地区为美国、印度、日本、韩国；同时可连接 Apple Mail、Notes、Reminders、Calendar、Messages，文件可在对话旁以标签页打开修改。首发已超过 24 小时，因 @GeminiApp 12-16 官方推文串热度高且相比 11 月的 Mac 版电脑操作首发有新增内容而补看。效果暂无第三方实测。",
+   "url": "https://gemini.google/release-notes/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Google Gemini",
+     "platform": "Gemini 发布说明",
+     "published": "2026-12-15",
+     "url": "https://gemini.google/release-notes/"
+    },
+    {
+     "author": "Google Gemini App",
+     "platform": "X",
+     "published": "2026-12-16",
+     "url": "https://x.com/GeminiApp/status/2133238511910396355"
+    }
+   ],
+   "new_since": "免费个人账号可用（美国、印度、日本、韩国，英语），新增连接 Apple Mail、Notes、Reminders、Calendar、Messages",
+   "prior": [
+    {
+     "title": "Gemini Mac 版上线电脑操作",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+    }
+   ]
+  }
+ ]
+}
