@@ -1,0 +1,42 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-17",
+ "status": "已检查 X、Reddit、Hacker News、Product Hunt、YouTube、Indie Hackers；Reddit 官方接口 403，已改用 arctic-shift 读取（r/SideProject 仅部分覆盖）；Product Hunt 首页 403、feed 无票数；共 2 条，其中 1 条为上期漏收补收",
+ "corrections": [],
+ "items": [
+  {
+   "title": "独立开发者自述：一次性买断 Mac 应用上线 7 周，2,100 下载、107 个付费用户、销售 2,122 美元，最大渠道是一位 YouTuber 的自发推荐",
+   "summary": "David Oti 称其 Mac 启动器 Beckon（Pro 一次性 24 美元、14 天试用）截至 12-14 下载 2,100、付费 107（下载→付费 5.1%）、销售 2,122 美元；前四周仅约 260 下载，自己发 X 只带来 13 下载、0 销售；11-18 DailyTekk 在 YouTube 介绍后次日 506 下载，YouTube 累计约 780 下载，Google 带来 416 下载、7 单；黑五降到 18 美元一周，日销从约 3.8 单升到 6.75 单，53% 订单为折扣价；107 单中 48 单在 App 内完成。数字均为作者自报；YouTube 推荐系对方自发，降价效果与推荐余波重叠、无法单独判断。原帖发布于 12-16 00:02（北京时间），为上期漏收补收。",
+   "url": "https://www.indiehackers.com/post/7-weeks-after-launching-my-mac-app-2-100-downloads-107-customers-and-2-1k-in-sales-CruK7vG8KOfNsY1X4Bb7",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "David Oti",
+     "platform": "Indie Hackers",
+     "published": "2026-12-15",
+     "url": "https://www.indiehackers.com/post/7-weeks-after-launching-my-mac-app-2-100-downloads-107-customers-and-2-1k-in-sales-CruK7vG8KOfNsY1X4Bb7"
+    }
+   ]
+  },
+  {
+   "title": "Redis 官方：攻击者用被盗 GitHub token 植入恶意 workflow，取走 26 个入门级数据库共 8.4 MB 备份；从 packages.redis.io 安装的需更换签名 key",
+   "summary": "Redis 称 12-13 攻击者进入其测试结果管理服务并读取存储的凭证，12-14 用被盗 GitHub token 在公开与内部仓库加入恶意 workflow，内部仓库泄露有限凭证，并取走第三方渠道购买的 26 个入门级数据库共 8.4 MB 备份；已在 208 个仓库停用 GitHub Actions，称暂未发现软件包或容器镜像被篡改，审查仍在进行，Terraform provider 2.21.0 核验待完成。12-16 18:00 UTC 更新：更换开源包签名 key（APT/RPM 分开，改用 AWS KMS），从 packages.redis.io 安装或更新的用户需删除旧 key 并配置新 key。以上为官方自报。",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Redis",
+     "platform": "官方博客",
+     "published": "2026-12-16",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+    },
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "2026-12-16",
+     "url": "https://news.ycombinator.com/item?id=50923985"
+    }
+   ]
+  }
+ ]
+}
