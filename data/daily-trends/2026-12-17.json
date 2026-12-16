@@ -1,0 +1,109 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-17",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据（Reddit、微博、Product Hunt 走备用接口）；产品、AI 工具和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "谷歌同意向 FTC 支付 10 亿美元和解儿童隐私指控，并允许美国中小学关闭搜索里的 AI 功能",
+   "summary": "据《卫报》，FTC 12-16 提交的诉状称谷歌为受监护的儿童账户默认开启搜索 AI 功能，违反《儿童在线隐私保护法》（COPPA）；FTC 公告标题称和解金额为创纪录的 10 亿美元。谷歌称未来几个月全球 K-12 学校管理员可选用不含 AI 概览、AI 模式和 Lens 的搜索版本，家长也可通过 Family Link 为孩子关闭。FTC 公告正文未读完，诉状细节依据《卫报》转述。",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Federal Trade Commission",
+     "platform": "ftc.gov",
+     "published": "2026-12-16",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    },
+    {
+     "author": "Johana Bhuiyan（The Guardian）",
+     "platform": "theguardian.com",
+     "published": "2026-12-16",
+     "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
+    }
+   ]
+  },
+  {
+   "title": "影子图书馆 Anna's Archive 发布声明：疑因执法行动被锁在服务器之外，「可能就此终结」",
+   "summary": "Anna's Archive 官网 12-16 声明称，疑似遭执法行动，团队已无法访问服务器和数据，捐款渠道也大多被锁；数据大部分已由志愿者和少数公司备份，将探索长期保存方案，捐款不退。「执法行动」为站方推测，未见执法机构公开声明。",
+   "url": "https://annas-archive.gl/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anna's Archive",
+     "platform": "annas-archive.gl",
+     "published": "2026-12-16",
+     "url": "https://annas-archive.gl/"
+    },
+    {
+     "author": "TorrentFreak",
+     "platform": "torrentfreak.com",
+     "published": "2026-12-16",
+     "url": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/"
+    }
+   ]
+  },
+  {
+   "title": "以军炮火击中叙利亚南部联合国观察员部队阵地，联合国官员称 4 名尼泊尔维和人员死亡",
+   "summary": "据 BBC，12-16 联合国脱离接触观察员部队（UNDOF）在黑门山一带的阵地遭以色列炮击，联合国秘书长称 12 名尼泊尔维和人员受伤，联合国官员随后称 4 人死亡。以色列政府向尼泊尔表示深切遗憾，以军称是无意误击；尼泊尔外交部称这是令人发指的袭击。死亡人数当天多次变化（部分早期报道为 2 人），仍可能更新。",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "David Gritten（BBC News）",
+     "platform": "bbc.co.uk",
+     "published": "2026-12-16",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+    },
+    {
+     "author": "AP",
+     "platform": "apnews.com",
+     "published": "2026-12-16",
+     "url": "https://apnews.com/article/iran-houthi-hormuz-saudi-december-16-2026-2b4e04d7bce759427ffc5a71d3d3d979"
+    }
+   ]
+  },
+  {
+   "title": "民航局回应充电宝乘机新规征求意见稿：施行日期未定，将设过渡期，现行政策不变",
+   "summary": "民航局相关负责人 12-16 称，征求意见稿拟要求境内购买的充电宝除 3C 认证外还须符合 2026-03-31 发布的《移动电源安全技术规范》新国标，每人最多带 2 个、机上全程关闭；施行日期尚未确定，将预留过渡期，正式规定生效前安检按现行规定执行。负责人称 2025 年上半年中国民航发生机上充电宝起火冒烟 15 起（官方自报）。",
+   "url": "https://news.bjd.com.cn/2026/12/16/12069916.shtml",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "北京日报客户端",
+     "platform": "news.bjd.com.cn",
+     "published": "2026-12-16",
+     "url": "https://news.bjd.com.cn/2026/12/16/12069916.shtml"
+    },
+    {
+     "author": "中国民用航空局",
+     "platform": "caac.gov.cn",
+     "published": "2026-12-11",
+     "url": "http://www.caac.gov.cn/PHONE/HDJL/YJZJ/202612/t20261211_232202.html"
+    }
+   ]
+  },
+  {
+   "title": "🔄 更新 王毅介绍中美元首迈阿密会晤：特朗普称美方对台政策不变，双方同意保持经贸磋商并在芯片领域合作",
+   "summary": "外交部 12-16 发布王毅谈习近平出席 G20 峰会，称这是中美元首年内第 4 次会晤，特朗普为习近平举行峰会期间唯一一场双边晚宴；据中方表述，特朗普称美方对台政策不变、不支持台湾地区领导人的想法和举动，双方同意保持经贸渠道磋商、扩大互利合作清单，包括在芯片领域开展合作。以上为中方单方表述，美方对应表述未核实。",
+   "url": "https://www.fmprc.gov.cn/zyxw/202612/t20261216_12081228.shtml",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "中华人民共和国外交部",
+     "platform": "fmprc.gov.cn",
+     "published": "2026-12-16",
+     "url": "https://www.fmprc.gov.cn/zyxw/202612/t20261216_12081228.shtml"
+    }
+   ],
+   "new_since": "相比 12-15 的 G20 开幕条目：中方首次公布中美元首双边会晤内容，包括美方对台表态和芯片合作共识（均为中方表述）。",
+   "prior": [
+    {
+     "title": "G20 迈阿密峰会开幕：普京视频讲话否认入侵（12-15）",
+     "url": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/"
+    }
+   ]
+  }
+ ]
+}
