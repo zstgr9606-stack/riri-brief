@@ -1,0 +1,108 @@
+{
+ "bot": "AI Tools",
+ "date": "2026-12-17",
+ "status": "已检查 Hacker News Show HN、GitHub、Product Hunt Atom；Product Hunt 网页、There's An AI For That、Futurepedia 返回 403，X 本期未检索，PH 候选取不到票数未收。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Grad 把产品里的大模型调用记录训练成只干一件事的小模型，可本地跑、自托管或用官方托管",
+   "summary": "Gradiated 团队发现生产环境里用的大模型不会从积累的调用记录里学习，自己读论文搭训练又很费劲，于是开源了 Grad：用 CLI 和现成配方把已有的调用记录训练成 1 亿到 270 亿参数的专用小模型（如路由、安全分类），数据和模型归自己，目前是 Beta。12 月 17 日查看时 Hacker News 229 分、28 条评论，GitHub 约 1.3k 星标、70 个 fork；「在窄任务上胜过大模型、便宜 100–1000 倍」为作者自报，暂无公开的使用或收入数据。",
+   "url": "https://github.com/gradiated/grad",
+   "label": "关注度 12/17 观察，效果作者自报，暂无成果数据",
+   "sources": [
+    {
+     "author": "Gradiated",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/gradiated/grad"
+    },
+    {
+     "author": "james_impliu",
+     "platform": "Hacker News",
+     "published": "2026-12-14",
+     "url": "https://news.ycombinator.com/item?id=50893397"
+    }
+   ]
+  },
+  {
+   "title": "AMDA 让没改过的 CUDA 程序直接跑在 AMD 显卡上：不装 ROCm，核心运行时约 12 MB",
+   "summary": "开发者 cleett 想绕开 AMD 动辄 10–25 GB 的 ROCm（AMD 官方 GPU 软件栈），用纯 Rust 从零写了 AMDA：通过 LD_LIBRARY_PATH 替换 libcuda、cuBLAS、NCCL 等库，让已编译的 CUDA 程序（如 llama.cpp）不重编译就在 AMD 显卡上运行，仅支持 Linux。12 月 17 日查看时 Hacker News 194 分、59 条评论，GitHub 174 星标；对比 ROCm 的性能数字为作者自测，暂无公开的使用或收入数据。",
+   "url": "https://github.com/cleett/amda",
+   "label": "关注度 12/17 观察，性能作者自报，暂无成果数据",
+   "sources": [
+    {
+     "author": "cleett",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/cleett/amda"
+    },
+    {
+     "author": "cleett",
+     "platform": "Hacker News",
+     "published": "2026-12-15",
+     "url": "https://news.ycombinator.com/item?id=50906026"
+    }
+   ]
+  },
+  {
+   "title": "TabRetake 把网页应用演示写成可重放的 JSON 步骤，界面改版后一条命令重录 GIF 和 9:16 竖版视频",
+   "summary": "开发者 gnawbit 每次应用更新都要花一下午重录演示，于是用 Playwright 加 ffmpeg 做了 TabRetake：改几行 JSON 或对 Claude Code、Codex 说一句话，它就在真实浏览器里重放操作，从同一条时间线导出横版、竖版 GIF/MP4 和封面，本地运行、开源免费，目前只支持网页应用。12 月 17 日查看时 Hacker News 56 分、2 条评论，GitHub 159 星标、7 个 fork；暂无公开的使用或收入数据。我的推断：给经常改版的产品做「演示素材自动化」是个小而实的方向。",
+   "url": "https://github.com/gnawbit/tabretake",
+   "label": "关注度 12/17 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "gnawbit",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/gnawbit/tabretake"
+    },
+    {
+     "author": "gnawbit",
+     "platform": "Hacker News",
+     "published": "2026-12-14",
+     "url": "https://news.ycombinator.com/item?id=50890206"
+    }
+   ]
+  },
+  {
+   "title": "Undertone 用手机和电脑的扬声器、麦克风传加密短消息：网页打开即用，关掉 Wi-Fi 和蓝牙也能收发，但一条要等一分钟以上",
+   "summary": "开发者 sparkyniner 想试设备间不靠网络怎么通信，做了开源网页应用 Undertone：两台设备打开页面、当面核对六位配对码后，用近超声波收发加密文字，附近设备还能转发而读不到内容；作者称户外最远约 20 米，嘈杂环境下配对和送达都可能超过一分钟。12 月 17 日查看时 Hacker News 119 分、28 条评论，GitHub 26 星标；暂无公开的使用或收入数据。",
+   "url": "https://sparkyniner.github.io/undertone/",
+   "label": "关注度 12/17 观察，距离作者自报，暂无成果数据",
+   "sources": [
+    {
+     "author": "sparkyniner",
+     "platform": "官网",
+     "published": "",
+     "url": "https://sparkyniner.github.io/undertone/"
+    },
+    {
+     "author": "sparkyniner",
+     "platform": "Hacker News",
+     "published": "2026-12-16",
+     "url": "https://news.ycombinator.com/item?id=50914988"
+    }
+   ]
+  },
+  {
+   "title": "Just Dashboard 给只有一台 Linux 服务器的人做的免费自托管面板：部署应用、Docker、数据库、证书、终端和备份都在一个私网登录后面",
+   "summary": "只管一台服务器的个人开发者不需要集群工具，Just Dashboard 把应用部署、容器和数据库、反向代理与 TLS 证书、浏览器终端、文件、Git 和备份放进一个只在私有网络登录的面板，要求 systemd 系统和约 3 GB 内存，AGPL-3.0 开源，作者称所有功能永久免费。12 月 17 日查看时 Hacker News 41 分、13 条评论，GitHub 165 星标；暂无公开的使用或收入数据。",
+   "url": "https://github.com/JustDashboard/Just-Dashboard",
+   "label": "关注度 12/17 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "Just Dashboard",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/JustDashboard/Just-Dashboard"
+    },
+    {
+     "author": "Wayy10",
+     "platform": "Hacker News",
+     "published": "2026-12-14",
+     "url": "https://news.ycombinator.com/item?id=50885345"
+    }
+   ]
+  }
+ ]
+}
