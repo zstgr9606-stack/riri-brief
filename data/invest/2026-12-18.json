@@ -1,0 +1,76 @@
+{
+ "bot": "Invest",
+ "date": "2026-12-18",
+ "status": "已检查 5 位创作者 13 个公开源，收录 4 条；脑总知识星球无公开正文（API 401），雪球直读与小红书未在公开抓取中读取",
+ "corrections": [],
+ "items": [
+  {
+   "title": "老雷：反驳「to C 很难赚钱」，称苹果、谷歌、Meta、亚马逊等万亿美元市值企业都是 to C",
+   "summary": "网友追问「to C（面向消费者）是不是只能掌握用户量和注意力，却很难赚到钱」，老雷在 X 回复：「蘋果、谷歌、Meta、Amazon 這幾個萬億市值的企業都是 to C 的喔」。属作者观点，承接前一日关于 Anthropic 缺少自有生态、to C 层面难以与科技巨头竞争的讨论。",
+   "url": "https://x.com/TheMarketMemo/status/2133446077198303372",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "老雷",
+     "platform": "X",
+     "published": "2026-12-17",
+     "url": "https://x.com/TheMarketMemo/status/2133446077198303372"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-17 老雷谈 Anthropic to C 竞争与科技巨头生态",
+     "url": "https://x.com/TheMarketMemo/status/2132990355457142903"
+    }
+   ]
+  },
+  {
+   "title": "硅谷居士：美国商务部长在参议院就英伟达芯片出口接受质询，很可能是「黄仁勋事件的终章」",
+   "summary": "硅谷居士在 X 写道：「12月17日上午，美国商务部长会在参议院就英伟达芯片出口事件接受公开质询。这很可能就是黄仁勋事件的终章了。毕竟，许多人都已经疲倦了。千里搭长棚，没有不散的筵席。」属作者个人判断，参议院质询进展与官方记录本期未另行核对。",
+   "url": "https://x.com/SVScholar/status/2133391704590094452",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "硅谷居士",
+     "platform": "X",
+     "published": "2026-12-17",
+     "url": "https://x.com/SVScholar/status/2133391704590094452"
+    }
+   ]
+  },
+  {
+   "title": "硅谷居士：称「大空头」迈克尔·伯里开始看多英伟达是好事（转述，未读到伯里原文）",
+   "summary": "硅谷居士在 X 引用财经账号 @wallstengine 帖文并评论：「大空头开始看多英伟达了！这是好事啊！」被引用帖文称，知名做空者迈克尔·伯里（Michael Burry）已平掉最后一批英伟达（NVDA）看跌期权并转为买入看涨期权，且称其主要目的是对冲 AI（人工智能）股可能出现的熊市大反弹，同时也越来越像一笔逆向价值交易。本期仅读到 @wallstengine 转述，未读到伯里本人原文；转述强调的对冲属性与「看多」口径略有差异。",
+   "url": "https://x.com/SVScholar/status/2133392532444979315",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "硅谷居士",
+     "platform": "X",
+     "published": "2026-12-17",
+     "url": "https://x.com/SVScholar/status/2133392532444979315"
+    },
+    {
+     "author": "Wall St Engine",
+     "platform": "X",
+     "published": "2026-12-16",
+     "url": "https://x.com/wallstengine/status/2133236721273991172"
+    }
+   ]
+  },
+  {
+   "title": "段永平：回应如何保持平常心——「旁观者清，当局者迷」，当你是当局者时很难理性（转述，经 learnduan 镜像读到）",
+   "summary": "雪球网友请教面对自身决策容易受家人或好朋友意见影响时该如何保持理性（平常心），段永平回复：「很正常吧。旁观者清，当局者迷？主要原因可能是当你是当局者的时候，你很难理性。」发布时间为 2026-12-17 11:26，经 learnduan.com 镜像读到，本期未直接访问雪球原帖。",
+   "url": "https://xueqiu.com/1247347556/421343370",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "段永平",
+     "platform": "雪球（learnduan 镜像）",
+     "published": "2026-12-17",
+     "url": "https://xueqiu.com/1247347556/421343370"
+    }
+   ]
+  }
+ ]
+}
