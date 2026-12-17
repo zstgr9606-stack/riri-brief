@@ -1,0 +1,76 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-18",
+ "status": "已检查 X、Reddit、Hacker News、Product Hunt、YouTube、Indie Hackers；Indie Hackers 首页及代理返回 403/401（已走搜索备用），Reddit 官方接口 403 改用 arctic-shift 读取，X、Reddit、PH、YouTube 及 IH 均无达标入选条目；共 4 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "两人语音代理创业公司自述：因「疑似违反 Gemini 条款」整个 GCP 项目半夜被封，靠 Azure 热备 72 分钟恢复核心通话",
+   "summary": "拉脱维亚两人团队 Canarics 称 12-14 01:57 收到谷歌云（GCP）邮件，因「疑似违反 AI/ML 服务条款第 17 条」，整个 GCP 项目被停，Cloud Run、Firestore、Firebase Auth、Secret Manager 全部返回 CONSUMER_SUSPENDED。因平时已有部分真实通话跑在 Azure 上，作者 07:00 醒来后于 08:12 切走运营商 webhook（72 分钟恢复），用容器跑 Firestore 模拟器每 60 秒快照到 Azure，从客户原 Excel 和 AI 编程助手历史日志找回导入脚本，并用邮箱 6 位验证码替代被锁的 Firebase Auth，当晚恢复网页与账单；12-17 发上 HN 两小时后谷歌人工恢复了项目，但未告知原因。停机经过、恢复耗时与解封过程均为作者自述，未见谷歌官方说明。",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Mikelis (Canarics)",
+     "platform": "官方博客",
+     "published": "2026-12-17",
+     "url": "https://canarics.com/blog/google-suspended-our-gcp-project"
+    },
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "2026-12-17",
+     "url": "https://news.ycombinator.com/item?id=50938539"
+    }
+   ]
+  },
+  {
+   "title": "Google 搜索对未登录用户第 4 页（第 30 条后）设登录墙；AccuRanker 称 12-17 已恢复抓取 31–100 位",
+   "summary": "AccuRanker 与 Search Engine Roundtable 称，12-16 约 00:25 UTC 起，Google 桌面端搜索对未登录用户打开第 4 页及以后弹出登录验证页，前 30 条与移动端不受影响；多家 SEO 排名工具前 30 位抓取正常，但 31–100 位一度停更。AccuRanker 12-17 更新称已临时修复，重新按原计划抓取 4–10 页（31–100 位），其 SERP（搜索引擎结果页）接口 AccuSERP 正按账号逐步恢复；Semrush 称 Organic Research 已在美英加澳等 15 个库恢复采集，Keyword.com 称仍在测试方案。Google 未发官方公告，各工具恢复情况均为工具方自报。",
+   "url": "https://www.accuranker.com/blog/google-sign-in-wall-page-4/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "AccuRanker",
+     "platform": "官方博客",
+     "published": "2026-12-17",
+     "url": "https://www.accuranker.com/blog/google-sign-in-wall-page-4/"
+    },
+    {
+     "author": "Barry Schwartz",
+     "platform": "Search Engine Roundtable",
+     "published": "2026-12-16",
+     "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+    }
+   ]
+  },
+  {
+   "title": "HN 热议：同事直接丢来几页 Claude 输出让别人核查，引发团队「精力不对称」反感与协作规范讨论",
+   "summary": "HN 一则题为「我不想看你的 Claude 输出」的帖子获 1,791 分、795 条评论，发帖人抱怨同事只写一两句提示词就丢来大段 Claude 文本并要求别人核查是否有待办事项。高赞评论将其概括为「精力不对称」（asymmetry of effort），并讨论团队边界做法：有人称同事把 AI 代理直接接到 Slack 替本人回消息导致协作降温；有团队约定给人看的文档由人写清、AI 生成的长文本只发给对方的 AI 读；也有公司要求 Slack AI 代理亮明身份，或明确禁止原样复制粘贴 AI 回复。内容属社区网友经验与观点，无跨公司量化统计。",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "pupppet",
+     "platform": "Hacker News",
+     "published": "2026-12-16",
+     "url": "https://news.ycombinator.com/item?id=50927814"
+    }
+   ]
+  },
+  {
+   "title": "Ask HN 热帖：公司收账单的普通 Gmail（订了 Gemini/Google One）突然被封，连带 OAuth 登录与昂贵订阅全部锁死",
+   "summary": "一位创业者在 Ask HN 发帖称，创业初期沿用至今、专门接收公司全部订阅和账单的普通 Gmail（已开通 Gemini / Google One）突然被 Google 停用；因短信验证陷入死循环无法申诉，联系 Google One 客服及向 BBB 投诉均只收到模板回复。因该账号的 Google OAuth（一键授权登录）绑定了多家第三方服务，作者称目前既收不到账单也无法登录取消多笔高额续费。全为发帖人自述，未见 Google 回应及后续解封结果。",
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "natezwe",
+     "platform": "Hacker News",
+     "published": "2026-12-17",
+     "url": "https://news.ycombinator.com/item?id=50936177"
+    }
+   ]
+  }
+ ]
+}
