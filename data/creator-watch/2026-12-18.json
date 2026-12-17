@@ -1,0 +1,104 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-18",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（李厂长、黄白、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、Reddit、HN、Bluesky、Product Hunt @marclou（最新仍为 12 月的 MailCheap，无新发布）。本日列出的信源均读取成功。Zara GitHub 个人 atom 为空，已改读其仓库列表和 follow-builders 提交记录，只有机器人定时提交。李厂长无新作品；木子在 X 只有两条回复；黄白 B站 12-17 上传的「不用 Opus，也能做出专业 MG 动效视频」与 12-17 期已收录的小红书同题作品相同，不重复收录。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "木子不写代码：重新定义人类工作方式？OpenAI Skydive 真实体验！",
+   "summary": "12-17 在 YouTube 发布视频，实际体验 OpenAI Skydive。据视频简介的时间戳，内容依次为：Skydive 介绍；工作场景（实时画图）；学习场景（英文访谈）；娱乐场景（语音打炉石）；使用感受；问题与展望。仅据标题和简介，未看视频。",
+   "url": "https://www.youtube.com/watch?v=lQpc-SWvo74",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "木子不写代码",
+     "platform": "YouTube",
+     "published": "2026-12-17",
+     "url": "https://www.youtube.com/watch?v=lQpc-SWvo74"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang：发布 Pomelo，用参考发现重新设计各类作品并表达个人品味",
+   "summary": "12-18 凌晨在 X 发帖「Introducing Pomelo: REDESIGN EVERYTHING」，称 Pomelo 通过参考发现（reference discovery）帮助用户做出独特的外观、表达自己的品味；同线程附演示视频，并给出免费试用链接，称免费版足够做出至少一个好网站，托管和域名也免费。同日在 YouTube 发布「How to use Pomelo to redesign everything (and find your taste)」，简介称可重新设计个人网站、落地页、演示文稿、海报等。视频内容仅据简介，未看视频。",
+   "url": "https://www.youtube.com/watch?v=sYoo0f3iHNU",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "YouTube",
+     "published": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=sYoo0f3iHNU"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-18",
+     "url": "https://x.com/zarazhangrui/status/2133657545223160154"
+    }
+   ]
+  },
+  {
+   "title": "黄白（GitHub）：公开「可灵 4.5 动漫教程」仓库，含剪映分章工程与制作记录",
+   "summary": "12-17 将仓库 huangbai-AI/kling-45-anime-tutorial 设为公开。仓库说明为「黄白 · 可灵 4.5 动漫教程｜剪映分章工程、配画、配音与制作记录」。提供剪映工程包（3:4 竖屏、60 帧，主时间线分五章：开场与自我介绍、定风格、选模型、参考图、结尾，含 26 段配画、19 段口播和 60 条字幕）、制作包和约 100 秒的审片视频，并附原始脚本、分镜提示词、配音调整记录等制作过程资料。",
+   "url": "https://github.com/huangbai-AI/kling-45-anime-tutorial",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-17",
+     "url": "https://github.com/huangbai-AI/kling-45-anime-tutorial"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou：周报「I grew MailCheap to $5K MRR in 2 months」",
+   "summary": "12-17 发布 Just Ship It 周报，讲他的日常作息、MailCheap 如何做到 $5K MRR，以及 $100K 黑客松 30 天产生 $904,130 收入。对比称 beehiiv 用 15 个月从 0 到 $5K MRR、融资 $2.6M、团队 3 人，而 MailCheap 用 2 个月、自力更生、只有他和 AI agents；副标题称其 100% vibe coded、单人开发，比 beehiiv 便宜 83%。黑客松数据与 12-17 期已收录的收官帖相同。数字为他自报。",
+   "url": "https://marclou.com/p/i-grew-mailcheap-to-5k-mrr-in-2-months",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "marclou.com 周报",
+     "published": "2026-12-17",
+     "url": "https://marclou.com/p/i-grew-mailcheap-to-5k-mrr-in-2-months"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：MailCheap 的 Claude 插件获批",
+   "summary": "12-17 在 X 和 Bluesky 发帖：MailCheap 的 Claude 插件已获批准，现在可以完全不用打开 MailCheap 网站就运营整个 newsletter。",
+   "url": "https://x.com/marclou/status/2133551290043273644",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-17",
+     "url": "https://x.com/marclou/status/2133551290043273644"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-17",
+     "url": "https://bsky.app/profile/marclou.bsky.social/post/3n4ukp7svlj2h"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：50 个创业项目中 6 个收入 $100,000 以上，44 个没有",
+   "summary": "12-17 在 X 和 Bluesky 发帖并附图：「Of my 50 startups 🟢 6 made $100,000+ and 🔴 44 didn't.」数字为他自报。",
+   "url": "https://x.com/marclou/status/2133529396518789317",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-17",
+     "url": "https://x.com/marclou/status/2133529396518789317"
+    }
+   ]
+  }
+ ]
+}
