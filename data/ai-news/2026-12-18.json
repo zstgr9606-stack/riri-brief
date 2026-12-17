@@ -1,0 +1,102 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-18",
+ "status": "6 个平台均已检查（Reddit 改走 arctic-shift 且 r/ChatGPT 超时；Product Hunt 改走 hunted.space 与官方 Atom，已跳过滞后的 productlist.info）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Claude 桌面版上线「Quick Write」公测：任意应用内按快捷键语音输入与代写（官方自报）",
+   "summary": "Anthropic 于 12 月 17 日在 Claude 桌面端（19.28495.0 及以上，支持 macOS 14+、Windows 与 Linux X11）推出 Quick Write 公测，覆盖 Free、Pro、Max、Ultra 套餐。按住右侧 Command/Ctrl 可在任意光标处口述并自动润色上屏，组合键可就地起草或改写。处于 Beta 阶段，Linux 不支持 Wayland，开启需授权辅助功能与麦克风权限，多语种识别率尚缺独立实测。来源/原话已核实，结论与功能表现仅官方自报。",
+   "url": "https://claude.com/changelog/dictate-with-quick-write",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "Claude 更新日志",
+     "published": "2026-12-17",
+     "url": "https://claude.com/changelog/dictate-with-quick-write"
+    },
+    {
+     "author": "Anthropic",
+     "platform": "Claude 帮助中心",
+     "published": "2026-12-17",
+     "url": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop"
+    }
+   ]
+  },
+  {
+   "title": "Mistral 联合 NVIDIA 发布 Mistral 5 Nano 与 Flash 预览版：开放权重，API 最低每百万输入 $0.105（官方自报）",
+   "summary": "Mistral 于 12 月 17 日发布与 NVIDIA 合作预训练的开放权重预览模型 Mistral 5 Nano（95B 总参/7B 激活，单张 Hopper GPU 可跑）与 Flash（422B 总参/24B 激活），采用混合专家架构（MoE），权重已上架 Hugging Face。API 预览价 Flash 为输入 $0.21/输出 $0.60 每百万 token，Nano 为 $0.105/$0.30；官方称 Flash 在 Artificial Analysis 指数获 40.4 分。现为预览版，采用修改版 MIT 协议（对大型模型托管商和大公司商用设限），跑分与胜率均为官方自报，独立复现尚少。",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Mistral AI",
+     "platform": "官方博客",
+     "published": "2026-12-17",
+     "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-17",
+     "url": "https://news.ycombinator.com/item?id=50940325"
+    }
+   ]
+  },
+  {
+   "title": "OpenCode v2.6.0 发布：放弃 Electron，全面转向基于 Rust/Rune 的原生桌面与 Web 架构（官方自报）",
+   "summary": "开源 AI 编程工具 OpenCode 于 12 月 17 日发布 v2.6.0，移除 Electron（基于 Chromium 的跨平台桌面框架），改用 Rust 与 Rune 重写桌面与网页端，支持从 v2.5.1 自动迁移。官方称最高提速 100 倍、Windows 任务管理器下低至 40 MB CPU 与 90 MB GPU 占用、安装包缩小 40%，并加入免构建纯 JS 界面插件（实验性）与默认两层子 Agent 嵌套。性能数据出自官方更新日志，未公布具体测试硬件与负载场景。",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenCode",
+     "platform": "官方更新日志",
+     "published": "2026-12-17",
+     "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-17",
+     "url": "https://news.ycombinator.com/item?id=50936753"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 开放「Claude Conjectures」生物学候选发现目录，提供最高 1 亿美元研究资助（官方自报）",
+   "summary": "Anthropic 于 12 月 17 日公布，过去两个月其生物团队用数千个 Claude 智能体检索公开基因组与蛋白质结构数据，产出数万条候选线索，现将人工筛选后的数百条整理为开放目录，并设最高 1 亿美元资助计划供外部科研人员申请实验验证。官方称其内部实验室已对其中 4 项取得初步支持证据，但同时明确目录内容仅为未经湿实验（生物实验室实际实验验证）证实的「猜想」，尚待外部独立复现与同行评议。",
+   "url": "https://www.anthropic.com/conjectures",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "官方发布",
+     "published": "2026-12-17",
+     "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+     "author": "Anthropic",
+     "platform": "YouTube",
+     "published": "2026-12-17",
+     "url": "https://www.youtube.com/watch?v=1tyywaRhWck"
+    }
+   ]
+  },
+  {
+   "title": "HN 热议：多名用户称 Claude Opus 5.5 询问本地硬件或科研问题时触发安全降级（网友经验）",
+   "summary": "12 月 17 日一篇 Tell HN 帖子称，作者向 Claude Opus 5.5 询问使用两张华为 Atlas 300i 显卡部署本地推理环境及 Linux 驱动，即触发「Frontier AI」安全护栏并被降级至旧模型；热评中另有多名付费用户自述在癌症免疫基础研究或历史渗透测试记忆下遇到类似拦截。上述情况均为网友单方面自述，未见完整复现记录，截至采数时 Anthropic 尚未公开回应。",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "busssard",
+     "platform": "Hacker News",
+     "published": "2026-12-17",
+     "url": "https://news.ycombinator.com/item?id=50933107"
+    }
+   ]
+  }
+ ]
+}
