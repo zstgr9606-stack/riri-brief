@@ -1,0 +1,102 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-18",
+ "status": "已检查 X、Reddit、GitHub、HN、Product Hunt、知乎、微信、微博 8 个来源，均读到数据（Reddit、知乎、Product Hunt 走备用接口，微信微小榜为 12-17 昨日快照）；产品、AI 工具、创业和市场类条目已让给其他栏目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "欧盟依据《数字服务法》（DSA）对 TikTok 开出 19.1 亿欧元罚单，要求整改「成瘾性设计」，TikTok 称将上诉",
+   "summary": "欧盟委员会 12-17 宣布依据《数字服务法》（DSA）对 TikTok 罚款 19.1 亿欧元（第 34 条 3.17 亿、第 35 条 15.9 亿），指其无限滚动、自动播放、短视频与高度个性化推荐等「成瘾性设计」危害未成年人及弱势群体身心健康，并要求其整改功能、限制未成年人夜间使用；据 Euronews，TikTok 称强烈反对并将在欧盟法院上诉。欧盟委员会官网只读到新闻稿摘要，条款拆分金额与 TikTok 回应依据 Euronews 转述。",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "European Commission",
+     "platform": "digital-strategy.ec.europa.eu",
+     "published": "2026-12-17",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+    },
+    {
+     "author": "Jonathan Benton（Euronews）",
+     "platform": "euronews.com",
+     "published": "2026-12-17",
+     "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+    }
+   ]
+  },
+  {
+   "title": "美国国会两院推翻特朗普对爱泼斯坦档案透明法案的否决，法案正式生效",
+   "summary": "据美联社与 CBS News，12-17 美国众议院以 415:5、参议院随后以 98:1 投票推翻总统特朗普前一日的否决，使要求司法部公开剩余爱泼斯坦（Jeffrey Epstein）调查档案的法案正式成为法律；两院均超过推翻总统否决所需的三分之二多数。这是特朗普第二任期内首次被国会推翻否决。",
+   "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Associated Press",
+     "platform": "apnews.com",
+     "published": "2026-12-17",
+     "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
+    },
+    {
+     "author": "Joe Walsh / Melissa Quinn / Kaia Hubbard（CBS News）",
+     "platform": "cbsnews.com",
+     "published": "2026-12-17",
+     "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+    }
+   ]
+  },
+  {
+   "title": "加拿大《合法访问法案》（Bill C-22）获御准成为法律，隐私组织批其扩大政府监控权",
+   "summary": "加拿大公共安全部 12-16 宣布，Bill C-22（《合法访问法案》，Lawful Access Act）已获御准（Royal Assent）成为法律；该法修订刑法与情报法，允许警方和加拿大安全情报局（CSIS）向服务商发出「服务确认要求」，并在获司法授权后调取姓名、电话、地址、邮箱等订户信息。数字权利组织 OpenMedia 批评众院否决了参院多项隐私保护修正案，赋予政府要求服务商记录用户活动及发出保密命令的宽泛权力（OpenMedia 批评稿发布于 12-09 众院通过时，未核实最终御准文本是否另有微调）。",
+   "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/lawful-access-legislation-to-keep-canadians-safe-receives-royal-assent.html",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Public Safety Canada",
+     "platform": "canada.ca",
+     "published": "2026-12-16",
+     "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/lawful-access-legislation-to-keep-canadians-safe-receives-royal-assent.html"
+    },
+    {
+     "author": "OpenMedia",
+     "platform": "openmedia.org",
+     "published": "2026-12-09",
+     "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+    }
+   ]
+  },
+  {
+   "title": "英国首相伯纳姆公布 10 年宪制改革方案：拟在 2030 年前废除上议院、改设选举产生的参议院",
+   "summary": "据《卫报》，英国首相安迪·伯纳姆（Andy Burnham）12-17 在其 10 年施政方案中承诺，2030 年前以选举产生的「各民族与地区参议院」（Senate of the Nations and Regions）取代非民选的上议院（House of Lords），席位拟由下届大选投票产生。白金汉宫罕见表态称正与大臣讨论实操问题及如何保留上院立法审查优势，上院议长福赛斯则警告此举可能导致美式僵局。",
+   "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Pippa Crerar（The Guardian）",
+     "platform": "theguardian.com",
+     "published": "2026-12-17",
+     "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan"
+    },
+    {
+     "author": "BBC News",
+     "platform": "bbc.com",
+     "published": "2026-12-17",
+     "url": "https://www.bbc.com/news/articles/cw33gg677lxno"
+    }
+   ]
+  },
+  {
+   "title": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办",
+   "summary": "国务院食安办 12-17 公告，针对媒体反映的哈尔滨屠宰销售濒死猪肉问题实施挂牌督办，责成黑龙江省彻查违法违规行为、依法严惩并严肃追责问责；农业农村部与市场监管总局已组成工作组赴当地督促指导。此前哈尔滨市政府已通报成立联合调查组、控制相关责任人并查封涉事现场。",
+   "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261217_6490404.htm",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "国务院食安办（农业农村部官网转载）",
+     "platform": "moa.gov.cn",
+     "published": "2026-12-17",
+     "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261217_6490404.htm"
+    }
+   ]
+  }
+ ]
+}
