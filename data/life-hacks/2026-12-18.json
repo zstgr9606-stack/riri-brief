@@ -1,0 +1,48 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-18",
+ "status": "已检查 Reddit 8 个版块（经 arctic-shift 镜像；r/organization、r/YouShouldKnow 近 24 小时 0 条）、HN、X 与 YouTube 搜索",
+ "corrections": [],
+ "items": [
+  {
+   "title": "廉价超声波加湿器越洗越臭是结构问题：EPA 指出其最易把矿物质和细菌喷进空气，热评转向蒸发式或可拆洗不锈钢水箱",
+   "summary": "r/BuyItForLife 讨论指出，塑料超声波加湿器即便频繁用白醋清洗仍易残留霉味，热评多推荐无雾蒸发式（自然蒸发、不易过度加湿导致窗户结露发霉，但硬水地区滤芯损耗快）或可拆洗不锈钢水箱/沸腾蒸汽式。美国环保署（EPA）官方指南明确区分：超声波与叶轮式最易将水箱中的矿物质和微生物喷散进室内空气，需用蒸馏水、每天倒空擦干并每 3 天清洁；蒸发式与蒸汽式通常很少或不会将矿物质和微生物喷进空气。具体品牌耐用年限为网友经验，无第三方长期实测。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1ymvcrf/humidifier_its_that_time_of_year_again_folks/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/BuyItForLife",
+     "published": "2026-12-17",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1ymvcrf/humidifier_its_that_time_of_year_again_folks/"
+    },
+    {
+     "author": "US EPA",
+     "platform": "官方指南",
+     "published": "2022-06-01",
+     "url": "https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers"
+    }
+   ]
+  },
+  {
+   "title": "「烘焙必须用无盐黄油」引发 190 条争论：支持派称换成有盐黄油更好吃，反对派指出收汁易过咸、盐量因品牌而异",
+   "summary": "r/Cooking 楼主建议做菜和烘焙直接改用有盐黄油且不减食谱盐量，引发 190 条正反争论。支持派认为不必常备两种黄油、抹面包和点心风味更足；反对派指出若换有盐黄油才觉得好吃多半是平时调味偏淡，收汁浓缩酱料时盐分会浓缩变咸，且部分曲奇食谱会被搞得过咸、控钠人群也难以掌握盐量。King Arthur Baking 测试厨房说明：盐有防腐和掩味作用，有盐黄油货架停留时间往往更长；若用有盐黄油替代，多数品牌每半杯（约 113 克）含约 1/4 茶匙盐，可据此扣减食谱用盐。不同品牌含盐量仍有差异，建议查看包装营养表。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1yn47qe/my_simple_but_deadlyeffective_cookingbaking_hack/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/Cooking",
+     "published": "2026-12-17",
+     "url": "https://www.reddit.com/r/Cooking/comments/1yn47qe/my_simple_but_deadlyeffective_cookingbaking_hack/"
+    },
+    {
+     "author": "King Arthur Baking",
+     "platform": "官方博客",
+     "published": "2016-08-18",
+     "url": "https://www.kingarthurbaking.com/blog/2016/08/18/butter-baking"
+    }
+   ]
+  }
+ ]
+}
