@@ -1,0 +1,76 @@
+{
+ "bot": "Immigration",
+ "date": "2026-12-19",
+ "status": "已检查澳、美、葡、新、加、日等国官方移民/签证渠道及 Reddit（官方接口与 RSS 受限，改用 Arctic-Shift，r/IWantOut 限流）；美国 2027 年 1 月签证公告截至 2026-12-19 尚未发布，日本驻华使馆与外务省过去 7 天无对中国大陆签证新政。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "澳大利亚技术移民打分制大改已立法：2027-07-01 生效，配偶学历加分不再要求职业评估",
+   "summary": "澳大利亚于 2026-12-15 登记《2026 年移民修正案（打分制改革）条例》（F2026L01742），适用于 189（独立技术）、190（州担保）和 491（偏远地区临时）三类技术移民签证。新制自 2027-07-01 起适用于当日及之后递交的签证申请（2027-04-02 起可在 SkillSelect 更新或提交新 EOI；已获邀者须在获邀后 60 天内且不晚于 2027-06-30 递交方可适用旧制）。调整重点包括按具体年龄而非宽年龄段计分、强化高学历与英语及工作技能等级权重、住房建筑优先技工可获与博士同等加分、配偶凭学历加分不再要求职业评估（主张高阶英语加分仍须提供英语成绩）、取消澳洲工程/ICT/会计职业年加分。各项具体分值与邀请门槛尚待 2027 年上半年细则公布。来源：已核实；结论/数字：已核实。",
+   "url": "https://www.homeaffairs.gov.au/news-subsite/Pages/2026-Dec/new-skilled-visa-points-test-what-you-need-to-know.aspx",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Australian Department of Home Affairs",
+     "platform": "homeaffairs.gov.au",
+     "published": "2026-12-15",
+     "url": "https://www.homeaffairs.gov.au/news-subsite/Pages/2026-Dec/new-skilled-visa-points-test-what-you-need-to-know.aspx"
+    },
+    {
+     "author": "Federal Register of Legislation (Australia)",
+     "platform": "legislation.gov.au",
+     "published": "2026-12-15",
+     "url": "https://www.legislation.gov.au/F2026L01742/asmade"
+    }
+   ]
+  },
+  {
+   "title": "美国 USCIS 更新入籍表 N-400：新增过去 5 年社交媒体账号申报，2027-01-19 强制启用",
+   "summary": "美国公民及移民服务局（USCIS）于 2026-12-17 发布 01/30/26 版 Form N-400（入籍申请表），要求填报过去 5 年在 Facebook、X、Instagram 等平台使用过的社交媒体用户名或账号及新增背景核查信息。自 2027-01-19 起，USCIS 仅接受该新版表格（当日及之后电子提交或邮戳寄出的旧版将被拒收）。USCIS 称仅可查看公开可见内容，且不会仅因未填社媒账号就直接拒签或退件，但缺漏可能导致延迟或进一步核查；公告同时明确 N-400 为首个改版表格，后续计划扩展至其他 USCIS 表格（时间表尚未公布）。来源：已核实；结论/数字：已核实。",
+   "url": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "U.S. Citizenship and Immigration Services (USCIS)",
+     "platform": "uscis.gov",
+     "published": "2026-12-17",
+     "url": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information"
+    }
+   ]
+  },
+  {
+   "title": "葡萄牙发布《国家融合计划》（43 项措施）：AIMA 将设企业、投资者与高技能人才专属通道",
+   "summary": "葡萄牙部长会议于 2026-12-16 批准、政府于 2026-12-18 发布包含 43 项措施的《国家融合计划》（Plano Nacional de Integração）。第 3 项措施提出在 AIMA（葡萄牙融合、移民与庇护局）内设立单一专属窗口「AIMA Economia e Talento」及专门后台团队，面向企业、外国投资者和高技能专业人士提供居留手续办理与资质认证支持；计划亦包括来源国移民联络官、移动服务点及自愿返乡机制。目前文件未公布该专属通道的上线时间、承诺审批时长或新的资金/收入门槛。来源：已核实；结论/数字：已核实。",
+   "url": "https://portugal.gov.pt/gc25/comunicacao/documentos/plano-nacional-de-integracao",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Presidência do Conselho de Ministros (Portugal)",
+     "platform": "portugal.gov.pt",
+     "published": "2026-12-18",
+     "url": "https://portugal.gov.pt/gc25/comunicacao/documentos/plano-nacional-de-integracao"
+    },
+    {
+     "author": "Conselho de Ministros (Portugal)",
+     "platform": "portugal.gov.pt",
+     "published": "2026-12-16",
+     "url": "https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-16-de-dezembro-de-2026"
+    }
+   ]
+  },
+  {
+   "title": "新西兰：2027-01-01 起上调中国大陆等 29 国/地区签证申请中心（VAC）服务费",
+   "summary": "新西兰移民局（INZ）于 2026-12-15 公告，自 2027-01-01 起上调中国大陆、中国香港、日本、新加坡、澳大利亚、英国、美国等 29 个国家/地区的签证申请中心（VAC，由 VFS Global 运营）服务费。公告未列出各地区具体新费率及涨幅，要求申请人在递交前通过 INZ 费用查询工具或 VFS Global 官网确认适用金额。来源：已核实；结论/数字：已核实。",
+   "url": "https://www.immigration.govt.nz/about-us/news-centre/vac-service-fee-increases-in-january-2027/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Immigration New Zealand",
+     "platform": "immigration.govt.nz",
+     "published": "2026-12-15",
+     "url": "https://www.immigration.govt.nz/about-us/news-centre/vac-service-fee-increases-in-january-2027/"
+    }
+   ]
+  }
+ ]
+}
