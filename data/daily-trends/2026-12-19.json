@@ -1,0 +1,96 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-19",
+ "status": "已检查 8 个来源，7 个正常（微信微小榜快照已更新至 2026-12-18）；Reddit 读取失败（官方 JSON 403、RSS 429、arctic-shift 返回空或 429）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "公民实验室披露安卓版微信「零点击」漏洞链，微信安全团队称已全量修复",
+   "summary": "多伦多大学公民实验室（Citizen Lab）12-17 发布报告，披露以色列商业间谍软件商 Candiru 曾针对安卓版微信开发「零点击」远程代码执行（RCE）漏洞链，串联服务端 2 个漏洞与安卓端 4 个漏洞，受害者仅需打开微信即可被触发，且管理后台呈现大语言模型辅助编写痕迹。报告评估所发现的服务器更可能用于开发测试或演示（日志显示曾向以色列、芬兰、中国和也门号码测试）。微信安全团队 12-18 回应，10 月初收到报告后已快速完成全量修复，用户无需操作。",
+   "url": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Bill Marczak, John Scott-Railton, Samantha Caplan（The Citizen Lab）",
+     "platform": "citizenlab.ca",
+     "published": "2026-12-17",
+     "url": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/"
+    },
+    {
+     "author": "微信安全团队（凤凰网/腾讯新闻）",
+     "platform": "news.qq.com",
+     "published": "2026-12-18",
+     "url": "https://news.qq.com/rain/a/20261218A0APY200"
+    }
+   ]
+  },
+  {
+   "title": "日本北海道以东海域发生 7.2 级地震，日本气象厅发布「后发地震注意信息」",
+   "summary": "日本气象厅（JMA）公告，当地时间 12-18 21:54 北海道东方近海发生 7.2 级地震（速报值，深约 40 公里；USGS 测定为 7.1 级），北海道别海町观测到最大震度 5 强，预计仅有轻微海面变动、无海啸受灾风险。气象厅于 12-19 00:15 正式发布「北海道·三陆冲后发地震注意信息」，提醒未来一周内防范更大规模地震。",
+   "url": "https://www.jma.go.jp/jma/press/2612/19b/202612190045.html",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "日本气象厅（JMA）",
+     "platform": "jma.go.jp",
+     "published": "2026-12-19",
+     "url": "https://www.jma.go.jp/jma/press/2612/19b/202612190045.html"
+    },
+    {
+     "author": "日本气象厅（JMA）",
+     "platform": "jma.go.jp",
+     "published": "2026-12-19",
+     "url": "https://www.jma.go.jp/jma/press/2612/19a/202612190000.html"
+    }
+   ]
+  },
+  {
+   "title": "德国联邦议院通过法案：要求互联网服务商强制保存用户 IP 地址三个月（据 tagesschau 报道，议会原页未读）",
+   "summary": "据德国公共广播联盟（tagesschau）12-18 报道，德国联邦议院在联盟党与社民党赞成、绿党/左翼党/另类选择党（AfD）反对下，通过无须个案理由即可要求互联网服务商（ISP）保存用户 IP 地址 3 个月的法案，旨在协助侦办网络犯罪，暂告终结德国持续 20 年的数据留存争议。德国联邦议院官网原页（bundestag.de）抓取返回 400 未读到。",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "tagesschau",
+     "platform": "tagesschau.de",
+     "published": "2026-12-18",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html"
+    }
+   ]
+  },
+  {
+   "title": "英国税务海关总署（HMRC）遭监管机构训诫：未修补旧漏洞致约 850 万人数据外泄且至今未通知",
+   "summary": "英国信息专员办公室（ICO）12-18 对英国税务海关总署（HMRC）发出正式训诫，指其漏洞管理与监控失职违反《英国通用数据保护条例》（UK GDPR）第 5(1)(f) 与 32(1) 条，导致约 850 万人个人数据遭网络攻击外泄。据 The Record 援引训诫书报道，HMRC 2023 年 3 月已获知 Oracle WebLogic 2017 年旧漏洞（CVE-2017-10271）却因计划迁移机房而未修补，年底被窃取姓名与住址且至今未通知受害者；HMRC 回应称全面接受认定，未发现账户被访问或资金损失。",
+   "url": "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Information Commissioner's Office（ICO）",
+     "platform": "ico.org.uk",
+     "published": "2026-12-18",
+     "url": "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/"
+    },
+    {
+     "author": "Alexander Martin（The Record）",
+     "platform": "therecord.media",
+     "published": "2026-12-18",
+     "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+    }
+   ]
+  },
+  {
+   "title": "路易吉·曼吉奥内因枪杀联合健康 CEO 案在联邦法院被判 35 年零 5 个月监禁",
+   "summary": "据《卫报》12-18 报道，曼哈顿联邦地区法院法官玛格丽特·加内特就 2024 年 12 月联合健康保险（UnitedHealthcare）CEO 布莱恩·汤普森遇刺案宣判，此前已就跟踪致死指控认罪的路易吉·曼吉奥内（Luigi Mangione）获刑 35 年零 5 个月。检方曾求处终身监禁，辩方请求不超过 25 年；他仍将面临纽约州层面的陪审团审判。",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Victoria Bekiempis（The Guardian）",
+     "platform": "theguardian.com",
+     "published": "2026-12-18",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+    }
+   ]
+  }
+ ]
+}
