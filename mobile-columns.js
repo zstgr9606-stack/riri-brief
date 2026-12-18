@@ -279,7 +279,7 @@
   const payload = document.getElementById('payload');
   if (!feed || !filters || !date || !payload) return;
 
-  const order = ['ai-news', 'creator-watch', 'startup-news', 'invest', 'daily-trends', 'life-hacks',
+  const order = ['ai-news', 'creator-watch', 'startup-news', 'invest', 'daily-trends', 'life-hacks', 'voices',
     'ai-tools', 'new-ideas', 'go-global', 'immigration'];
   const rank = slug => slug === 'all' ? -1 : (order.includes(slug) ? order.indexOf(slug) : order.length);
   const { issues, bots } = JSON.parse(payload.textContent);
@@ -1077,6 +1077,10 @@
       const issue = latest(slug, date.value);
       const schedule = scheduleOn(slug, date.value);
       const isWeekly = weekly.has(slug) || Boolean(schedule);
+      if (slug === 'voices' && !issue && date.value < '2026-12-18' && all) {
+        col.remove();
+        continue;
+      }
       if (overview && isWeekly && issue && issue.date < date.value) {
         const archive = document.createElement('a');
         archive.href = '?date=' + encodeURIComponent(issue.date) + '&col=' + encodeURIComponent(slug);
@@ -1116,7 +1120,8 @@
       }
       foldStatus(col, issue?.status);
       foldCorrections(col);
-      if (!issue && !all) col.querySelector('.state-missing').textContent = '待更新';
+      if (!issue && !all) col.querySelector('.state-missing').textContent =
+        slug === 'voices' && date.value < '2026-12-18' ? 'Voices 于 2026-12-18 开栏' : '待更新';
       const limit = all && !overview ? (order.slice(0, 2).includes(slug) ? 3 : 1) : articles.length;
       articles.forEach((item, index) => {
         if (index < limit) {
