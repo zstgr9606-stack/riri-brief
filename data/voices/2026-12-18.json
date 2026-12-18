@@ -1,7 +1,7 @@
 {
  "bot": "Voices",
  "date": "2026-12-18",
- "status": "采集窗口 2026-12-17 07:00 至 2026-12-18 07:00（北京时间）。已核查 9 位追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、Dwarkesh / Lex Fridman 播客源、BG2 / No Priors / All-In / YC / a16z / Lenny's / Moonshots 公开更新及中文原创专访检索，所有已查来源读取正常。原窗口内共收录 3 条，07:00 后补充 1 条，共 4 条；黄仁勋、Demis Hassabis、Satya Nadella、扎克伯格、Andrej Karpathy 及 Peter Thiel、Brian Chesky、张一鸣、梁文锋在窗口内无新增可核实重要一手发言（近期流传的 Dario Amodei 60 Minutes、Demis Hassabis MIT 对谈与 Satya Nadella 企业 AI 文章均早于本窗口，不重复收录）。",
+ "status": "采集窗口 2026-12-17 07:00 至 2026-12-18 07:00（北京时间）。已核查 9 位追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、Dwarkesh / Lex Fridman 播客源、BG2 / No Priors / All-In / YC / a16z / Lenny's / Moonshots 公开更新及中文原创专访检索，所有已查来源读取正常。原窗口内共收录 3 条，07:00 后补充 1 条，长访谈回看 3 条，共 7 条；黄仁勋、Demis Hassabis、Satya Nadella、扎克伯格、Andrej Karpathy 及 Peter Thiel、Brian Chesky、张一鸣、梁文锋在窗口内无新增可核实重要一手发言。",
  "corrections": [],
  "items": [
   {
@@ -93,6 +93,66 @@
      "platform": "X",
      "published": "2026-12-18",
      "url": "https://x.com/elonmusk/status/2133751013802668205"
+    }
+   ]
+  },
+  {
+   "title": "长访谈回看｜Dario 会拿公司决策去问 Claude，最后谁拍板？",
+   "summary": "12 月 13 日上线的 CBS《60 Minutes》加长版里，Anthropic CEO Dario Amodei 说，做公司决策时，他会问 Claude 自己做得对不对。Claude 通常会列出利弊，让他看见自己因偏见漏掉的事。主持人追问，如果有一天 Claude 判断得更准呢？他回答，“At the end of the day, your choices are your own.”（归根结底，选择权在你自己手里。）即使一方的理由更充分，他也希望 Claude 把两边的理由都讲清楚。原片 1:03:39。",
+   "url": "https://www.youtube.com/watch?v=drOg1MMECHI&t=3819s",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Dario Amodei / 60 Minutes",
+     "platform": "YouTube",
+     "published": "2026-12-13",
+     "url": "https://www.youtube.com/watch?v=drOg1MMECHI&t=3819s"
+    },
+    {
+     "author": "CBS News",
+     "platform": "访谈节选",
+     "published": "2026-12-12",
+     "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/"
+    }
+   ]
+  },
+  {
+   "title": "长访谈回看｜哈萨比斯当年做游戏用了 15 人、花了一年半，今天一个设计师能做到哪一步？",
+   "summary": "12 月 3 日在 MIT，校长 Sally Kornbluth 问 AI 时代的学生该怎么准备。Demis Hassabis 回忆，自己当年和团队做《主题公园》用了 15 个人、花了一年半。今天，一个不太会编程的设计师也有机会独自把游戏想法做出来，先试试好不好玩。他说，“Again, it comes back to having taste.”（说到底，还是要有品位。）这里说的是他对创作门槛的判断。原片 12 月 8 日上线，学生问答从 36:25 看起。",
+   "url": "https://www.youtube.com/watch?v=G7MF3xXwti8&t=2185s",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Demis Hassabis / MIT McGovern Institute",
+     "platform": "YouTube",
+     "published": "2026-12-08",
+     "url": "https://www.youtube.com/watch?v=G7MF3xXwti8&t=2185s"
+    },
+    {
+     "author": "MIT News",
+     "platform": "活动报道",
+     "published": "2026-12-07",
+     "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+    }
+   ]
+  },
+  {
+   "title": "长访谈回看｜纳德拉谈企业怎么选 AI，换个便宜模型，活儿还能干得一样好吗？",
+   "summary": "11 月 19 日上线的《纽约时报》DealBook 访谈中，Satya Nadella 用 Copilot 举例，系统可以根据任务选择不同模型。12 月 6 日，他在个人长文《The Two Frontiers of Intelligence》里写道，企业部署的每套 AI 系统都应该交付能具体验证的实际成果。他举了联合利华处理贸易索赔的例子。团队先用前沿模型建立测试基准，再用实际索赔数据调优开放权重模型。据他介绍，新模型在同一套测试上表现相近，成本只需原来的一小部分。原片 07:19，案例见长文。",
+   "url": "https://www.youtube.com/watch?v=MsZmV9wzEZ8&t=439s",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Satya Nadella / New York Times Events",
+     "platform": "YouTube",
+     "published": "2026-11-19",
+     "url": "https://www.youtube.com/watch?v=MsZmV9wzEZ8&t=439s"
+    },
+    {
+     "author": "Satya Nadella 本人长文",
+     "platform": "sn scratchpad",
+     "published": "2026-12-06",
+     "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence/"
     }
    ]
   }
