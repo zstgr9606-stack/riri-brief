@@ -1,0 +1,96 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-19",
+ "status": "已检查 X、Reddit、Hacker News、Product Hunt、Indie Hackers、YouTube 共 6 个平台；Reddit 接口 403/404 且备用通道近 24 小时无达标热帖，Product Hunt 与 YouTube 无符合经营角度及门槛的新条目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "独立开发者自述：Windows 桌面端 1.24 万播放换来 0 注册，改走免费 Microsoft Store 签名消除系统拦截",
+   "summary": "独立开发者 volodymyr_clipengine 在 Indie Hackers 复盘其播客 Windows 桌面端漏斗（作者自报）：28 天 YouTube 播放 12,400 次、一周官网访客 37 人、安装包下载 4 次、注册 0 人。其用干净 Windows 电脑以陌生访客身份自测安装，连续遇到浏览器提示、未知发布者和 Windows SmartScreen 警告；改走免费 Microsoft Store 由微软代签名后当晚过审、实现零警告安装，并针对占访客约 70% 的非 Windows 用户补充留邮箱与发链接入口。作者说明尚未验证注册转化是否提升，需一周后复盘。",
+   "url": "https://www.indiehackers.com/post/12-400-views-37-visitors-4-downloads-0-sign-ups-then-i-installed-my-own-app-like-a-stranger-XhSIHoxmY6Stx7C7ZADo",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "volodymyr_clipengine",
+     "platform": "Indie Hackers",
+     "published": "2026-12-17",
+     "url": "https://www.indiehackers.com/post/12-400-views-37-visitors-4-downloads-0-sign-ups-then-i-installed-my-own-app-like-a-stranger-XhSIHoxmY6Stx7C7ZADo"
+    }
+   ]
+  },
+  {
+   "title": "独立开发者 SEO 复盘：模板化页面致 Google 4 天曝光跌约 96%，301 砍掉 52 页后六周仍仅 15 次非品牌曝光",
+   "summary": "在线剪贴板工具 Clipcroft 作者 Víctor 在 Indie Hackers 自述，其 74 个（后 82 个）指南与对比页虽全为手写约 1,200 字且重合度低于 25%，仍在 8 月 16–21 日（Google 8 月垃圾内容更新期间）日曝光从 47–50 跌至 5，前 8 个指南页日均曝光降约 96%，而 Bing 无下跌。11 月 6 日其按 Bing 无曝光、AI 回答无引用、Google 无流量且有同主题主页面标准，用 301 重定向合并砍掉 52 页、保留 30 页；六周后 Google 仅识别 14 个重定向，11 月 25 日至 12 月 15 日非品牌搜索仅 15 次曝光、0 点击、平均排名 72。作者表示无法证明跌量必然由 8 月更新引起，也尚难判断删页是否奏效。",
+   "url": "https://www.indiehackers.com/post/google-stopped-showing-my-site-in-4-days-i-cut-52-seo-pages-qRQ2YMbfUIcLbgvkpZ1i",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Víctor (Clipcroft)",
+     "platform": "Indie Hackers",
+     "published": "2026-12-17",
+     "url": "https://www.indiehackers.com/post/google-stopped-showing-my-site-in-4-days-i-cut-52-seo-pages-qRQ2YMbfUIcLbgvkpZ1i"
+    }
+   ]
+  },
+  {
+   "title": "Deel 官方上线 EOR 解雇争议保障服务，单人最高赔付 7.5 万美元，就首发文案致歉",
+   "summary": "跨国用工平台 Deel 在官方博客宣布面向 EOR（名义雇主）客户推出 Deel Termination Service：客户仍支付法定通知期与离职补偿，按年付费后由 Deel 处理离职争议谈判与诉讼辩护，并承担超法定标准的和解金与律师费，单名员工总上限 7.5 万美元。因首发帖配庆祝表情在 X 与 LinkedIn 引发反感，Deel 在 12 月 18 日博客承认最初发布文案未能体现解雇严肃性，但服务继续保留。官方博客未披露具体年费率；X 讨论者称按受保员工年薪 5% 计费且不含大规模裁员，该费率未在官方页面核实。",
+   "url": "https://www.deel.com/blog/deel-termination-service/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Deel Team",
+     "platform": "Deel 官方博客",
+     "published": "2026-12-18",
+     "url": "https://www.deel.com/blog/deel-termination-service/"
+    },
+    {
+     "author": "@itsreallyvivek",
+     "platform": "X",
+     "published": "2026-12-18",
+     "url": "https://x.com/itsreallyvivek/status/2133913984344768988"
+    }
+   ]
+  },
+  {
+   "title": "libjpeg-turbo 维护者宣布功能冻结至 2028 年：AI 漏洞报告增 10 倍，半年倒贴 300 小时无薪工时",
+   "summary": "开源 JPEG 编解码库 libjpeg-turbo 维护者在 GitHub 发帖自述，AI 工具使漏洞报告量至少增加 10 倍（多为现实极难触发的琐碎问题且核查耗时），迫使其关闭公开 PR 与安全通告入口；同时原本资助上游开发的企业改用 AI 自行维护下游分支，目前通用基金捐款折算仅够约 25 小时/月，维护者近 6 个月已倒贴 300 小时无薪工时。项目宣布功能冻结至少至 2028 年，今后付费定制开发将把后续维护成本计入报价。上述工时与增幅为维护者个人核算，无外部审计。",
+   "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "libjpeg-turbo Admin",
+     "platform": "GitHub Discussions",
+     "published": "2026-12-17",
+     "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
+    },
+    {
+     "author": "Hacker News 讨论",
+     "platform": "Hacker News",
+     "published": "2026-12-18",
+     "url": "https://news.ycombinator.com/item?id=50951802"
+    }
+   ]
+  },
+  {
+   "title": "客户曝光托管商 Contabo 入侵 33 天后二次通知高风险，对象存储密钥静默失效致 35 天备份中断",
+   "summary": "Contabo 一名客户发文自述，主机商在 11 月 13–14 日遭未授权访问后，曾于 11 月 20 日称未收到邮件即无受影响迹象、11 月 26 日称取证完成，却在 33 天后的 12 月 17 日再发邮件称发现额外入侵路径，其两台服务器属高风险组且无法排除被访问可能。作者同时查出其 Contabo 对象存储密钥自 11 月 14 日起即返回失效报错，致应用连续 35 晚备份失败。以上时间线与邮件内容均来自客户单方披露，未在 Contabo 公开站点读到对应事故通告核实。",
+   "url": "https://chalmovsky.com/posts/contabo",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "chalmovsky.com",
+     "platform": "个人博客",
+     "published": "2026-12-18",
+     "url": "https://chalmovsky.com/posts/contabo"
+    },
+    {
+     "author": "Hacker News 讨论",
+     "platform": "Hacker News",
+     "published": "2026-12-18",
+     "url": "https://news.ycombinator.com/item?id=50951711"
+    }
+   ]
+  }
+ ]
+}
