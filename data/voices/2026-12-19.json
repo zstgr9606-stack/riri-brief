@@ -1,0 +1,86 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-19",
+ "status": "采集窗口 2026-12-18 07:00 至 2026-12-19 07:00（北京时间）。已核查 9 位追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、Dwarkesh / Lex Fridman 播客源、BG2 / No Priors / All-In / YC / a16z / Lenny's / Moonshots / Joe Rogan 公开更新及中文原创专访检索，所有已查来源读取正常。本期共收录 3 条；Sam Altman、Dario Amodei、黄仁勋、Andrej Karpathy、扎克伯格及 Peter Thiel、Brian Chesky、张一鸣、梁文锋在窗口内无新增可核实重要一手发言（已剔除旧闻重传与往期已收录内容）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Satya Nadella：推进 AI 前沿必须同步升级安全，微软将核心产品后量子密码迁移提前至 2027 年底",
+   "summary": "核心判断：随着前沿 AI 发现密码学数学弱点的能力提升，安全基础设施升级不能滞后于模型迭代，微软将核心产品与服务向后量子密码（PQC）迁移的目标时间大幅提前至 2027 年底。原话：“As we advance the AI frontier, we must advance safety and security with equal urgency. That’s why we’re accelerating our transition to post-quantum cryptography for our critical products and services by the end of 2027 and helping our customers do the same.”（“在推进 AI 前沿的同时，我们必须以同等紧迫感推进安全与防护。因此，我们正将关键产品与服务向后量子密码迁移的目标加速至 2027 年底，并帮助客户同步完成转型。”）上下文与事实/预测区分：该帖发布于北京时间 2026-12-19 01:03，附微软 Azure CTO 兼副首席信息安全官 Mark Russinovich 同日发布的官方安全博客。事实部分：微软宣布将关键产品与服务迁移至后量子及混合密码的目标由 2026 年 6 月设定的 2029 年提前至 2027 年底；官方博客指出，最初推动 PQC 的因素是量子计算，但前沿 AI 实验室近期发现 AI 可在现有经典密码学的数学基础上找到新攻击路径，促使微软进一步加速；微软同日加入 Linux 基金会旗下的后量子密码联盟（PQCA），并已与 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、OpenAI、Oracle 共同签署加速 PQC 落地的行业联合声明。计划与限定条件：完整路线图将于 2027 年 1 月下旬更新，面向客户的资产盘点与迁移工具计划于 2027 年初在 Microsoft Security Exposure Management 与 Microsoft Perception 中推出，2027 年底完成迁移目前仍属企业目标。判断变化对照：相较微软 2026 年 6 月公开的 2029 年目标，此次将关键系统时间表再压缩约两年。",
+   "url": "https://x.com/satyanadella/status/2133971370824650921",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Satya Nadella",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/satyanadella/status/2133971370824650921"
+    },
+    {
+     "author": "Mark Russinovich (Microsoft Security Blog)",
+     "platform": "官方博客",
+     "published": "2026-12-18",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+    }
+   ]
+  },
+  {
+   "title": "Demis Hassabis 发布 Gemini Helium 主打高并发子智能体效率，马斯克称赞其「模型产线令人印象深刻」",
+   "summary": "核心判断：Google DeepMind 将新模型 Gemini Helium 的核心定位押在“高速 + 高 Token 效率”，瞄准高并发负载与并行子智能体等规模化落地场景；竞争对手马斯克在第一时间公开肯定 DeepMind 的模型迭代产线。原话：Hassabis 称 “Best-in-class intelligence, super fast & token efficient: it’s great for high-volume workloads, parallel subagents, coding & everyday tasks.”（“一流智能、极速且高 Token 效率：非常适合高并发负载、并行子智能体、编程与日常任务。”），并在转发第三方评测时简评 “It's a good model...” （“这是个不错的模型……”）；马斯克在原帖下回复 “Very impressive model production line!”（“非常令人印象深刻的模型产线！”）。上下文与事实/预测区分：Hassabis 于北京时间 2026-12-19 00:45 转发 Google DeepMind 官方发布帖并亲自推介，约两分钟后（00:47）马斯克直接留言点赞，Hassabis 以火箭与合十表情回应；02:49，Hassabis 再次引用第三方评测机构 Artificial Analysis 的数据。事实部分：Gemini Helium 已于美东 12 月 18 日起在 Gemini App、Antigravity 等产品上线；Artificial Analysis 报告显示，Helium（xhigh）在 Intelligence Index v5.1 上得分为 55，与 Claude Opus 5.5（55）持平、高于 GPT-6.2 Sol（54），单任务成本约为 Opus 5.5 的 32%（3.80 美元对比 11.99 美元）。主观评价与限定条件：“一流智能”属官方自评，马斯克的表态属个人评价；第三方榜单分数与成本对比受限于具体评测集与计费口径，实际生产环境表现仍需各自业务验证。",
+   "url": "https://x.com/demishassabis/status/2133966950648643796",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Demis Hassabis",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/demishassabis/status/2133966950648643796"
+    },
+    {
+     "author": "Demis Hassabis",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/demishassabis/status/2133998167653818577"
+    },
+    {
+     "author": "Elon Musk",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/elonmusk/status/2133967319386730779"
+    },
+    {
+     "author": "Artificial Analysis",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/ArtificialAnlys/status/2133972228161327373"
+    },
+    {
+     "author": "Google DeepMind",
+     "platform": "官方博客",
+     "published": "2026-12-18",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    }
+   ]
+  },
+  {
+   "title": "马斯克预判：已停产的 AI4 版 Model S/X 二手价最终将超过新车原价",
+   "summary": "核心判断：在特斯拉二手车价格快速走高的背景下，马斯克认为已停产且搭载 AI4 自动驾驶硬件的 Model S 与 Model X 具备稀缺性，未来二手价有望突破当年新车售价。原话：“My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new.”（“我的猜测是，搭载 AI4 的 Model S 或 Model X 由于已经停产，最终二手价格会超过它们当年的新车原价。”）上下文与事实/预测区分：该帖发布于北京时间 2026-12-19 05:45，系马斯克引用财经账号 zerohedge 关于“特斯拉二手车价格异动”的文章所作评论。事实与历史参照：马斯克指出特斯拉二手车价格正在快速上涨，搭载 AI4 的 Model S/X 已不再生产，并以初代 Tesla Roadster 为例，称车况良好的初代 Roadster 如今二手价已高于当年新车价。预测与限定条件：马斯克明确用 “My guess is” 表明这属于个人预判；AI4 版 Model S/X 能否真正跑赢新车原价，取决于后续停产稀缺度、车况、二手市场供需以及 AI4 硬件在自动驾驶功能上的实际兑现程度。",
+   "url": "https://x.com/elonmusk/status/2134042361693143042",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/elonmusk/status/2134042361693143042"
+    },
+    {
+     "author": "zerohedge",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/zerohedge/status/2134025957719589225"
+    }
+   ]
+  }
+ ]
+}
