@@ -1,0 +1,60 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-18",
+ "status": "采集窗口 2026-12-17 07:00 至 2026-12-18 07:00（北京时间）。已核查 9 位追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、Dwarkesh / Lex Fridman 播客源、BG2 / No Priors / All-In / YC / a16z / Lenny's / Moonshots 公开更新及中文原创专访检索，所有已查来源读取正常。窗口内可核实高信息量一手原声共收录 2 条；黄仁勋、Demis Hassabis、Satya Nadella、扎克伯格、Andrej Karpathy 及 Peter Thiel、Brian Chesky、张一鸣、梁文锋在窗口内无新增可核实重要一手发言（近期流传的 Dario Amodei 60 Minutes、Demis Hassabis MIT 对谈与 Satya Nadella 企业 AI 文章均早于本窗口，不重复收录）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Dario Amodei：AI 已开始跨过科研设想门槛，不再只是实验室辅助工具",
+   "summary": "核心判断：AI 在海量生物数据中识别模式的能力已从“写基金、操作仪器等外围辅助”迈向“直接提出有价值的科研设想”。原话：“until now it has only made modest contributions to generating research ideas... this has begun to change.”（“迄今为止，AI 在提出研究思路方面的贡献仍很有限……但这一局面已开始改变。”）上下文与事实/预测区分：该长帖发布于北京时间 2026-12-18 04:13，系转发 Anthropic 公布「Claude Conjectures」的本人阐述。事实部分：Anthropic 生命科学团队用 Claude 智能体挖掘 DNA 等生物数据，产出数万条候选研究思路并首批公开数百条，提供最高 1 亿美元资助与 Claude 额度供学界独立验证；其中由 Claude 描述的新型 RNA 引导 DNA 切割酶（命名为 FRIDGE），团队已在两周内完成实验验证。限定条件与审慎判断：他明确强调所有猜想均需实验室验证，尚不确定 FRIDGE 能否成为实用工具，且「Claude Conjectures」本身也是一场仍在摸索学界协作方式的实验。对照旧观点：他主动呼应自己在《Machines of Loving Grace》中的论断——能精准灵活干预生物系统的发现（如基因编辑）会对科学进步产生不成比例的放大效应，如今将判断推进至 AI 已开始直接参与产出这类候选发现。",
+   "url": "https://x.com/DarioAmodei/status/2133656852638634030",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Dario Amodei",
+     "platform": "X",
+     "published": "2026-12-18",
+     "url": "https://x.com/DarioAmodei/status/2133656852638634030"
+    },
+    {
+     "author": "Anthropic",
+     "platform": "X",
+     "published": "2026-12-18",
+     "url": "https://x.com/AnthropicAI/status/2133613460378243115"
+    },
+    {
+     "author": "Anthropic",
+     "platform": "官网",
+     "published": "2026-12-18",
+     "url": "https://www.anthropic.com/conjectures"
+    }
+   ],
+   "prior": [
+    {
+     "title": "Dario Amodei 旧文《Machines of Loving Grace》",
+     "url": "https://darioamodei.com/essay/machines-of-loving-grace"
+    }
+   ]
+  },
+  {
+   "title": "马斯克回应 ARK 2036 年 AI 算力模拟：永远应把失败当默认结果，避免自满",
+   "summary": "核心判断：面对外部机构预测 SpaceX 将在未来十年 AI 竞赛中占据压倒性优势的乐观模型，马斯克泼冷水称，经营与竞争中必须始终预设失败为默认结果，以防止自满和理所当然的心态。原话：“one should always assume failure is the default outcome, in order to avoid complacency and entitlement.”（“人应当始终假设失败是默认结果，以避免自满和理所当然的心态。”）上下文与事实/预测区分：该帖发布于北京时间 2026-12-17 08:45，系引用网友转述的 ARK 模拟结论——该预测模型在 81 次推演中给出 SpaceX 于 2033–2034 年前后凭轨道算力领先、80 次胜出且 2036 年掌握四大实验室 86% 算力（属外部机构基于自身假设的长期预测，非既成事实）。马斯克肯定该分析“有意思”，但未背书其胜率结论，而是强调组织与个人层面必须以“默认会失败”为前提保持危机感。",
+   "url": "https://x.com/elonmusk/status/2133363037746966872",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk",
+     "platform": "X",
+     "published": "2026-12-17",
+     "url": "https://x.com/elonmusk/status/2133363037746966872"
+    },
+    {
+     "author": "DrivenByNikiG（被引用原帖）",
+     "platform": "X",
+     "published": "2026-12-16",
+     "url": "https://x.com/DrivenByNikiG/status/2133197281566306491"
+    }
+   ]
+  }
+ ]
+}
