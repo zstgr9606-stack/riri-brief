@@ -1,0 +1,110 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-19",
+ "status": "窗口 12-16 06:50 至 12-19 06:50（北京时间）：16 位思想者均已查主渠道、X、网络搜索和 YouTube 四项，X 账号 13/13；热议 5/5（Hacker News、X 搜索、LessWrong/Substack/Works in Progress/Construction Physics、Reddit、新研究）。受限项均已通过备用渠道补查：Taleb 的 Medium 返回 403，改用 Substack API；mattridley.co.uk 无法连接，改用 Rational Optimist Society、Spectator 作者页和 X；dobelli.com 对直接请求返回验证页，改用网页抓取读到；YouTube 字幕 429、音频下载 403，Housel、Rory Sutherland、Cal Newport 三期改从播客 RSS 下载音频转写；phys.org 返回 403，改用网页抓取读到。ACX 三篇付费文无法读正文，未收录。弗林效应一条只读到维也纳大学新闻稿，论文原文未读。热度数字为 12-19 06:40–06:55（北京时间）采集。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Rory Sutherland：按“想要 → 可行 → 划算”的顺序想问题，先用数字算账会把解题空间缩到最小",
+   "summary": "Stansberry Investor Hour 第 495 期结尾，主持人请他留一句话，他答“用更好的数学对抗数学”。他说学数学的理由之一是让人更有创造力，因为换一种方式定义同一件事，费解的东西会突然讲得通；建议“把数学放在最后”，用数学检验构想，而不是用它限制思考。他借设计领域的 DFV 框架（Desirability 想要、Feasibility 可行、Viability 划算）说，应先问消费者想不想要，再问能不能做出来，最后问能不能赚钱；而企业往往倒过来，先看资产负债表。他的结论是决策中存在“顺序效应”：先考虑什么，从根本上限制了解题空间。节目还提到慈善募捐信封实验：六个行为实验五个有效，唯一无效甚至拉低回复率的是“逻辑上无可辩驳”的 25% 政府配捐提醒。这是访谈中的经验之谈，没有给出实验数据；信封实验结果为作者转述，未核实。",
+   "url": "https://www.youtube.com/watch?v=6Kq917_E6Zw",
+   "label": "作者观点（播客转录）",
+   "sources": [
+    {
+     "author": "Rory Sutherland",
+     "platform": "YouTube（Stansberry Investor Hour）",
+     "published": "2026-12-15",
+     "url": "https://www.youtube.com/watch?v=6Kq917_E6Zw"
+    }
+   ]
+  },
+  {
+   "title": "Paul Graham：少年时觉得父亲非要把办公室收拾整齐是“软弱”，如今回头看，那时自己的想法其实很糟",
+   "summary": "原帖：“When I was a teenager I used to think my father was weak for needing his office to be tidy. I did fine with mess. Or so I imagined; in fact my ideas were crap. Now I need tidiness to think, but I think better than when I was a teenager. I don't know if I'm weak or not.”帖子没有展开论证。回复里多数人认为整洁是在减少干扰，有人把原因归到工作记忆（短时间内能同时处理的信息量），但多为个人经验，没有研究依据。这是个人经验自述，不是因果证据。",
+   "url": "https://x.com/paulg/status/2133494877996339204",
+   "label": "作者个人经验",
+   "sources": [
+    {
+     "author": "Paul Graham",
+     "platform": "X",
+     "published": "2026-12-17",
+     "url": "https://x.com/paulg/status/2133494877996339204"
+    }
+   ]
+  },
+  {
+   "title": "Morgan Housel：人们宁可相信一个明知不准的预测，也不愿说“我不知道”，因为不确定性让人难受",
+   "summary": "12-18 播客《Why We Pay Attention to Dumb Forecasts》。引子是《金融时报》报道七八家华尔街投行的首席市场策略师平均预测标普 500 指数 2027 年上涨 20%。他复述自己多年前的统计（作者自报，未核实）：这些策略师年度预测的平均误差约 15%，而每年都假设上涨 9%（长期平均）的“盲目预测者”误差约 14%。他把一年期股市回报拆成股息率、盈利增长和估值倍数变化，认为最后一项本质上是“一年后投资者心情如何”，不可知。他的解释是：不确定性是最难忍受的情绪状态之一，当着关系到毕生积蓄的事说“我不知道”感觉接近鲁莽，所以人们宁可听明知会错的预测；但这种安慰带来的是虚假信心，可能促使人加杠杆。核心是面对不确定性的心态，不是具体投资操作。",
+   "url": "https://www.youtube.com/watch?v=jLWvaoioY-Q",
+   "label": "作者观点（播客转录）",
+   "sources": [
+    {
+     "author": "Morgan Housel",
+     "platform": "YouTube（The Morgan Housel Podcast）",
+     "published": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=jLWvaoioY-Q"
+    },
+    {
+     "author": "Morgan Housel",
+     "platform": "X",
+     "published": "2026-12-18",
+     "url": "https://x.com/morganhousel/status/2133972806748848376"
+    }
+   ]
+  },
+  {
+   "title": "Matt Ridley：承认自己 2018 年对无人驾驶车的判断错了，并用 1825 年议会辩论铁路速度的记录说明对新技术的恐慌会反复出现",
+   "summary": "Ridley 说他 2018 年在《泰晤士报》写道，拥堵城市街道上的无人驾驶是“遥远甚至不可能的梦”；现在他说“我错了”：美国仅 Waymo 一家的无人驾驶车已在公共道路上行驶 2.71 亿英里，每周约 50 万美国人付费乘坐。他引用 Waymo 自己截至今年 6 月的数据称，与同城人类司机相比，自动驾驶车每英里造成重伤的碰撞少 95%。随后他引用 1825 年议会审议利物浦—曼彻斯特铁路法案的记录：工程师 Stephenson 被叮嘱别说机车能跑到每小时 12 英里，反对方称这是“最荒谬的方案”；法案第一稿以 19 比 13 被否，一年后通过，通车后列车平均时速 17 英里。评论区反方指出，Waymo 的安全对比是自家数据，运营区域、路况、天气经过筛选，与人类驾驶基准不一定可比。安全数字为 Waymo 自报，未独立核实。",
+   "url": "https://rationaloptimistsociety.substack.com/p/ridley-i-was-wrong-about-driverless",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Matt Ridley",
+     "platform": "Rational Optimist Society（Substack）",
+     "published": "2026-12-17",
+     "url": "https://rationaloptimistsociety.substack.com/p/ridley-i-was-wrong-about-driverless"
+    },
+    {
+     "author": "Matt Ridley",
+     "platform": "X",
+     "published": "2026-12-18",
+     "url": "https://x.com/mattwridley/status/2133609638675488794"
+    }
+   ]
+  },
+  {
+   "title": "LessWrong：落后且结果只有输赢时，主动增加波动可能是好策略；领先时则要拒绝风险",
+   "summary": "作者 Maxwell Peterson 主张，在很多竞争游戏和一些现实情境中，处于劣势、大概率要输时，增加方差（结果的波动幅度）是好棋，例如橄榄球落后时第四档强攻、足球末尾让门将参与进攻、围棋落后时挑起复杂战斗；推论是领先时应尽量拒绝对手给的风险。关键限定：这些情境都有明确的输赢条件，而加大方差并不免费，失败时往往输得更难看。没有明确输赢线时，即使落后，加大方差通常也不好：上班或约会迟到时不宜冒险换路，因为迟到 15 分钟和半小时代价不同；赶飞机时晚到多久结果一样，就可以冒险。评论者反方认为，在娱乐性零和游戏之外，加大方差往往等于把风险转嫁给别人，并担心读者照单全收标题。",
+   "url": "https://www.lesswrong.com/posts/6M6s6A4GbaNwCvwpA/add-variance-when-you-re-losing",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Maxwell Peterson",
+     "platform": "LessWrong",
+     "published": "2026-12-17",
+     "url": "https://www.lesswrong.com/posts/6M6s6A4GbaNwCvwpA/add-variance-when-you-re-losing"
+    }
+   ]
+  },
+  {
+   "title": "维也纳大学团队：弗林效应不是一条统一趋势，不同认知能力有升有降，过去绝大多数跨代 IQ 比较缺少“测验可比”的证据（转述，已读维也纳大学新闻稿，论文原文未读）",
+   "summary": "发表于 Psychological Bulletin 的荟萃分析（汇总多项已有研究的统计分析），汇总 1909–2024 年间 250 多万人的 IQ 测验结果。弗林效应指几十年来 IQ 测验分数逐代上升的现象。新闻稿称，按具体认知能力看，每十年的变化从下降 4.3 个 IQ 分到上升 9.3 个 IQ 分不等；研究者的解释是现代环境更需要的能力在上升，用得少的在下降。另一个发现是测量可比性：跨几十年比较时题目可能过时、难度变化或被替换，在所有观察到的变化中，只有约 2% 有证据表明测验在不同时期可比。“约 2%”指有可比性证据的变化比例，不等于“98% 的结论是错的”。以上为维也纳大学新闻稿表述，论文原文未读。",
+   "url": "https://www.univie.ac.at/en/news/detail/is-humanity-becoming-more-intelligent-or-not",
+   "label": "转述（大学新闻稿）",
+   "sources": [
+    {
+     "author": "University of Vienna",
+     "platform": "维也纳大学新闻稿",
+     "published": "2026-12-15",
+     "url": "https://www.univie.ac.at/en/news/detail/is-humanity-becoming-more-intelligent-or-not"
+    },
+    {
+     "author": "Oberleiter 等",
+     "platform": "Psychological Bulletin",
+     "published": "2026-12-14",
+     "url": "https://doi.org/10.1037/bul0000541"
+    }
+   ]
+  }
+ ]
+}
