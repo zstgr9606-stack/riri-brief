@@ -1,0 +1,62 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-19",
+ "status": "已检查 Reddit（官方 JSON 403、RSS 429、arctic-shift 镜像滞后约 29 小时，已改用网页端查看 5 个版块）、HN、X 与 YouTube 搜索",
+ "corrections": [],
+ "items": [
+  {
+   "title": "冷冻菠萝拌酸奶放过夜发苦变黏，不是变质而是菠萝蛋白酶分解酪蛋白；热评反驳「错在提前批量做，现喝没事」",
+   "summary": "r/LifeProTips 讨论指出，含冷冻菠萝的酸奶饮品冷藏 2–3 天后会明显发苦变黏，楼主建议改用罐头菠萝。158 条评论出现分化：多数人认为一次提前做 3 天才是主因，现做现喝用冷冻菠萝无妨，建议水果分装、喝前再加酸奶；也有人指出蛋白酶一接触就开始作用，并举鲜菠萝拌鸡肉沙拉过夜变糊的例子。EatingWell 引述康奈尔大学食品科学家 Christopher Loss 说明，菠萝蛋白酶会分解牛奶和酸奶中的酪蛋白并生成发苦肽段，将菠萝轻微加热放凉、使用热加工罐头菠萝或改用植物基饮品可避免。",
+   "url": "https://www.reddit.com/r/LifeProTips/comments/1yo1bcf/lpt_dont_add_frozen_pineapple_to_dairy_shakes/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/LifeProTips",
+     "published": "2026-12-18",
+     "url": "https://www.reddit.com/r/LifeProTips/comments/1yo1bcf/lpt_dont_add_frozen_pineapple_to_dairy_shakes/"
+    },
+    {
+     "author": "EatingWell",
+     "platform": "官方文章",
+     "published": "2020-02-07",
+     "url": "https://www.eatingwell.com/article/7630810/why-does-pineapple-spoil-milk/"
+    }
+   ]
+  },
+  {
+   "title": "不锈钢锅煎带皮鸡腿不必「热锅水珠滚」：冷锅直接下肉慢煸出油更脆不粘，试菜厨房验证原理但建议先用不粘锅",
+   "summary": "X 博主 @CaryKelly11 分享将带皮鸡腿直接放入冷不锈钢锅中火慢煎，随脂肪逼出可煎出酥脆表皮并自然脱锅，并称铸铁锅也适用。回复区有网友表示这与「不锈钢锅必须烧热到水珠滚再下油」的常见教法相反，也有人补充仅推荐表面平滑的老铸铁锅。America's Test Kitchen 试菜厨房验证了冷锅慢煸带皮鸡腿和鸭胸的原理（缓慢逼油使皮更薄脆、摆肉不溅油），但建议优先用冷不粘锅防粘，中大火煎约 10 分钟后再翻面煎至中心至少 175°F（约 79°C）。原帖附带视频未观看，不锈钢与铸铁锅实测差异未独立验证。",
+   "url": "https://x.com/CaryKelly11/status/2133943368526770545",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "@CaryKelly11",
+     "platform": "X",
+     "published": "2026-12-18",
+     "url": "https://x.com/CaryKelly11/status/2133943368526770545"
+    },
+    {
+     "author": "America's Test Kitchen",
+     "platform": "官方文章",
+     "published": "2022-05-18",
+     "url": "https://www.americastestkitchen.com/articles/5513-why-it-can-pay-to-not-preheat-your-skillet"
+    }
+   ]
+  },
+  {
+   "title": "专业保洁师总结「最省心卫生间」避坑清单：避开哑光黑龙头、长条地漏与小六角砖，全瓷大砖配环氧彩砂和纯铬龙头最好打理",
+   "summary": "r/CleaningTips 一条 325 条评论的讨论中，一位专业保洁师（468 赞）提出易清洁卫生间避坑建议：选光面纯铬单柄龙头（比哑光黑、青铜更耐刮洗且易除水垢）、大尺寸平整全瓷砖配环氧/聚氨酯美缝（避开小六角砖、鹅卵石地面与怕酸蚀的天然大理石）、全包裙边马桶配独立铰链快拆塑料盖，避开易堵头发的长条地漏和密度板踢脚线。评论区同时存在正反讨论：最高赞推崇全贴砖带坡度地漏方便热水冲洗，但有人提醒坡度不准会积水；也有人主张用可机洗浴帘替代玻璃门，反对派则称软水区单片玻璃配大砖并不难擦。以上均为保洁师与网友经验。",
+   "url": "https://www.reddit.com/r/CleaningTips/comments/1ynkki1/if_you_could_redesign_your_bathroom_purely_to/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/CleaningTips",
+     "published": "2026-12-18",
+     "url": "https://www.reddit.com/r/CleaningTips/comments/1ynkki1/if_you_could_redesign_your_bathroom_purely_to/"
+    }
+   ]
+  }
+ ]
+}
