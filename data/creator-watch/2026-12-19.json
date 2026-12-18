@@ -1,0 +1,48 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-19",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（李厂长、黄白、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、Reddit、HN、Bluesky、Product Hunt @marclou（已登录，最新发布仍为 12 月的 MailCheap，无新发布）。本日列出的信源均读取成功。未收录的零散内容：Zara 在 X 多为回复 Pomelo 用户反馈的短回复，另有一条「2026 wrapped」帖链接到 12-15 期已收录的年度回顾页；Marc Lou 有一条附视频的短帖「touching my screen feels like cheating」，正文未说明所指内容，另有一条生活类游戏分享和一条引用榜单的短评；木子在 X 只有一条回复；黄白、木子各平台无新作品。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "李厂长来了：OpenAI 强势回归！GPT-6.3 Astra 比想象中强太多了！",
+   "summary": "12-18 19:00（北京时间）在 YouTube 发布新视频，B站同步。简介称 GPT-6.3 Astra 不只是推理和编程能力更强，更重要的是「现在的AI开始真正理解你的需求，遇到问题自己想办法，把工作从头到尾做完」，并通过 3 个真实案例展示进步。据简介时间轴，内容依次为：GPT-6.3 vs GPT-6.2；分数、速度、费用和使用额度；制作网页；把公司资料整理成业绩网页；制作可视化动画和解释视频；逼真 3D 模型视频；总结。仅据标题和简介，未看视频。",
+   "url": "https://www.youtube.com/watch?v=50axxQnpi3A",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "李厂长来了",
+     "platform": "YouTube",
+     "published": "2026-12-18",
+     "url": "https://www.youtube.com/watch?v=50axxQnpi3A"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "B站",
+     "published": "2026-12-18",
+     "url": "https://www.bilibili.com/video/BV1zZmZzvEYw"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：称赞新款 M5 MacBook Pro 的 PROLED 屏幕",
+   "summary": "12-18 21:13（北京时间）在 X 发帖并附 3 张图，Bluesky 同文。他称新款 M5 MacBook Pro 的 PROLED 屏幕「insane」：黑色很黑、白色很白、对比度惊人、亮度很高；再看自己旧的 M2，感觉像在看 480p 视频。",
+   "url": "https://x.com/marclou/status/2133913465001775258",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-18",
+     "url": "https://x.com/marclou/status/2133913465001775258"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-18",
+     "url": "https://bsky.app/profile/marclou.bsky.social/post/3n4x34rni4a2g"
+    }
+   ]
+  }
+ ]
+}
