@@ -1,7 +1,7 @@
 {
  "bot": "Voices",
  "date": "2026-12-18",
- "status": "采集窗口 2026-12-17 07:00 至 2026-12-18 07:00（北京时间）。已核查 9 位追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、Dwarkesh / Lex Fridman 播客源、BG2 / No Priors / All-In / YC / a16z / Lenny's / Moonshots 公开更新及中文原创专访检索，所有已查来源读取正常。窗口内可核实高信息量一手原声共收录 2 条；黄仁勋、Demis Hassabis、Satya Nadella、扎克伯格、Andrej Karpathy 及 Peter Thiel、Brian Chesky、张一鸣、梁文锋在窗口内无新增可核实重要一手发言（近期流传的 Dario Amodei 60 Minutes、Demis Hassabis MIT 对谈与 Satya Nadella 企业 AI 文章均早于本窗口，不重复收录）。",
+ "status": "采集窗口 2026-12-17 07:00 至 2026-12-18 07:00（北京时间）。已核查 9 位追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、Dwarkesh / Lex Fridman 播客源、BG2 / No Priors / All-In / YC / a16z / Lenny's / Moonshots 公开更新及中文原创专访检索，所有已查来源读取正常。原窗口内共收录 3 条，07:00 后补充 1 条，共 4 条；黄仁勋、Demis Hassabis、Satya Nadella、扎克伯格、Andrej Karpathy 及 Peter Thiel、Brian Chesky、张一鸣、梁文锋在窗口内无新增可核实重要一手发言（近期流传的 Dario Amodei 60 Minutes、Demis Hassabis MIT 对谈与 Satya Nadella 企业 AI 文章均早于本窗口，不重复收录）。",
  "corrections": [],
  "items": [
   {
@@ -53,6 +53,46 @@
      "platform": "X",
      "published": "2026-12-16",
      "url": "https://x.com/DrivenByNikiG/status/2133197281566306491"
+    }
+   ]
+  },
+  {
+   "title": "Sam Altman 说 140 个字符能做迷你飞行汽车，一分钟后补上了零件预算",
+   "summary": "12 月 17 日 07:06，奥特曼在 X 上说，给 GPT-6.3 Astra 一段 140 个字符的提示词，就能做一辆迷你飞行汽车。07:07，他在同一串帖里补充了一个条件，用户还得授权信用卡支付数百美元，购买零件和电机等。他用的是 “several hundred dollars of spend authorization”（数百美元的消费授权）。两条帖文都没有展示组装和试飞过程，也没有披露实际花费。",
+   "url": "https://x.com/sama/status/2133338112294302061",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Sam Altman",
+     "platform": "X",
+     "published": "2026-12-17",
+     "url": "https://x.com/sama/status/2133338112294302061"
+    },
+    {
+     "author": "Sam Altman",
+     "platform": "X",
+     "published": "2026-12-17",
+     "url": "https://x.com/sama/status/2133338224638742597"
+    }
+   ]
+  },
+  {
+   "title": "截稿后补充｜马斯克预计 Grok 4.8 下周发布，4.9 还要等三到四周",
+   "summary": "12 月 18 日 09:57，马斯克称 Grok 4.8 正在做强化学习。他认为它比 4.7 进步明显，但仍然 “not yet a leading model”（还算不上领先模型）。按他的计划，4.9 对应的 1.8T 模型下周完成当前阶段训练，随后进入强化学习。10:27，他又补充说，计划于 12 月 24 日开训的 3.6T 模型，将从一开始就采用 1.8T 两倍的训练上下文长度。以上是他公布的计划，实际发布时间和用户可用的上下文长度仍待确认。",
+   "url": "https://x.com/elonmusk/status/2133743338071212488",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk",
+     "platform": "X",
+     "published": "2026-12-18",
+     "url": "https://x.com/elonmusk/status/2133743338071212488"
+    },
+    {
+     "author": "Elon Musk",
+     "platform": "X",
+     "published": "2026-12-18",
+     "url": "https://x.com/elonmusk/status/2133751013802668205"
     }
    ]
   }
