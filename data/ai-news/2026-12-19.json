@@ -1,0 +1,115 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-19",
+ "status": "部分信源读取失败：Reddit（官方接口 403、RSS 429、arctic-shift 滞后，近 24 小时热度未取到）。X、Hacker News、GitHub、Product Hunt、YouTube 已检查。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "GPT-Live-1.2：ChatGPT 语音可同时听、说，并看实时视频或手机屏幕",
+   "summary": "OpenAI 于 12 月 18 日发布 GPT-Live-1.2，称支持全双工视频（听说看同时进行）。Plus、Pro、Business、Enterprise 在 ChatGPT 中默认使用该模型；实时视频和屏幕共享支持 iOS 与 Android。免费版和 Go 默认使用 GPT-Live-1.2 Quip。开发者也可在 API 调用。官方称 ChatGPT 新增 15 个语音，合计 41 个语音、11 种语言。官方称其在 5 项视频基准中的 4 项不低于或打平所比较模型，属官方自报。",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI",
+     "platform": "官方发布",
+     "published": "2026-12-18",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+     "author": "OpenAI",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/OpenAI/status/2133960979360985268"
+    }
+   ]
+  },
+  {
+   "title": "Gemini Helium 发布：官方称输出 token 比 Hydrogen 少 40% 以上，API 每百万输入 $1.50、输出 $7.50",
+   "summary": "Google 于 12 月 18 日发布 Gemini Helium，面向高频任务和并行子智能体。官方称默认思考设置下，其智能分数与 Gemini Hydrogen 的最高分持平，输出 token 少 40% 以上；上下文窗口为 100 万 token。API 价格为每百万输入 token $1.50、每百万输出 token $7.50。当天在 Gemini API、Google AI Studio、Antigravity、Gemini 企业版、Gemini app，以及 Google AI Pro 和 Ultra 订阅用户的搜索 AI Mode 推出。性能与 token 对比为官方自报。",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Google",
+     "platform": "官方博客",
+     "published": "2026-12-18",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "author": "Google DeepMind",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/GoogleDeepMind/status/2133963958016999919"
+    }
+   ]
+  },
+  {
+   "title": "Meta 发布 Muse Glimmer 1.5：30B 开放权重，Apache 2.0，可在单张消费级显卡或 Mac 本地运行",
+   "summary": "Meta 于 12 月 18 日发布 Muse Glimmer 1.5，称其为 300 亿参数的稠密多模态模型，可在支持的 Mac 或配备单张消费级 GPU 的 PC 上本地运行，也可离线使用。权重以 Apache 2.0 发布，提供全精度和两个量化版本，并开源本地推理包 muse-inference；支持 llama.cpp、ExecuTorch、vLLM 等。性能领先幅度为官方自报。",
+   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Meta",
+     "platform": "研究博客",
+     "published": "2026-12-18",
+     "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+    },
+    {
+     "author": "AIatMeta",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/AIatMeta/status/2134035004175028414"
+    }
+   ]
+  },
+  {
+   "title": "🔄 更新：OpenAI Skydive 已支持 Windows 版 ChatGPT 桌面应用",
+   "summary": "OpenAI 的 Skydive 介绍页在 12 月 18 日更新：Skydive 现已可在 Windows 版 ChatGPT 桌面应用中使用。该页 12 月 14 日发布时写的是先向 macOS 推出。这句更新没有说明 Windows 端开放给哪些套餐或地区。",
+   "url": "https://openai.com/index/meet-skydive/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "OpenAI",
+     "platform": "官方发布",
+     "published": "2026-12-18",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "author": "OpenAI Developers",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/OpenAIDevs/status/2134039628982423836"
+    }
+   ],
+   "new_since": "相比 12 月 14 日仅 macOS 推出，12 月 18 日官方页面新增 Windows 版可用。",
+   "prior": [
+    {
+     "title": "12-15 OpenAI Skydive：ChatGPT Mac 版实时操作电脑",
+     "url": "https://openai.com/index/meet-skydive/"
+    }
+   ]
+  },
+  {
+   "title": "🔁 补看：Hamel Husain 等撰文，主张不要用别人的公开基准分数来选模型",
+   "summary": "Hamel Husain 与 Antaripa Saha 于 12 月 17 日发文，主张不要用他人的公开基准分数挑选模型。文章引述其他审计：在 Terminal-Bench 4 补上未写明的要求后，同一模型从 63% 升到 89%；同一智能体和评分器把 LiveMCPBench 运行 23 次，分数在 58% 到 77% 之间。原文只标注 12 月 17 日，未标具体时刻；Hacker News 讨论出现在 12 月 18 日。文中案例为作者转述，未逐条核对被引原文。",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Hamel Husain、Antaripa Saha",
+     "platform": "个人博客",
+     "published": "2026-12-17",
+     "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-18",
+     "url": "https://news.ycombinator.com/item?id=50948647"
+    }
+   ]
+  }
+ ]
+}
