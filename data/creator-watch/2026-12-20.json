@@ -1,0 +1,48 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-20",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（李厂长、黄白、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、Reddit、HN、Bluesky、Product Hunt @marclou（已登录，最新发布仍为 12 月的 MailCheap，无新发布）。本日列出的信源均读取成功（黄白小红书首次返回空列表，重试后读到）。未收录的零散内容：李厂长在 X 和小红书发的 GPT-6.3 Astra 与 12-19 期已收录的 YouTube 视频相同，不重复收录；Zara 在 X 推荐自己的「2026 wrapped」（与 12-15 期年度回顾重复）、推荐他人产品 Groove，另有几条短回复；Marc Lou 在 X 发了一条附视频的短帖称赞 MKBHD 对新款 MacBook 触屏的用法（视频未看），一条引用自己 11-19 帖子的「+63% … $30,000」短评，其余为回复和转推；Marc Lou GitHub 的 mailcheap 12-19 同步提交为产品维护更新，无发布说明；Zara GitHub follow-builders 仍只有机器人定时提交；木子各平台无新作品。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "黄白（B站）：三步告别塑料AI动画，动漫打戏全流程教程",
+   "summary": "12-19 21:22（北京时间）在 B站发布新视频，小红书 21:19 同步同题作品。简介称用 AI 做动漫常像「一眼假的塑料漫剧」，本期用 Kling 4.5 Preview 跑通三步，一个人也能做出番剧质感：1. 定风格：别只写动漫风，用提示词锁死线条、光影和色彩；2. 选模型：Kling 4.5 画风稳、打斗流畅，支持 45 秒音画同出，先用样片模式试跑再出 1080p 正片；3. 首帧拼图：把设定图、场景和分镜拼进同一张首帧上传，时间线写清动作，加上高速运动残影和黑白冲击帧。简介称七套风格词和完整打斗提示词都放在文档里。仅据标题和简介，未看视频。",
+   "url": "https://www.bilibili.com/video/BV11JU7zAE9n",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "B站",
+     "published": "2026-12-19",
+     "url": "https://www.bilibili.com/video/BV11JU7zAE9n"
+    },
+    {
+     "author": "黄白",
+     "platform": "小红书",
+     "published": "2026-12-19",
+     "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：软件创作更像是享受过程，而非被当作内容消费",
+   "summary": "12-19 23:53（北京时间）在 X 引用 @asallen 的帖子「We're entering the era of software as content.」，评论说：「This has been happening for at least a year. But the difference is that for software, people seem to enjoy the creation process more than the consumption. Not that any people actually consume software as content」。即她认为这种趋势至少已持续一年，区别在于软件方面人们似乎更享受创作过程而非消费，并没有人真的把软件当内容来消费。",
+   "url": "https://x.com/zarazhangrui/status/2134316320389026099",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/zarazhangrui/status/2134316320389026099"
+    },
+    {
+     "author": "asallen",
+     "platform": "X（被引用帖）",
+     "published": "2026-12-19",
+     "url": "https://x.com/asallen/status/2133959225063989356"
+    }
+   ]
+  }
+ ]
+}
