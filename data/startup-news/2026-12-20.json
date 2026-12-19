@@ -1,0 +1,90 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-20",
+ "status": "已检查 6 个平台（X、Hacker News、Reddit、Product Hunt、Indie Hackers、YouTube）；Reddit 直连及旧版 403、Indie Hackers 首页 403 均已走备用渠道补采，收录 5 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Stripe Atlas 十年创业者普查：2026 年新创公司平均把约三分之一运营支出花在 AI，仅 31% 认为 AI 在销售营销最具价值",
+   "summary": "Stripe 发布 Atlas 十年普查报告（覆盖超 12 万家 Atlas 公司中的 1,000+ 受访创始人，对比 2021 年数据），Stripe CEO Patrick Collison 在 X 补充截至 11 月 Atlas 占特拉华州新注册公司约 31%、2026 年注册量创新高。调查显示，2024 年起成立的公司 48% 前半年仅 1 名全职（此前为 39%），76% 过去一年用 AI 自建内部工具替代外购；2026 年新创公司平均约三分之一运营支出用于 AI 订阅/API/托管，超四分之一（Collison 称 28%）过半运营支出花在 token 上；80% 认为 AI 在软件开发最具价值，仅 31% 选销售营销。样本限定于 Stripe Atlas 客户与自愿受访者，博客正文与推文对特拉华州占比统计口径略有差异。",
+   "url": "https://stripe.com/blog/atlas-10-year-census",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Stripe Atlas (Jesse Carey)",
+     "platform": "Stripe 官方博客",
+     "published": "2026-12-17",
+     "url": "https://stripe.com/blog/atlas-10-year-census"
+    },
+    {
+     "author": "Patrick Collison (@patrickc)",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/patrickc/status/2134345148951916692"
+    }
+   ]
+  },
+  {
+   "title": "独立开发者 Pieter Levels 自报单月纯 X 平台收入约 1.97 万美元，含 5,000 美元视频启动奖金",
+   "summary": "独立开发者 Pieter Levels（@levelsio）在 X 公开其近一个月纯平台分成明细（作者自报）：30.5 天 X 广告分成 7,506 + 5,997 美元、订阅分成 1,215 美元，加 X 视频启动奖金（30 天上传 15 条视频奖励 5,000 美元），合计 19,718 美元，称已剔除借 X 导流的图书等收入。该数据为头部大号单月自述，无第三方审计，也未说明视频奖金的账号资格限制。",
+   "url": "https://x.com/levelsio/status/2134363043991822489",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Pieter Levels (@levelsio)",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/levelsio/status/2134363043991822489"
+    }
+   ]
+  },
+  {
+   "title": "1Password 公布 11 月入侵根因并宣布淘汰企业 Linux 设备：假面试恶意代码经个人电脑 SSH 跳板打穿发布链路",
+   "summary": "1Password 官方发布 11 月安全事件根因与整改报告：一名开发者在 LinkedIn 遭遇假招聘官并在个人电脑运行恶意「在线编程测试」，攻击者借已有 SSH 连接跳至未装全套安全工具的企业 Linux 机窃取 GitHub 令牌、下载私有源码，并绕过代码审查直接打发布标签触发部署。恶意服务在线 24 分钟后回滚，致美国区部分用户姓名、邮箱、SRP 校验值及部分验证令牌外泄（官方称未触及加密保险库，未公布具体人数，CrowdStrike 独立复核仍在进行）。公司已技术封禁入站远程访问、全面淘汰企业 Linux 设备并强制审核后方可发布。",
+   "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "1Password",
+     "platform": "官方博客",
+     "published": "2026-12-17",
+     "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+    },
+    {
+     "author": "Hacker News 社区讨论",
+     "platform": "Hacker News",
+     "published": "2026-12-19",
+     "url": "https://news.ycombinator.com/item?id=50965782"
+    }
+   ]
+  },
+  {
+   "title": "HN 网友自述 .com 域名转入 Wix 后被退款锁号，贴出风控邮件称「域名现归 Wix 所有」",
+   "summary": "Hacker News 用户 0-day 发帖称，其将持有多年且实名登记的 .com 域名转入 Wix 后被单方退款并锁号，按要求经普通电邮提交身份证和银行卡照片后仍被拒给转移授权码（EPP code）。发帖人在评论区贴出 Wix 风控回复原话，称因费用已退还，该域名在原到期日前登记在 Wix 名下故不提供转移码；其已向 ICANN 申诉但每 2–3 周才回复。该帖为单方文字自述，未附完整截图，尚未见 Wix 公开回应。",
+   "url": "https://news.ycombinator.com/item?id=50962809",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "0-day",
+     "platform": "Hacker News",
+     "published": "2026-12-19",
+     "url": "https://news.ycombinator.com/item?id=50962809"
+    }
+   ]
+  },
+  {
+   "title": "HN 网友自述付最高档 LinkedIn Premium 查看「服务咨询」队列后名单秒空，靠信用卡拒付拿到退款",
+   "summary": "Hacker News 用户 neya 发帖称，其个人主页 Services 收到多条服务咨询通知，但平台改为仅付费会员可查看列表；收到通知约 10 分钟后升级最高档 Premium，队列却瞬间清空。其称 AI 客服拒绝转人工、退款页报错，最终向发卡行发起信用卡拒付后 LinkedIn 客服才同意退款。该帖为单方网友经验，尚未获 LinkedIn 回应；热评补充此类服务咨询多为平台群发的低质量线索。",
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "neya",
+     "platform": "Hacker News",
+     "published": "2026-12-19",
+     "url": "https://news.ycombinator.com/item?id=50968901"
+    }
+   ]
+  }
+ ]
+}
