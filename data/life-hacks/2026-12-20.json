@@ -1,0 +1,74 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-20",
+ "status": "已检查 Reddit（官方 JSON/RSS 403、arctic-shift 滞后约 55 小时，已改用网页端）、HN、X、YouTube；收录 3 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "网站弹窗点「全部拒绝（Reject all）」并不靠谱：40,215 个网站实测中，按钮生效后仍有 41.9% 继续加载追踪器",
+   "summary": "OpenDingo 于 2026 年 11–12 月从欧盟测试 40,215 个网站，其中 13,235 个弹出 Cookie 同意框；在确认「Reject all」点击生效的 9,260 个网站中，仍有 41.9%（3,877 个）继续加载知名追踪服务（已排除标明 consent denied 的标签与无 Cookie 统计），包括 Google 广告（15.1%）、Google Analytics（14.9%）和 Meta Pixel（8.2%），另有 50% 在用户做选择前就已加载，2.2% 甚至在拒绝后仍向 Google 上报已同意。HN 184 条评论中，技术派反驳称部分网站只是把拒绝状态存在 localStorage（如 TCF 框架）供脚本读取，加载脚本未必等同违规写入 Cookie；反对派则认为普通用户无法核查，弹窗形同走过场。结论可信度高，但实测基于欧盟 IP，且脚本加载与实际写 Cookie 存在口径边界。",
+   "url": "https://opendingo.com/research/2026-11-popular-websites",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "OpenDingo",
+     "platform": "研究报告",
+     "published": "2026-12-19",
+     "url": "https://opendingo.com/research/2026-11-popular-websites"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-19",
+     "url": "https://news.ycombinator.com/item?id=50961743"
+    }
+   ]
+  },
+  {
+   "title": "魔力擦（纳米海绵）手感软但本质是极细砂纸：原厂明确禁止用于亮面、不锈钢家电和不粘锅涂层",
+   "summary": "X 清洁账号 @TheCleaningGuyy（162 赞、19 评）提醒，魔力擦（三聚氰胺泡沫）靠物理微研磨去污，只蘸水就能清除哑光墙面与踢脚线的擦痕和蜡笔印，但会把亮面或带保护涂层的表面磨毛失光；评论区多位保洁从业者和用户分享了擦毁亮面烤漆橱柜门、不锈钢和车衣贴膜的经历。核查魔力擦原厂 Mr. Clean（宝洁）官方页面，明确列出不建议用于高光（high gloss）、抛光、深色、拉丝（brushed）、缎面（satin）、实木/抛光木、铜、不锈钢家电、不粘锅涂层与车漆，接触食物表面擦后必须冲洗，且不可与含氯漂白剂混用。来源与结论均已核实。",
+   "url": "https://x.com/TheCleaningGuyy/status/2134306512478572564",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "@TheCleaningGuyy",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/TheCleaningGuyy/status/2134306512478572564"
+    },
+    {
+     "author": "Mr. Clean",
+     "platform": "官方说明",
+     "published": "",
+     "url": "https://www.mrclean.com/en-us/how-to/kitchen/say-goodbye-to-stove-grease"
+    }
+   ]
+  },
+  {
+   "title": "日式咖喱从零磨香料反而难还原：热评揭秘它本是成品咖喱粉出身，S&B 官方也证实日版红罐与出口版配方不同",
+   "summary": "Reddit r/Cooking（281 赞、175 评）讨论「日式咖喱的香料配方」时，702 赞最高评指出几乎所有人做日式咖喱都直接使用成品咖喱块或 S&B 红罐咖喱粉；热评追溯日式咖喱源自英国海军成品咖喱粉、1923 年由 S&B 在日本本土化，有网友评价从零配粉性价比仅「0.2/10」。评论区同时争论日本本土红罐与出口版香料数差异。核查 S&B 日本与全球官网：1950 年沿用至今的日本本土「赤缶（红罐）」含 30 余种香料并经焙煎熟成，而 2016 年 S&B 专门另行调配了「出口专用版（for export only）S&B 咖喱粉」。注：网友所称「34 种 vs 少一半」的具体种数对比官网未公开，仅核实两者确为不同配方。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1yodda0/what_spices_are_in_japanese_curry/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/Cooking",
+     "platform": "Reddit",
+     "published": "2026-12-19",
+     "url": "https://www.reddit.com/r/Cooking/comments/1yodda0/what_spices_are_in_japanese_curry/"
+    },
+    {
+     "author": "S&B Foods",
+     "platform": "全球官网",
+     "published": "",
+     "url": "https://www.sbfoods-worldwide.com/currypowder/"
+    },
+    {
+     "author": "エスビー食品",
+     "platform": "日本官网",
+     "published": "",
+     "url": "https://www.sbfoods.co.jp/akakan/about/"
+    }
+   ]
+  }
+ ]
+}
