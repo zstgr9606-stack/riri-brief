@@ -1,0 +1,34 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-20",
+ "status": "采集窗口 2026-12-19 07:00 至 2026-12-20 07:00（北京时间）。已核查 9 位追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、Dwarkesh / Lex Fridman / Lenny's / All-In / a16z 播客源及 BG2 / No Priors / YC / Moonshots / Joe Rogan、官方实验室博客与中文原创专访检索，所有已查一手来源读取正常。本期共收录 1 条；黄仁勋、Sam Altman、Dario Amodei、Demis Hassabis、Andrej Karpathy、Satya Nadella、扎克伯格及 Peter Thiel、Brian Chesky、张一鸣、梁文锋在窗口内无新增可核实重要一手观点（已剔除旧闻重传、窗口前访谈及纯产品促销短帖）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "马斯克批评 Anthropic 限制大模型预训练研究：安全护栏误伤面过大，未来几乎所有软件都会用到 AI",
+   "summary": "核心判断：马斯克认为，Anthropic 针对 AI 研究设定的“安全护栏”在历史上波及面过大，不仅影响直接竞争对手，还会误伤非竞争性的科研与开发工作；由于未来几乎所有软件都将内置 AI，这类限制若不谨慎管控，将对整个技术开发群体产生负面影响。原话：“In the past, the blast radius of these “safeguards” has been way too large... Pretty much anything in the future that uses software will also use AI, so this policy risks negatively affecting anyone doing technology development if not carefully managed.”（“过去，这些‘安全护栏’的波及面实在太大……未来几乎所有使用软件的领域都会同时用到 AI，因此这项政策若不谨慎管理，就有可能对任何从事技术开发的人造成负面影响。”）上下文与事实/预测区分：该回复发布于北京时间 2026-12-19 12:58，系直接回应 Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 同日 10:49 发布的政策说明。事实部分：Anthropic 宣布自下一代 Opus 模型起，将在公开版本中拦截大语言模型（LLM）预训练研究并自动回退至旧版模型，且自 Claude Fable 5.2 起已通过训练调整放缓公开模型在 LLM 研发能力上的进步速度；McCandlish 承认拦截机制存在误判可能，并说明 Anthropic 内部研究模型不受此限制。马斯克在回复中举出 Epic Games CEO Tim Sweeney（@TimSweeneyEpic）此前因从事数学研究被封号的例子，Sweeney 随后也在同一帖下批评该举措意在限制竞争而非安全。判断与限定条件：“未来几乎所有软件都会使用 AI”及“可能负面影响所有技术开发者”属于马斯克基于行业趋势作出的预判与风险警告，并附有“if not carefully managed（若不谨慎管理）”的前提条件；同时需注意其本人作为竞争对手 xAI 创始人的立场背景。",
+   "url": "https://x.com/elonmusk/status/2134151355094782252",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/elonmusk/status/2134151355094782252"
+    },
+    {
+     "author": "Sam McCandlish",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/Sam_McCandlish/status/2134118897267728668"
+    },
+    {
+     "author": "Sam McCandlish (Anthropic)",
+     "platform": "官方博客",
+     "published": "2026-12-18",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+   ]
+  }
+ ]
+}
