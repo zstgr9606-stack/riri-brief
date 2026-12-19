@@ -1,0 +1,84 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-20",
+ "status": "已检查 8 个来源，7 个正常（微信微小榜快照已更新至 2026-12-19）；Reddit 异常（官方 JSON 403、RSS 429、arctic-shift 索引滞后至 12-17 无 24 小时内新帖）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Anthropic 宣布下一代 Opus 模型将封锁大语言模型预训练研究，引发开发者社区强烈反弹",
+   "summary": "Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 12-18 发文宣布，从下一代 Opus 模型起将封锁大语言模型（LLM）预训练相关研究请求，并已自 Claude Fable 5.2 起调整公开发布模型的训练方式以放缓其 LLM 研发能力增速，使其不显著超出 Claude Opus 5.5。官方称非 LLM 机器学习不受目标限制但可能误伤，被拦用户可退回旧版模型；具体判定边界与误伤率尚未公开。该政策 12-19 在 Hacker News 引发强烈争议（榜首帖 1748 分、抗议许可证 MITNC-1.0 排第 2 获 1489 分）。",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Sam McCandlish（Anthropic）",
+     "platform": "anthropic.com",
+     "published": "2026-12-18",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "author": "the-shop",
+     "platform": "github.com",
+     "published": "2026-12-19",
+     "url": "https://github.com/the-shop/mitnc"
+    }
+   ]
+  },
+  {
+   "title": "美国最高法院与司法部就 2022 年《多布斯案》泄密调查陷入秘密对峙（转述，未读到《纽约时报》原文）",
+   "summary": "据福克斯新闻 12-19 转引《纽约时报》报道，美国最高法院内部法律顾问 Ethan Torrey 于 10 月 23 日签署机密备忘录，以「司法审议特权」为由限制现任和前任法官助理及工作人员向联邦检方披露 2022 年堕胎权判决草案泄密案相关信息，并保留对大陪审团传票提出异议的权利；大法官们还罕见聘请外部律师 Beth Wilkinson 应对司法部。已读福克斯新闻转述，《纽约时报》原文及机密备忘录全文未读到；最高法院与华盛顿联邦检察官办公室均拒绝置评。",
+   "url": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Brittany Miller（Fox News）",
+     "platform": "foxnews.com",
+     "published": "2026-12-19",
+     "url": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report"
+    }
+   ]
+  },
+  {
+   "title": "特朗普就对华芯片出口管制称先进芯片「产自中国（台湾）」，台当局外事部门反驳称说法失实",
+   "summary": "据《海峡时报》12-19 援引法新社报道，美国总统特朗普 12-18 谈及对华先进半导体出口管制时称「这些芯片产自台湾，准确地说是产自中国」；台湾外事部门 12-19 回应称该说法「失实」，表示「台湾制造」代表其长期技术积累与国际信誉，将继续向美方及盟友说明。已读《海峡时报》所发法新社通稿，未读到白宫完整实录及台外事部门公告原文。",
+   "url": "https://www.straitstimes.com/asia/east-asia/taiwan-rejects-trumps-remarks-on-made-in-china-ai-chips",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "AFP（The Straits Times）",
+     "platform": "straitstimes.com",
+     "published": "2026-12-19",
+     "url": "https://www.straitstimes.com/asia/east-asia/taiwan-rejects-trumps-remarks-on-made-in-china-ai-chips"
+    }
+   ]
+  },
+  {
+   "title": "美国加州一警官被控六项重罪：检方称其两年内滥用 Flock 自动车牌识别系统查询前妻行踪逾千次（据《洛杉矶时报》报道，检方原声明未读）",
+   "summary": "据《洛杉矶时报》12-18 报道（12-19 更新）援引加州奥兰治县地方检察官办公室声明，新港滩（Newport Beach）43 岁警官 Erik Geoffroy 涉嫌于 2024 年 6 月至 2026 年 6 月离婚期间，在无合法执法目的下使用警局 Flock 自动车牌识别系统（ALPR）账户查询前妻及女儿所驾 4 辆车车牌逾 1000 次，被控 6 项计算机访问与欺诈重罪。目前为检方起诉指控阶段，尚未经法院定罪；检方原始新闻稿未读到。",
+   "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Iris Kwok（Los Angeles Times）",
+     "platform": "latimes.com",
+     "published": "2026-12-18",
+     "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege"
+    }
+   ]
+  },
+  {
+   "title": "市场监管总局发布牛羊肉掺假定量检验新方法，可准确测出猪、鸭、鸡源性成分具体含量（据澎湃新闻报道，总局原公告未读）",
+   "summary": "据澎湃新闻 12-19 报道，市场监管总局近日发布 2025 年「揭榜挂帅」技术攻关成果《食品补充检验方法 牛羊肉及其制品中猪鸭鸡源性成分的测定》，采用「核基因单拷贝定量法」准确测出牛羊肉制品中猪、鸭、鸡肉的具体含量，弥补此前定性 PCR 检测无法区分「人为故意掺假」与「微量交叉污染」的执法短板。市场监管总局官方公告原文及实施细则未读到。",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34738205",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "澎湃新闻",
+     "platform": "thepaper.cn",
+     "published": "2026-12-19",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34738205"
+    }
+   ]
+  }
+ ]
+}
