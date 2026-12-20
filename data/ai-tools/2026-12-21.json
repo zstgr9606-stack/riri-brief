@@ -1,0 +1,108 @@
+{
+ "bot": "AI Tools",
+ "date": "2026-12-21",
+ "status": "已检查 Hacker News Show HN、GitHub、Product Hunt Atom 和 X；Product Hunt 网页、There's An AI For That、Futurepedia 返回 403，PH 候选取不到票数未收。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "chonk.cpp 给 llama.cpp 加上专家缓存：在 24 GB 的 RTX 3090 上跑放不进显存的稀疏混合专家模型，作者测得约 108 token/s",
+   "summary": "开发者 V3sr 针对权重超过显存的稀疏混合专家模型，给 llama.cpp 写了 CUDA 扩展：把常用专家缓存在显存里，让专家数据经 PCIe 的传输和计算重叠，并配合投机解码；README 写明建议主机内存 64 GB 以上，MIT 许可。12 月 21 日查看时 Hacker News 420 分、118 条评论，GitHub 290 个星标、23 个 fork；同日 GitHub 三个 Release 的安装包下载合计 1001 次（不含校验文件，下载次数不是用户数），108.2 token/s 为作者自报。",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "label": "关注度 12/21 观察，下载数为 GitHub 计数，速度作者自报",
+   "sources": [
+    {
+     "author": "V3sr",
+     "platform": "GitHub",
+     "published": "2026-12-18",
+     "url": "https://github.com/V3sr/chonk.cpp"
+    },
+    {
+     "author": "V3sr",
+     "platform": "Hacker News",
+     "published": "2026-12-19",
+     "url": "https://news.ycombinator.com/item?id=50956530"
+    }
+   ]
+  },
+  {
+   "title": "Canvas Browser 把网页铺在无限画布上：按住 Option 点链接，新页面开在来源旁边，缩小就能看到整条浏览路径",
+   "summary": "独立开发者 João da Maia Jorge 做了 Canvas Browser：不开标签页，把网页放在无限画布上，页面可拖动和缩放，按空格进入 Focus mode 像普通浏览器一样浏览；官网写明只支持 macOS 15 及以上的 Apple 芯片，并标明不是 AI 浏览器。12 月 21 日查看时 Hacker News 377 分、169 条评论；暂无公开的使用或收入数据。",
+   "url": "https://canvasbrowser.io/",
+   "label": "关注度 12/21 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "João da Maia Jorge",
+     "platform": "官网",
+     "published": "",
+     "url": "https://canvasbrowser.io/"
+    },
+    {
+     "author": "johndamaia",
+     "platform": "Hacker News",
+     "published": "2026-12-20",
+     "url": "https://news.ycombinator.com/item?id=50975131"
+    }
+   ]
+  },
+  {
+   "title": "The Wisdom Table 让你带一个真实问题，从 79 个声音里选最多十个，听它们一起回答并总结哪里一致、哪里不同",
+   "summary": "作者 pmandelstein 在 HN 帖中自称 80 岁、不是程序员，在 iPad 上和 Claude 对话做出 The Wisdom Table：可以追问、让某一个声音多讲，或总结桌上的一致与分歧；作者说明回复是 AI 想象的，不是原话，站点无账号、不保存回答。12 月 21 日查看时 Hacker News 510 分、154 条评论；暂无公开的使用或收入数据。",
+   "url": "https://wisdomtable.ai/",
+   "label": "关注度 12/21 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "The Wisdom Table",
+     "platform": "官网",
+     "published": "",
+     "url": "https://wisdomtable.ai/"
+    },
+    {
+     "author": "pmandelstein",
+     "platform": "Hacker News",
+     "published": "2026-12-17",
+     "url": "https://news.ycombinator.com/item?id=50927560"
+    }
+   ]
+  },
+  {
+   "title": "Supergif 用每个像素的压缩成本来选颜色，仍输出标准 GIF89a，作者在 11 段测试片段上测得比常见编码器小 26–32%",
+   "summary": "开发者 Jordan Fulghum 用 Rust 从头写了 GIF 编码器 Supergif，提供 macOS 和 Linux 预编译包，也可通过 Homebrew 安装；查看仓库时未见许可证文件。12 月 21 日查看时 Hacker News 159 分、39 条评论，GitHub 122 个星标、2 个 fork；同日 v0.1.0 安装包下载合计 35 次（不含校验文件，下载次数不是用户数），26–32% 为作者自报基准。",
+   "url": "https://github.com/jordanful/supergif",
+   "label": "关注度 12/21 观察，下载数为 GitHub 计数，压缩比例作者自报",
+   "sources": [
+    {
+     "author": "Jordan Fulghum",
+     "platform": "GitHub",
+     "published": "2026-12-18",
+     "url": "https://github.com/jordanful/supergif"
+    },
+    {
+     "author": "jordanf",
+     "platform": "Hacker News",
+     "published": "2026-12-18",
+     "url": "https://news.ycombinator.com/item?id=50950997"
+    }
+   ]
+  },
+  {
+   "title": "ESP-DECT 把约 5 美元的 ESP32-S3 的 Wi-Fi 射频改成 DECT 基站，普通无绳电话能注册并通话，但这个射频没有 DECT 型号核准",
+   "summary": "ESP-DECT 把 ESP32-S3 的 Wi-Fi 射频当作软件无线电调到 DECT 频段，电脑上的桥接程序可把通话接到回声测试、网络电台、Home Assistant Assist 或 SIP 账号；README 写明目前只在一套硬件上测过，AGPL-3.0 开源。12 月 21 日查看时 Hacker News 148 分、49 条评论，GitHub 140 个星标、7 个 fork；暂无公开的使用或收入数据。",
+   "url": "https://github.com/ESP-DECT/esp-dect",
+   "label": "关注度 12/21 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "ESP-DECT",
+     "platform": "GitHub",
+     "published": "2026-12-20",
+     "url": "https://github.com/ESP-DECT/esp-dect"
+    },
+    {
+     "author": "coderion",
+     "platform": "Hacker News",
+     "published": "2026-12-20",
+     "url": "https://news.ycombinator.com/item?id=50972864"
+    }
+   ]
+  }
+ ]
+}
