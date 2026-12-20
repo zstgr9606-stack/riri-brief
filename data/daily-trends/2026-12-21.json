@@ -1,0 +1,63 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-21",
+ "status": "已检查 8 个来源，7 个正常（微信微小榜快照已更新至 2026-12-20）；Reddit 异常（官方 JSON/RSS 连接超时、再次请求 403、arctic-shift 索引仍停在 12-17，无 24 小时内数据）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "🔄 更新 黑龙江对哈尔滨宰销濒死病猪事件提级调查：60 人被采取刑事强制措施，15 人被批捕",
+   "summary": "新华社哈尔滨 12-20 18:30 电，记者从黑龙江省有关方面获悉，黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题已进行提级调查；公安机关已对涉案人员采取刑事强制措施 60 人，检察机关已批准逮捕 15 人，黑龙江省纪委监委对该事件立案审查调查，已对 5 人采取留置措施。",
+   "url": "https://www.xinhuanet.com/20261220/974655a58d7d458f9bde51ecb17bdb93/c.html",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "新华社",
+     "platform": "新华网",
+     "published": "2026-12-20",
+     "url": "https://www.xinhuanet.com/20261220/974655a58d7d458f9bde51ecb17bdb93/c.html"
+    },
+    {
+     "author": "联合早报",
+     "platform": "zaobao.com.sg",
+     "published": "2026-12-20",
+     "url": "https://www.zaobao.com.sg/news/china/story20261220-10181741"
+    }
+   ],
+   "new_since": "相比 12-18 收录的「国务院食安办挂牌督办」：黑龙江省委、省政府对该事件提级调查；公安机关对涉案人员采取刑事强制措施 60 人，检察机关批准逮捕 15 人；黑龙江省纪委监委立案审查调查，对 5 人采取留置措施。",
+   "prior": [
+    {
+     "title": "12-18 国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办",
+     "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261217_6490404.htm"
+    }
+   ]
+  },
+  {
+   "title": "特朗普称 2026 年选举舞弊与外国干预报告已提交，但目前仍属机密（据《纽约邮报》报道，Truth Social 原帖未读）",
+   "summary": "据《纽约邮报》12-20 报道，特朗普周日在 Truth Social 发文称已「按时提交」一份关于选举舞弊和外国选举干预的报告，称其「全面且高度准确」，「目前暂时保密，将在适当时候解密」。报道称他未给出任何调查结果、报告作者或解密时间，也未说明是否就是国家情报总监办公室 12-18 称已完成的 2026 年中期选举外国干预评估。已读《纽约邮报》报道，特朗普原帖未读。",
+   "url": "https://nypost.com/2026/12/20/us-news/trump-says-election-fraud-report-is-complete-but-keeps-it-classified",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Thomas English（New York Post）",
+     "platform": "nypost.com",
+     "published": "2026-12-20",
+     "url": "https://nypost.com/2026/12/20/us-news/trump-says-election-fraud-report-is-complete-but-keeps-it-classified"
+    }
+   ]
+  },
+  {
+   "title": "TikTok 欧洲、英国新服务条款将允许用用户内容训练 AI，2027-01-14 生效（转述，未读到 TikTok 条款原文）",
+   "summary": "据 FourWeekMBA 12-20 对比 TikTok 条款，面向欧洲经济区、英国和瑞士的新服务条款自 2027-01-14 生效，用户内容许可用途新增「训练、测试和改进我们的 AI 产品、机器学习模型和算法」，许可对象新增 TikTok USDS（运营美国版 TikTok 的合资公司），并覆盖用户向 AI 功能输入或生成的内容；2026 年 7 月版欧洲条款没有 AI 相关措辞。据该文，美国版条款自 2026-07-15 已有类似的机器学习训练条款；条款未说明哪些平台设置能限制 AI 训练。已读 FourWeekMBA 转述，TikTok 欧洲条款原文未读到。",
+   "url": "https://fourweekmba.com/ai-tiktoks-new-eu-and-uk-terms-let-it-train-ai-on-your-posts/",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Gennaro Cuofano（FourWeekMBA）",
+     "platform": "fourweekmba.com",
+     "published": "2026-12-20",
+     "url": "https://fourweekmba.com/ai-tiktoks-new-eu-and-uk-terms-let-it-train-ai-on-your-posts/"
+    }
+   ]
+  }
+ ]
+}
