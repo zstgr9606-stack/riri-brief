@@ -1,0 +1,88 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-21",
+ "status": "已检查 6 个平台，5 个正常（X、Hacker News、GitHub、Product Hunt/hunted.space、YouTube）；部分信源读取失败：Reddit（官方 JSON、RSS、old.reddit 均连接超时，arctic-shift 索引滞后至 12-17 无 24 小时内新帖）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Perplexity 可从 Claude Code、Codex 等导入项目、Skills 和连接器",
+   "summary": "Perplexity 开发者账号于北京时间 12 月 21 日发帖称，可把 Claude Code 和 Codex 的配置搬进 Perplexity for Engineering，导入 chats、skills 和远程 MCP 服务器配置；CLI 运行「perplexity computer import」，Mac 应用在设置中选择 Import。Perplexity 主账号同日的说法是导入 projects、skills 和 connectors。两条官方帖对能否导入聊天记录表述不一；第三方 ithinkdiff 称聊天记录不导入，Perplexity 帮助中心页面未能读取。功能为官方自报。",
+   "url": "https://x.com/perplexitydevs/status/2134753861047099597",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Perplexity Developers",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/perplexitydevs/status/2134753861047099597"
+    },
+    {
+     "author": "Perplexity",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/perplexity_ai/status/2134758004881031382"
+    }
+   ]
+  },
+  {
+   "title": "OpenRouter MCP 支持异步任务：生图、语音、视频和批量请求不再卡住智能体当前回合",
+   "summary": "OpenRouter 于北京时间 12 月 20 日发帖称，其 MCP 服务器支持 MCP Async Tasks，智能体生成图片、语音、视频或提交批量请求时不必阻塞当前回合，也不会触发 HTTP 超时，且无需改配置。官方文档说明：声明该扩展的客户端（包括 Claude 网页版、桌面版和 Claude Code）会自动使用异步任务；使用旧版 MCP 协议的客户端（如 Codex CLI、Cursor、OpenCode）仍同步返回。效果为官方说明，未见独立实测。",
+   "url": "https://x.com/OpenRouter/status/2134437387875045552",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenRouter",
+     "platform": "X",
+     "published": "2026-12-20",
+     "url": "https://x.com/OpenRouter/status/2134437387875045552"
+    },
+    {
+     "author": "OpenRouter",
+     "platform": "OpenRouter 文档",
+     "published": "",
+     "url": "https://openrouter.ai/docs/mcp-server"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI 称未发布的内部模型证明了 Birch–Swinnerton-Dyer 秩猜想（千禧年大奖难题之一）",
+   "summary": "OpenAI 的 openai/math 仓库于北京时间 12 月 20 日合并 12 月 19 日批次，新增 4 篇手稿，称证明了有理数域上每条椭圆曲线的 Birch–Swinnerton-Dyer 秩猜想等结果；仓库说明这些结果由未公开的内部模型产生，宜视为原始研究数据。其中关于有理数域的秩结果，一般情形下首项系数仍未确定。The Verge 报道称该结果尚无独立验证；Clay 数学研究所规定候选解答须发表并经至少两年审视。截至北京时间 12-21 07:29，HN 讨论 373 分 / 277 评。",
+   "url": "https://github.com/openai/math/blob/main/history.md",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI",
+     "platform": "GitHub（openai/math）",
+     "published": "2026-12-20",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-20",
+     "url": "https://news.ycombinator.com/item?id=50972208"
+    }
+   ]
+  },
+  {
+   "title": "🔁 补看：研究者称曾在未登录状态下收到他人 Gemini 对话标题的实时推送，Google 已于 11 月修复",
+   "summary": "安全研究者 Paul Koeck 撰文称，未登录的浏览器订阅 Gemini 任务更新所用的 Google Punctual 通知流时，能收到其他账号对话的标题和 ID；他称自己只统计事件数量，没有阅读他人标题。文中时间线：9 月 7 日报告，Google 11 月 19 日标记为已修复，他 11 月 28 日复测确认，奖励 31,337 美元。原文于 12 月 19 日发布（超过 24 小时），12 月 21 日凌晨登上 Hacker News 前列（截至北京时间 12-21 07:29 为 269 分 / 78 评），因此补看。泄露范围与影响为研究者自述。",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Paul Koeck",
+     "platform": "paul.koeck.dev",
+     "published": "2026-12-19",
+     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-21",
+     "url": "https://news.ycombinator.com/item?id=50980867"
+    }
+   ]
+  }
+ ]
+}
