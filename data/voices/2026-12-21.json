@@ -1,0 +1,54 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-21",
+ "status": "采集窗口 2026-12-20 07:00 至 2026-12-21 07:00（北京时间）。已核查追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人站点或博客、Dwarkesh / Lex Fridman / Lenny's / All-In / a16z / No Priors / YC / Moonshots / Joe Rogan 公开更新、BG2 的 X 公开账号，以及 OpenAI / Anthropic / Google DeepMind / NVIDIA 官方博客和中文原创专访检索。BG2 的 RSS 地址返回 404，已改查其 X 账号，窗口内无新节目。本期共收录 2 条。Sam Altman 在窗口内转发式分享了 Birch–Swinnerton-Dyer 相关论文链接，但本人没有给出可单独收录的判断；Demis Hassabis 的帖子是个人活动回顾。黄仁勋、Dario Amodei、Andrej Karpathy、扎克伯格，以及 Peter Thiel、Brian Chesky、张一鸣、梁文锋，在窗口内无新增可核实重要一手观点。Dwarkesh 于窗口内发布的一条 YouTube Shorts 未能确认讲话人，未收录。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Satya Nadella：AI 正在改写网络安全的攻防成本，防守方需要结构性优势，而不是每次模型升级都再付一笔「税」",
+   "summary": "核心判断：Satya Nadella 认为，AI 正在形成网络安全的新规律：模型到处发现漏洞，系统被攻破的速度快于被修好的速度；过去需要国家级能力的持续攻击，现在可能只需向 AI 智能体发一条简单消息。他主张从根本上改变攻防平衡，让防守方获得结构性优势，而不是让其他经济主体在前沿模型每次变强时，为维持原有安全水平支付越来越高的成本。原话：“The reality is that there is a new physics of cyber. AI models are finding vulnerabilities everywhere, and things are getting broken faster than they can be fixed.”（“现实是，网络安全出现了新的规律。AI 模型正在到处发现漏洞，系统被破坏的速度快于被修复的速度。”）他又写道：“We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before.”（“我们都应当警惕这样一种世界：每当一家前沿实验室发布更强大的模型，企业就得多付钱，才能维持和前一天一样的安全水平。”）上下文：这是他在北京时间 2026-12-20 23:36 于 X 发布的长文《The asymmetry of fire and new physics of cyber》。文章从摩根大通 CEO Jamie Dimon 把企业向前沿 AI 实验室购买网络防御比作“向纵火者买灭火器”说起。Nadella 表示理解这种不满，并把它连到更大的担忧：随着 AI 进步，我们是不是在破坏比建设更多的东西。他借用 Michael Nielsen 关于一根火柴的成本与社会每年防火开支之间不对称的说法，认为人类用了几个世纪才形成炉灶、防火规范、消防部门和保险，而面对 AI 没有这么多时间。他提出三件事。第一，给防守方领先时间：限制最具危害能力的扩散，让防守方获得可信的早期使用权限，同时限制恶意使用；政府也应通过外交和国家安全渠道表明攻击会有后果，并打击网络犯罪。第二，降低这笔“税”：建设能够混合调用多家前沿模型、并按算力成本而非高毛利 token 计价的防御系统，这需要行业标准和市场激励。第三，让数字资产进入新的运行状态：通过网络隔离降低对攻击者的可见性，通过更快发现漏洞、更快打补丁和密码敏捷性降低脆弱性，并用 AI 缩短响应时间，同时避免引入新的内部人风险。事实与判断：Dimon 的比喻是 Nadella 转述的近期说法。“攻击门槛已经下降”“关键补丁的测试窗口可能从一周缩短到几分钟”是他对当前态势的判断。“按算力成本、调度多家前沿模型的网络防御系统”是他提出的设想，文中写明需要行业标准和市场激励，并不是已经落地的安排。文末他说，人类学会用火是靠更好地约束它；这一次，必须在火已经烧起来的时候修建炉灶和防火规范。",
+   "url": "https://x.com/satyanadella/status/2134674194805731805",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Satya Nadella",
+     "platform": "X",
+     "published": "2026-12-20",
+     "url": "https://x.com/satyanadella/status/2134674194805731805"
+    },
+    {
+     "author": "Satya Nadella",
+     "platform": "X 长文",
+     "published": "2026-12-20",
+     "url": "https://x.com/satyanadella/article/2134674194805731805"
+    }
+   ]
+  },
+  {
+   "title": "马斯克说明 Grok Bot 用量限制：收入至少打平，或允许用失败案例改进；所谓训练是从出错处修 bug",
+   "summary": "核心判断：马斯克把 Grok Bot 的用量限制解释为一条经营原则：收入至少达到盈亏平衡，或者用户允许用其数据改进产品。他认为，既亏钱、又不能用数据把产品做得更好，是不可持续的。同日稍后他补充限定：“用你的数据训练”在 Grok Bot 这里，是指找出 Bot 出错或未能完成任务的情况并修复缺陷，而不是再收集大量已经做对的交互。原话：“Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data. Both losing money AND not being able to train to make Grok better is obviously unsustainable.”（“关于 Grok Bot 的用量限制，我们遵循的原则是：要么收入至少达到盈亏平衡，要么用户必须允许 Grok 用这些数据训练。既亏钱，又不能通过训练让 Grok 变得更好，显然不可持续。”）补充原话：“‘Training on your data’ in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes. It’s like Tesla FSD: We don’t need another million easy examples where the AI/SI gets everything right. What we need to improve Grok Bot are cases where it got something wrong or failed to complete a task, so that we can fix the bug.”（“在 Grok Bot 这里，‘用你的数据训练’实际上只是指在 Bot 犯错时弄清该修什么。这就像 Tesla FSD：我们不需要再多一百万个已经全部做对的简单样本。改进 Grok Bot 需要的是它做错或没能完成任务的案例，好让我们修复这个缺陷。”）上下文：原则帖发布于北京时间 2026-12-20 07:28。同日北京时间 10:21，他回复一位自称股东、主张出售该产品的用户：“Hey genius, we can’t both lose money ANd get zero training data. Hello?”（“我们不能既亏钱，又完全拿不到训练数据。”）解释训练含义的帖子发布于北京时间 2026-12-20 23:23。北京时间 2026-12-21 02:31，他还说本周三将与 SpaceX 团队做一小时问答，讨论如何让 Bot 更有用。事实与判断：用量限制所依据的“收入打平或允许训练”，是他陈述的现行原则。“不可持续”是他的经营判断。把训练限定为排查失败案例，是他本人对数据用途的说明，不是第三方审计结论。",
+   "url": "https://x.com/elonmusk/status/2134430783687499789",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk",
+     "platform": "X",
+     "published": "2026-12-20",
+     "url": "https://x.com/elonmusk/status/2134430783687499789"
+    },
+    {
+     "author": "Elon Musk",
+     "platform": "X",
+     "published": "2026-12-20",
+     "url": "https://x.com/elonmusk/status/2134671113447731499"
+    },
+    {
+     "author": "Elon Musk",
+     "platform": "X",
+     "published": "2026-12-20",
+     "url": "https://x.com/elonmusk/status/2134474130070389141"
+    }
+   ]
+  }
+ ]
+}
