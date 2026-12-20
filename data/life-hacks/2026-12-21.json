@@ -1,0 +1,68 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-21",
+ "status": "已检查 Reddit（官方 JSON/RSS 失败、arctic-shift 滞后约 77 小时，已改用网页抓取读取）、HN、X、YouTube；收录 3 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "米饭在电饭煲「保温」里放一两天，风险不在时间而在温度：热评称说明书允许 72 小时，但象印官方写的是建议 12 小时内吃完、勿超 24 小时",
+   "summary": "Reddit r/Cooking（127 赞、86 评）讨论电饭煲保温能开多久。371 赞最高评称自己的象印说明书允许保温最长 72 小时，有人回复说上限主要因为米饭变干、口感变差；一位网友实测保温 6 小时后米饭内部约 61–63°C。也有人坚持最多 24 小时。象印美国 FAQ 写多数型号最长 12 小时，象印中国官网写建议 12 小时内吃完、勿超 24 小时；「72 小时」未找到对应说明书原文。USDA 指出热食应保持在 140°F（60°C）以上。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1ypdkah/rice_cookers_how_long_do_you_leave_rice_on_the/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/Cooking",
+     "platform": "Reddit",
+     "published": "2026-12-20",
+     "url": "https://www.reddit.com/r/Cooking/comments/1ypdkah/rice_cookers_how_long_do_you_leave_rice_on_the/"
+    },
+    {
+     "author": "象印",
+     "platform": "象印中国官网",
+     "published": "",
+     "url": "https://www.zojirushi-china.com/additionals/qa/"
+    },
+    {
+     "author": "USDA FSIS",
+     "platform": "官方说明",
+     "published": "",
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/danger-zone-40f-140f"
+    }
+   ]
+  },
+  {
+   "title": "洗手池拆了存水弯还反复发臭：热评指出多数人漏掉的是溢水孔后面的溢水通道",
+   "summary": "Reddit r/CleaningTips（42 赞、58 评）中，楼主说卫生间洗手池用小苏打加醋、刷缝、拆存水弯后仍反复发臭，并在溢水孔相连处见过黏液。评论称浴室洗手池最易被忽略的是溢水通道，建议从排水口一侧用细瓶刷向上刷，再冲热水和洗洁精；另一位网友说按水管工建议往溢水通道倒白醋后解决。也有人认为与天然皂、洗手液形成的黏膜有关。以上为网友经验，未经验证。",
+   "url": "https://www.reddit.com/r/CleaningTips/comments/1ypfxk9/sink_drain_smells_bad_recurs_no_matter_how_i_clean/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/CleaningTips",
+     "platform": "Reddit",
+     "published": "2026-12-20",
+     "url": "https://www.reddit.com/r/CleaningTips/comments/1ypfxk9/sink_drain_smells_bad_recurs_no_matter_how_i_clean/"
+    }
+   ]
+  },
+  {
+   "title": "Blundstone 切尔西靴多数款是注塑一体底，官方称通常无法成功换底；可换底的是 Heritage 与 Classics Retread 系列",
+   "summary": "Reddit r/BuyItForLife（16 赞、98 评）讨论 Blundstone 是否耐穿。支持者称一双穿了 7–8 年；反对者称质量下滑，多人指出鞋底直接模压、磨坏后不能换底，并改推 Redback、Canada West 等可换底品牌，也有一人说自己的换过底。Blundstone 美国客服官方页面写明：多数鞋底为聚氨酯注塑，通常无法成功换底；Heritage 系列采用固特异缝制可换底，Classics Retread 的外层鞋纹可由鞋匠更换。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1ypf0v5/blundstone_chelsea_boots/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/BuyItForLife",
+     "platform": "Reddit",
+     "published": "2026-12-20",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1ypf0v5/blundstone_chelsea_boots/"
+    },
+    {
+     "author": "Blundstone",
+     "platform": "官方客服",
+     "published": "",
+     "url": "https://support.blundstone.com/hc/en-us/articles/5476244652569-Are-Blundstones-resoleable"
+    }
+   ]
+  }
+ ]
+}
