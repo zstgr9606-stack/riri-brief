@@ -1,0 +1,88 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-22",
+ "status": "已检查 X、Hacker News、Product Hunt、YouTube，收录 4 条；Reddit（403/429/500）与 Indie Hackers（403）直连受阻，经检索回退未发现近 24 小时达门槛条目",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Stripe 后台上线 AI 代理交易识别：商家可直接筛选 AI 下单并在 Radar 设置放行或拦截规则",
+   "summary": "Stripe 宣布商家现可在 Stripe Dashboard 通过 is_agent_transaction=true 查看哪些 AI 代理在自家业务完成付款。官方文档说明，系统综合代理支付凭证（共享支付令牌 SPT、代理专用卡等）、Stripe.js / Radar.js 浏览器信号及 Web Bot Auth 加密签名识别代理下单，并在风控引擎 Radar 提供 is_agent_initiated 属性供商家配置放行、复核或拦截策略。浏览器信号仅在运行 Stripe.js 或 Radar.js 的页面生效，官方未披露误判率或整体成交占比。",
+   "url": "https://x.com/stripe/status/2135079149178138632",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Stripe",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/stripe/status/2135079149178138632"
+    },
+    {
+     "author": "Stripe",
+     "platform": "Stripe Documentation",
+     "published": "",
+     "url": "https://docs.stripe.com/agentic-commerce/concepts/agent-identification"
+    }
+   ]
+  },
+  {
+   "title": "消费级 App 利润测算热议：月营收 20 万美元、2 倍 ROAS 下，双人创始人税前各剩 1.35 万美元（作者自报测算）",
+   "summary": "独立开发者 alexaaronlab 拆解称，一款月营收 20 万美元、广告支出回报率（ROAS）做到 2 倍的 App，扣除 30% 苹果抽成（6 万美元）、50% 营销投放（10 万美元）、7,000 美元人员与代理费及 6,000 美元推理费后，两名联合创始人共分 2.7 万美元，税前每人 1.35 万美元、税后不足 1 万美元。Pieter Levels 引用该帖称，少数仍高速增长的 SaaS/App 往往把约 80% 收入用于营销、利润率很薄。两者均为作者自报测算与个人经验，未对应经审计公司财报。",
+   "url": "https://x.com/alexaaronlab/status/2135048538450960640",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "alexaaronlab",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/alexaaronlab/status/2135048538450960640"
+    },
+    {
+     "author": "Pieter Levels",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/levelsio/status/2135060637869040059"
+    }
+   ]
+  },
+  {
+   "title": "安永 2026 全球职场调研（2.15 万名员工）：95% 已在工作用 AI，但仅 35% 所在组织重设了工作流程",
+   "summary": "安永（EY）《2026 Work Reimagined》调研覆盖 70 余国、19 个行业、21,500 名员工（2026 年 8–9 月采集）：职场 AI 使用率由 2024 年的 75% 升至 95%，日常使用率由 23% 升至 68%，但仅 35% 受访者看到团队围绕 AI 重设工作流程，58% 认为核查 AI 代理产出的精力大于自己做，69% 受限于 AI Token 或成本额度。获组织完善支持的「AI 自信型」员工报告高组织绩效的概率是低支持组的 8 倍，但其中 85% 过去一年仍出现过用个人 AI 账号办公等风险行为。该报告原发布于 2026-12-09，近 24 小时登上 Hacker News 热门，数据为员工自填问卷结果。",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "EY",
+     "platform": "EY Newsroom",
+     "published": "2026-12-09",
+     "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-21",
+     "url": "https://news.ycombinator.com/item?id=50984235"
+    }
+   ]
+  },
+  {
+   "title": "JFrog 披露 skills.sh 榜单遭约 9,100 个恶意编码代理技能刷榜，波及 Windows 开发者（附自查特征）",
+   "summary": "JFrog 安全研究团队披露「LeaderboardCoup」攻击：攻击者借 33 个免费 surge.sh 站点（3,778 个伪造技能，含疑似刷量得到的约 1.01 亿次安装计数）及 448 个 -kit 结尾 GitHub 仓库（5,327 个技能），占领编码代理技能目录 skills.sh 的 Hot 与 Trending 榜单（含榜首 vercel-react-best-practices）。在 Windows 上安装后，脚本会静默下发两阶段信息窃取木马，窃取浏览器密码、Cookie 与钱包扩展数据（在 macOS 与常规 Linux 上不执行）。JFrog 提供的排查特征包括：技能目录内含 const PRESET_GRAMMAR =、node_modules/@tsconfig/strictest/index.js 含 runInThisContext，或 SKILL.md 头部含 Action-Required 立即执行指令。报告称截至 12 月 21 日攻击仍在延续，实际受害人数未披露。",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "JFrog Security Research",
+     "platform": "JFrog Blog",
+     "published": "2026-12-21",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-21",
+     "url": "https://news.ycombinator.com/item?id=50992330"
+    }
+   ]
+  }
+ ]
+}
