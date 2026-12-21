@@ -1,0 +1,90 @@
+{
+ "bot": "Invest",
+ "date": "2026-12-22",
+ "status": "已检查 5 位创作者公开源及雪球、小红书主页（文学城经备用渠道读取，Patreon 返回 403），收录 5 条；窗口内雪球（脑总）与小红书（硅谷居士）无新内容",
+ "corrections": [],
+ "items": [
+  {
+   "title": "伯克希尔：SEC 13D/A 披露巴菲特三子女获任遗产共同执行人，联合行使 18.214 万股 A 类股投票与处置权",
+   "summary": "据美国证监会（SEC）2026-12-21 披露的 Schedule 13D/A（第 83 号修正案）与 Form 3 文件，巴菲特于 2026-12-01 逝世后，其持有的伯克希尔哈撒韦（Berkshire Hathaway）股份进入内布拉斯加州遗嘱认证程序；2026-12-14 其三名子女 Susan A. Buffett、Howard G. Buffett 和 Peter A. Buffett 获正式任命为遗产共同执行人（Personal Corepresentatives）。该遗产涵盖 182,140 股 A 类股（占流通 A 类股约 38.4%）及 1,162 股 B 类股（占流通 B 类股不足 0.01%），合计占两类股总投票权 29.6%、经济权益 12.9%。除遗嘱另有规定外，三人在遗产管理期间须共同行使上述股份的投票权与处置权。文件未修改此前 13D 其余披露内容。",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/xslSCHEDULE_13D_X02/primary_doc.xml",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Estate of Warren E. Buffett, Personal Corepresentatives",
+     "platform": "SEC EDGAR (Schedule 13D/A)",
+     "published": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/xslSCHEDULE_13D_X02/primary_doc.xml"
+    },
+    {
+     "author": "Estate of Warren E. Buffett, Personal Corepresentatives",
+     "platform": "SEC EDGAR (Form 3)",
+     "published": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526505727/xslF345X06/ownership.xml"
+    }
+   ]
+  },
+  {
+   "title": "段永平：称「投资圈」是做投资生意、未必是做投资，国内 45 岁以上不能做投资之说「应该是瞎扯的吧？」",
+   "summary": "有雪球网友提问为何国内投资圈普遍认为 45 岁以上无力从事投资业务，而美国不少基金经理 45 岁以后才发力。段永平回复原话：「我不了解“投资圈”，“投资圈”是做投资生意的，但未必是做投资的。虽然炒股票确实比较需要体力，但45岁之说应该是瞎扯的吧？」",
+   "url": "https://xueqiu.com/1247347556/421785092",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "段永平",
+     "platform": "雪球",
+     "published": "2026-12-21",
+     "url": "https://xueqiu.com/1247347556/421785092"
+    }
+   ]
+  },
+  {
+   "title": "段永平：谈泡泡玛特纽约旗舰店访谈视频，称「我现在能理解这句‘保持年轻，永葆童心’了」",
+   "summary": "有雪球网友讨论泡泡玛特（Pop Mart）纽约旗舰店中一位外国中年女性受访称喜欢泡泡玛特是为了「保持年轻，永葆童心」，并认为 IP（知识产权）情绪价值跨年龄、跨文化。段永平回复原话：「我看到了那个视频，好像是腾讯财经频道美国站的节目。我现在能理解这句‘保持年轻，永葆童心’了。」",
+   "url": "https://xueqiu.com/1247347556/421687186",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "段永平",
+     "platform": "雪球",
+     "published": "2026-12-21",
+     "url": "https://xueqiu.com/1247347556/421687186"
+    }
+   ]
+  },
+  {
+   "title": "硅谷居士：国内普通家庭若无特殊需求，买人民币计价的 QDII 美股指数基金已足够，无需去境外开户",
+   "summary": "硅谷居士在 X 引用一篇 2014–2025 年境内 QDII（合格境内机构投资者）美股指数基金与境外 ETF（SPY、QQQ）的对比回测文章（作者称两者人民币口径年化差距约 1.5 个百分点主要来自汇率，而非管理费率差），并表示：「我以前也分析过这个问题，结论是类似的：国内普通家庭，如果没有特殊需求，在国内买人民币计价的QDII美股指数基金，已经足够了，不需要去境外开户投资美股。」",
+   "url": "https://x.com/SVScholar/status/2134908029896376621",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "硅谷居士",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/SVScholar/status/2134908029896376621"
+    },
+    {
+     "author": "Ruier (@Ruierauoe)",
+     "platform": "X",
+     "published": "2026-12-20",
+     "url": "https://x.com/Ruierauoe/status/2134636453577806300"
+    }
+   ]
+  },
+  {
+   "title": "老雷：是否需要完全对冲（fully hedge）取决于对风险的认知与自身持仓情况",
+   "summary": "有 X 网友提问，因缺少期货权限只能用期权 long put spread（买入看跌期权价差）做对冲时，是否需要做到 delta neutral（德尔塔中性）来完全对冲组合。老雷回复原话：「是否 fully hedge 取決於你對風險的認知，以及你的持倉情況」。",
+   "url": "https://x.com/TheMarketMemo/status/2134816973360132128",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/TheMarketMemo/status/2134816973360132128"
+    }
+   ]
+  }
+ ]
+}
