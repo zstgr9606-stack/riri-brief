@@ -1,0 +1,90 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-22",
+ "status": "已检查 8 个来源，7 个正常（微信微小榜快照已更新至 2026-12-21）；Reddit 异常（官方 JSON 403、RSS 429、old.reddit 403、arctic-shift 索引仍停在 12-17，无 24 小时内数据）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "美国国会参众两院全票通过《2026 年出口管制现代化法案》（S.6088），收紧对华 AI 芯片与制造设备出口管制",
+   "summary": "美东时间 12-21 下午，美国国会众议院以 331–0 全票通过《2026 年出口管制现代化法案》（S.6088），此前参议院已于 12-20 一致通过，法案现送交总统特朗普签署。该法案整合 OVERWATCH、Remote Access Security、Chip Security 与 MATCH 等条款，将 AI 芯片划分为「限制类」（含英伟达 Blackwell）和「覆盖类」（含 H200），赋予国会对先进芯片出口许可的监督权，要求盟友在 150 天内对齐关键芯片制造设备出口管制，并加强防走私与远程访问限制。",
+   "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "House Foreign Affairs Committee",
+     "platform": "foreignaffairs.house.gov",
+     "published": "2026-12-21",
+     "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
+    },
+    {
+     "author": "John Parkinson, Nicholas Kerr（ABC News）",
+     "platform": "abcnews.com",
+     "published": "2026-12-21",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    }
+   ]
+  },
+  {
+   "title": "SpaceX 星舰第 16 次试飞升空并首次回收第三代超重型助推器，二级飞船仍在轨待明日尝试回收",
+   "summary": "美东时间 12-21 16:13（北京时间 12-22 05:13），SpaceX 星舰第 16 次试飞（Flight 16）从得州星港 2 号发射台升空，约 6 分半钟后发射塔机械臂成功捕获第三代（V3）超重型助推器，这是自 2025 年 3 月第 8 次试飞以来首次成功回收助推器，也是 V3 助推器首次回收。二级飞船 Ship 43 已进入近地轨道，计划于美东 12-22 尝试返回捕获；若成功将实现轨道级火箭系统首次全箭回收。",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Josh Dinner（Space.com）",
+     "platform": "space.com",
+     "published": "2026-12-21",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+    },
+    {
+     "author": "SpaceX",
+     "platform": "spacex.com",
+     "published": "",
+     "url": "https://www.spacex.com/launches/starship-flight-16"
+    }
+   ]
+  },
+  {
+   "title": "塞尔维亚前总理武切维奇及另外 8 人因涉腐调查被捕（据 OCCRP 报道，检方原声明未读）",
+   "summary": "据有组织犯罪与腐败报道项目（OCCRP）12-21 报道，塞尔维亚当局当日上午拘留前总理、现任议员米洛什·武切维奇（Miloš Vučević）及另外 8 人，涉嫌影响交易、滥用职权、洗钱及逃税，诺维萨德高等检察院下令拘留最长 48 小时待讯问。检方指控其任诺维萨德市长（2012–2022）期间指使高价征地使当地企业非法获利超 3800 万第纳尔（逾 34 万美元），另涉其他嫌疑人的洗钱逃税指控逾 10 亿第纳尔（约 900 万美元）。目前处于拘留讯问阶段，未起诉或定罪；已读 OCCRP 报道，检方原声明未读。",
+   "url": "https://www.occrp.org/en/news/former-serbian-pm-vucevic-arrested-in-anti-corruption-sweep",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "OCCRP",
+     "platform": "occrp.org",
+     "published": "2026-12-21",
+     "url": "https://www.occrp.org/en/news/former-serbian-pm-vucevic-arrested-in-anti-corruption-sweep"
+    }
+   ]
+  },
+  {
+   "title": "葡萄牙最大银行遭网络攻击，关停官网与 App 致约 250 万客户在线服务中断（据 Euronews 报道，银行原声明未读）",
+   "summary": "据 Euronews 葡萄牙语站 12-21 报道，葡萄牙国有储蓄总行（Caixa Geral de Depósitos，CGD）证实内部安全系统检测到网络攻击，已启动应急预案并通报主管机构。出于预防考虑，银行临时关闭官网、手机 App 及部分系统，影响约 250 万名客户在线访问；银行向媒体发出的声明称未发现客户数据或账户受损迹象，借记卡、信用卡与 ATM 服务仍正常运行。已读 Euronews 报道，银行原声明未读，「未发现数据受损」目前为银行单方自报。",
+   "url": "https://pt.euronews.com/2026/12/21/caixa-geral-de-depositos-confirma-que-foi-alvo-de-um-ciberataque",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Rita Afonso, Ricardo Figueira（Euronews）",
+     "platform": "pt.euronews.com",
+     "published": "2026-12-21",
+     "url": "https://pt.euronews.com/2026/12/21/caixa-geral-de-depositos-confirma-que-foi-alvo-de-um-ciberataque"
+    }
+   ]
+  },
+  {
+   "title": "河南 6 岁女童误饮饮料瓶装工业液体身亡：家属质疑厂家先称硫酸后改口氢氟酸，园区拟移交市监查处",
+   "summary": "据红星新闻（澎湃号 12-21 20:35）报道，11 月 26 日河南一名 6 岁女童误饮父亲车后备箱雪碧瓶内液体，送医抢救无效当晚身亡；女童父亲称液体系合作厂青海蓝诺钢化玻璃有限公司赠送、装在饮料瓶中的玻璃除污液，抢救时厂家 18:37 称是硫酸，约两小时后（20:59）改口称系三分之一氢氟酸（《危险化学品目录》1650 号危化品）与三分之二水。西宁大通县北川工业园区管委会称，12 月 18 日现场核查发现厂家存放的玻璃除霉剂无成分与生产厂家标注，截至 12 月 20 日仍无法提供合格证及成分表，拟将其违规使用「三无产品」移交市监等相关部门；相关部门表示目前尚无法确定液体成分，厂家改口经过主要来自家属自述。",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34755002",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "红星新闻",
+     "platform": "澎湃新闻",
+     "published": "2026-12-21",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34755002"
+    }
+   ]
+  }
+ ]
+}
