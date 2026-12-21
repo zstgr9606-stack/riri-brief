@@ -1,0 +1,66 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-22",
+ "status": "已检查 Reddit（8 个版块）、HN 与 X；Reddit 官方 JSON 403、RSS 429、arctic-shift 500，已改用网页抓取读取 JSON，收录 2 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "同样是耐热玻璃饭盒，美版 Pyrex 写明禁止冷冻直进热烤箱，欧版 PYREX 与 OXO 高硼硅却标称可以：差别在钠钙玻璃与高硼硅",
+   "summary": "Reddit r/BuyItForLife（2,705 赞、390 评）有用户反馈用了 10 年的 Pyrex 玻璃盒回温后微波 2 分钟炸裂，引发关于钠钙玻璃（soda-lime）与高硼硅玻璃（borosilicate）的讨论，1,868 赞热评推荐改用 OXO 高硼硅款。核查官方说明：Pyrex 美国 FAQ 确认其同时生产两种玻璃，钠钙更耐磕碰、高硼硅更耐极端温差，且安全说明明确禁止从冷冻直进热烤箱及用于空气炸锅；Pyrex 欧洲标注其高硼硅款可耐 240°C 温差（EN 1183）从冷冻直进烤箱；OXO 官方 FAQ 称其高硼硅烤盘可从 -18°C 冷冻室直进 232°C 预热烤箱，但仍禁止将热玻璃放入冷水或湿冷台面，有缺口暗裂须停用。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1yprsg9/so_my_pyrex_exploded/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/BuyItForLife",
+     "platform": "Reddit",
+     "published": "2026-12-21",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1yprsg9/so_my_pyrex_exploded/"
+    },
+    {
+     "author": "Pyrex US",
+     "platform": "官方 FAQ",
+     "published": "",
+     "url": "https://pyrexhome.com/pages/frequently-asked-questions"
+    },
+    {
+     "author": "Pyrex US",
+     "platform": "官方安全说明",
+     "published": "",
+     "url": "https://pyrexhome.com/pages/product-warranties-safety-and-usage"
+    },
+    {
+     "author": "Pyrex EU",
+     "platform": "官网说明",
+     "published": "",
+     "url": "https://www.pyrex.eu/en-dk/pages/a-unique-glass"
+    },
+    {
+     "author": "OXO",
+     "platform": "官方 FAQ",
+     "published": "2023-04-21",
+     "url": "https://faq.oxo.com/en_us/what-are-the-directions-for-the-glass-bakeware-ryMMBJeh"
+    }
+   ]
+  },
+  {
+   "title": "煎牛排「只能翻一次面」其实是误区：热评称每 30 秒翻一次熟得更快更均匀，Serious Eats 实测也证实焦壳不输单翻且灰边更薄",
+   "summary": "Reddit r/Cooking「做错多年才被纠正的烹饪习惯」热帖（866 赞、253 评）中，80 赞热评称过去坚持煎牛排只翻一次面，改用每 30 秒翻一次后受热更均匀、熟得也更快。核查 Serious Eats 2026 年 7 月文章：资深烹饪编辑引述食品科学家 Harold McGee 与 Kenji 的反复测试，证实对至少 1 英寸（约 2.5 厘米）厚的牛排，用蓄热好的铸铁或碳钢锅充分预热后频繁翻面（每 30–60 秒，测试中甚至可短至 15 秒），焦壳与传统单翻一样充分，内部灰边更薄且总耗时常更短；薄切牛排不适用。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1yq3x1t/whats_a_technique_you_did_wrong_for_years_until/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/Cooking",
+     "platform": "Reddit",
+     "published": "2026-12-21",
+     "url": "https://www.reddit.com/r/Cooking/comments/1yq3x1t/whats_a_technique_you_did_wrong_for_years_until/"
+    },
+    {
+     "author": "Serious Eats",
+     "platform": "Serious Eats",
+     "published": "2026-07-15",
+     "url": "https://www.seriouseats.com/steak-flipping-cooking-technique-12020033"
+    }
+   ]
+  }
+ ]
+}
