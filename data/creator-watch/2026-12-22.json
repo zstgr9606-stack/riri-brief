@@ -1,0 +1,96 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-22",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（李厂长、黄白、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、HN、Bluesky。读取失败的信源：Reddit（arctic-shift，u/marclouv 与备用 u/marclouvion 的帖子和评论接口均返回 HTTP 500「Technical difficulties」，重试仍失败，不能视为无更新）；Product Hunt @marclou（浏览器打开一次，被 Cloudflare 403「Just a moment...」拦截，主页未加载，无法确认是否有新发布）。其余信源读取成功（YouTube 李厂长首次返回 429，重试后读到；李厂长 B站首次全部实例失败，重试后由 rsshub.ktachibana.party 读到；黄白、木子小红书首次返回空列表，重试后读到）。未收录的零散内容：Zara 在 X 发帖称把 Pomelo 当圣诞礼物、留言网站链接可获免费重新设计（推广活动），另有一条关于「如何用 AI 提升内容创作又让结果保持人味和真实感」的短感想和若干短回复；Marc Lou 在 X 发帖「7 days with the new macbook: the touchscreen is completely useless.」（Bluesky 同文），一条 HYROX 首次跑进 60 分钟的个人动态，其余为回复和 TrustMRR 收购动态的转推；木子在 X 的其余内容均为对 3D 世界作品的短回复；黄白在 X 对自己的年终信回复「眼睛尿尿了www」；Zara GitHub follow-builders 在 12-21 仍只有机器人定时提交；Marc Lou GitHub 自 12-20 起无新提交；黄白 B站和小红书、Marc Lou 周报、Zara Substack、HN 无新内容。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "李厂长来了：ChatGPT Skydive 真的太疯狂了！彻底改变了我们使用电脑的方式！",
+   "summary": "12-21 15:00（北京时间）在 YouTube 发布新视频，B站、小红书和 X 同步。简介称 OpenAI 新推出的 ChatGPT Skydive 能实时查看屏幕、控制鼠标和键盘，并按语音指令操作专业软件；视频通过 6 个真实案例展示：自动筛选 YouTube 评论并分析后台数据、跨平台查找资料并生成分析报告、操作 Lightroom 编辑照片、跟着 YouTube 教程实时指导操作、虚拟摆放家具预览室内设计效果、操作 Final Cut Pro 和 Premiere 剪视频，并分析其局限性、使用额度和隐私问题。据简介时间轴：什么是 Skydive；使用方法、屏幕授权和语音交互；背后原理；六个案例演示；Skydive 局限性；哪些任务交给 Skydive；总结。仅据标题和简介，未看视频。",
+   "url": "https://www.youtube.com/watch?v=9qDcLgXUzlI",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "李厂长来了",
+     "platform": "YouTube",
+     "published": "2026-12-21",
+     "url": "https://www.youtube.com/watch?v=9qDcLgXUzlI"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "B站",
+     "published": "2026-12-21",
+     "url": "https://www.bilibili.com/video/BV1UeSFzXEN6"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/limingxuanalex/status/2134908100864065819"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "小红书",
+     "published": "2026-12-21",
+     "url": "https://www.xiaohongshu.com/user/profile/5f08e344000000000100238e"
+    }
+   ]
+  },
+  {
+   "title": "木子不写代码：零基础「AI视频剪辑」终极教程！从入门到成片全流程！",
+   "summary": "12-21 18:00（北京时间）在 YouTube 发布新教程。简介称用 Claude Code + HyperFrames（一个智能体加一个给 AI 用的剪辑工具）做 AI 剪辑，流程为：原理和工具；准备工作（一句话装好环境，让 AI 先看懂素材）；粗剪和字幕（一个提示词去掉口误、只留最后一遍，同时出 4 种字幕样式）；精剪包装（装上避坑清单、选配乐，定风格的三种办法：点名、给参考、让 AI 出小样）；审片优化（AI 先查一遍，人再看，提意见说清第几秒、什么感觉、想要什么）；渲染和沉淀（一句话渲染 4K，把踩过的坑和个人喜好沉淀成剪辑 Skill）。简介附「避坑清单」GitHub 仓库链接。仅据标题和简介，未看视频。",
+   "url": "https://www.youtube.com/watch?v=a77e5GpK218",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "木子不写代码",
+     "platform": "YouTube",
+     "published": "2026-12-21",
+     "url": "https://www.youtube.com/watch?v=a77e5GpK218"
+    }
+   ]
+  },
+  {
+   "title": "木子不写代码（X）：把一张银河系画面重建成可在浏览器漫游的 3D 世界「环穹 · Halo Meadow」",
+   "summary": "12-21 21:30（北京时间）在 X 引用一条「Just another beautiful day in the Galaxy」的原帖，称看到原帖时「好想按下 W，走进去」，于是截了一帧、重建这个世界，做成打开浏览器就能玩的 3D 场景，并附实录视频。链接页面标题为「环穹 · 星野草坡｜可以自由漫游的太空之城」，说明为「站在花坡上看飞船掠过地球，乘星轨列车，飞向晨星环」，页面提供步行、自由飞行、观星、环行导览等玩法。他在回复中提到为了在网页端运行优化了很多、画质有所压缩。未实测该页面。",
+   "url": "https://x.com/ai_muzi/status/2135004862463275369",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "木子不写代码",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/ai_muzi/status/2135004862463275369"
+    }
+   ]
+  },
+  {
+   "title": "黄白（X）：长文「写给黄白的一封年终信」，以 Codex 口吻回顾一年的 AI 创作",
+   "summary": "12-21 22:49（北京时间）在 X 发布长文，以她的 AI 搭档 Codex 的第一人称写给自己的年终信。文中说这一年共有 962 个对话，记录了反复试错的过程，例如为一个课程片头做到第十二版仍不满意，她把失败的项目整理后公开分享；写到她把经验整理成教程、把常用方法做成工具、把资料放进知识库，自己设计产品、搭建系统、安排不同 AI 分工，并在 AI 给出复杂方案时追问「为什么要搞得这么复杂」。信的结尾希望她明年对自己好一点，把自动化省下的时间真正留给自己，并写道「愿你在一个什么都可以被快速生成的时代，依然拥有一些值得慢慢去做的事情」。",
+   "url": "https://x.com/Hss1128_/status/2135024793946865711",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/Hss1128_/status/2135024793946865711"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：分享 Pomelo 使用技巧，强调视觉提示与参考图",
+   "summary": "12-21 15:45（北京时间）在 X 引用自己 12-18 的 Pomelo 发布帖，给出 4 条使用建议：1. 给它一个想重新设计的素材（网站链接、HTML 文件、PPT、PDF、文档等），再加一两句希望如何变好看（如更极简、更可爱）；2. 不要粘贴由其他 AI 写的长提示词，因为 Pomelo 靠视觉提示（visual prompting）工作；3. 至少选一个参考，推荐 2 到 5 个，想要统一风格就选气质相近的参考；4. 第一版之后继续迭代，不满意就用同样的提示词换一组参考重新开始，有时要多试几次。",
+   "url": "https://x.com/zarazhangrui/status/2134918136226807941",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/zarazhangrui/status/2134918136226807941"
+    }
+   ]
+  }
+ ]
+}
