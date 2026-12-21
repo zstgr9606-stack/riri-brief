@@ -1,0 +1,80 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-22",
+ "status": "采集窗口 2026-12-21 07:00 至 2026-12-22 07:00（北京时间）。已核查追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人站点或博客、Dwarkesh / Lex Fridman / Lenny's / All-In / a16z / No Priors / YC / BG2 / Joe Rogan 公开更新、OpenAI / Anthropic / Google DeepMind / NVIDIA 官方渠道及中文原创专访检索。Moonshots 的 RSS 地址返回 404，已改查主理人 Peter Diamandis 的 X 公开账号，窗口内无追踪人物新访谈。本期共收录 3 条（含 1 条据媒体公开全文转述的黄仁勋内部年终信）。Dario Amodei、Demis Hassabis、Andrej Karpathy、Satya Nadella、扎克伯格，以及 Peter Thiel、Brian Chesky、张一鸣、梁文锋，在窗口内无新增可核实重要一手观点。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "转述：黄仁勋年终全员信致歉并称「已全力以赴」，宣布增设董事会监督与安全合规领导层，并把 2027 年新方向指向太空计算",
+   "summary": "核心判断：黄仁勋在发给英伟达全体员工的 2026 年终内部信中，一方面为近期个人风波致歉并明确表态将继续全力带领公司，另一方面把公司定性为“美国政府与全球可信伙伴同样依赖的关键基础设施”，提出必须同步强化技术保护与开放安全，并在产品路线上把明年的边界从地面 AI 工厂延伸到太空计算。原话：“I let you down. I deeply regret my personal failings and the pain they brought you. I've learned hard lessons. Being back at the company is a privilege I do not take for granted.”（“我让你们失望了。我深切懊悔自己的个人过失以及它们给你们带来的痛苦。我吸取了沉痛的教训。能回到公司是一份我绝不会视作理所当然的荣幸。”）谈及开放与安全，他写道：“That's why we must keep AI open. Keeping AI open means empowering individuals, startups, small businesses and established companies to innovate and compete.”（“正因如此，我们必须保持 AI 的开放。保持开放意味着赋能个人、初创公司、小企业和成熟企业去创新和竞争。”）“Open must also stand for safety.”（“开放也必须代表安全。”）谈及治理与明年方向，他表示：“We are strengthening how we protect our technology, with new board oversight and new compliance, security and intelligence leadership.”（“我们正在通过新的董事会监督机制，以及新的合规、安全和情报领导层，加强对自身技术的保护。”）“In the new year, DSX POD and Kyber Galaxy will take us to new frontiers, from AI factories on Earth to computing in space.”（“在新的一年里，DSX POD 和 Kyber Galaxy 将带我们迈向新前沿——从地球上的 AI 工厂走向太空计算。”）信末他写下：“I'm all in.”（“我已全力以赴。”）上下文与条件：这是黄仁勋在 11 月 23 日获董事会复职并经历国会质询等风波后，于美国时间 2026 年 12 月 21 日周一上午发出的内部年终信；彭博社同日率先报道，Business Insider 于北京时间 12 月 22 日 03:19 刊出据知情人士获取的完整信件文本，英伟达官网未公开全文。信中同时梳理了 2026 年进展，称 Vera Rubin 已进入全面量产，并提及 RTX Spark、独立 CPU Vera、首批共封装硅光产品，以及 Nemotron、Cosmos、GR00T、Alpamayo、Earth-2、Proteina-Complexa 与开源智能体安全技术 OpenShell。事实与预测：经英伟达此前公告及本次两家媒体交叉报道可核实的事实包括：黄仁勋已于 11 月 23 日复职、本次向员工发出年终内部信、宣布新增董事会监督与合规安全情报领导层以及 Vera Rubin 处于全面量产状态；“赢回信任”“在新一年通过 DSX POD 和 Kyber Galaxy 走向太空计算”属于其对后续治理与产品路线的承诺和展望。",
+   "url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Stephen Council（Business Insider，刊载黄仁勋内部信全文）",
+     "platform": "Business Insider",
+     "published": "2026-12-21",
+     "url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12"
+    },
+    {
+     "author": "Bloomberg",
+     "platform": "Bloomberg",
+     "published": "2026-12-21",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in"
+    }
+   ]
+  },
+  {
+   "title": "Sam Altman 谈 OpenAI Voyager 与 GPT-Ada：前沿 AI 已能协助科学发现与发明，先经合作项目迭代再尽快向大众普及",
+   "summary": "核心判断：Sam Altman 将 OpenAI Voyager 项目的首个模型 GPT-Ada 评价为“能力极强的新模型”，认为前沿 AI 已经跨过门槛，能够协助科学发现和多种发明创造；同时他明确了发布路径——先通过 Voyager 向企业和研究机构开放并共同迭代，再把合作中学到的经验尽快、安全地反哺给面向所有人的通用模型。原话：“A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.”（“这是一个非常非常强的新模型。我们希望用前沿 AI 赋能人们推动世界向前；它现在已经能够协助科学发现和多种发明创造。”）他又补充：“We will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can. The future should be awesome, and broadly distributed.”（“我们会把从这个项目中获得的经验，用来尽可能快速且安全地推进面向所有人的模型。未来应当既精彩，又被广泛分享。”）上下文与条件：这是他在北京时间 2026-12-21 22:25 于 X 转发并评论 OpenAI 官方发布 OpenAI Voyager 与 GPT-Ada 时写下的原话。结合被引用原帖与 OpenAI 官方博客，Voyager 并非直接面向普通消费者的公开发布，而是采用“迭代部署”模式，面向选定企业与研究机构开放前沿能力，并与其联合开发定制能力；GPT-Ada（以 Ada Lovelace 命名）在早期内部及合作方（AMD、Shopify、Higgsfield、Epic Games、Diode Computers）测试中，用于芯片设计（包括依据书面规格从零设计 64 位乱序执行 RISC-V CPU 核心）、内核优化、软件工程（单名工程师两天内做出内部使用的 JavaScript 引擎）、动画与游戏开发、物理工程、预测与量化研究、宇宙学及粒子物理等方向。事实与预测：OpenAI 正式推出 Voyager 合作项目、以 GPT-Ada 为首个模型并公布上述早期合作案例为已发布事实；“前沿 AI 已能协助科学发现与多种发明”是 Altman 对当前能力边界的判断，“把项目经验尽快、安全地普及到所有人可用的模型”属于其对后续产品节奏的承诺与预期。",
+   "url": "https://x.com/sama/status/2135018874408239401",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Sam Altman",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/sama/status/2135018874408239401"
+    },
+    {
+     "author": "OpenAI",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/OpenAI/status/2135014448427565210"
+    },
+    {
+     "author": "OpenAI",
+     "platform": "OpenAI 官方博客",
+     "published": "2026-12-21",
+     "url": "https://openai.com/index/voyager"
+    }
+   ]
+  },
+  {
+   "title": "马斯克在星舰第 16 飞入轨后重申：同时接住星舰与助推器实现完全复用，才是人类多行星化的根本突破",
+   "summary": "核心判断：在 SpaceX 星舰第 16 次试飞完成第四次超重助推器塔架捕获、入轨并部署 24 颗星链 V3 卫星后，马斯克强调，这一系列捕获的核心意义不只是单次工程里程碑，而是“星舰本体与助推器双双可接住”所代表的完全可重复使用——他将其视为人类成为多行星物种的根本性突破。同次任务中，他还披露每颗星链 V3 卫星的带宽超过 V2 的 10 倍。原话：“What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species”（“接住星舰本体和助推器之所以具有如此深远的意义，是因为完全可重复使用正是人类成为多行星物种所必需的根本性突破。”）此前一小时，他在转发 SpaceX 部署 24 颗星链 V3 卫星时写道：“Each Starlink V3 satellite has >10X the bandwidth of V2”（“每颗星链 V3 卫星的带宽都超过 V2 的 10 倍。”）上下文与条件：主帖发于北京时间 2026-12-22 06:58。根据 SpaceX 官方任务播报，继第 15 飞首次实现星舰返回并由发射塔接住后，第 16 飞于美国时间 12 月 21 日升空，成功用 Mechazilla 机械臂第四次捕获超重助推器，随后星舰进入约 275 公里高度的地球轨道并完成全部 24 颗星链 V3 卫星部署。需要说明的条件是：截至马斯克发帖时，第 16 飞的星舰本体正处于约 21 小时的绕地滑行监测阶段，尚未完成本次任务的返回捕获。事实与预测：第 16 飞完成第四次超重助推器捕获、入轨并部署 24 颗星链 V3 卫星是 SpaceX 公开确认的事实；“每颗 V3 卫星带宽大于 V2 的 10 倍”是马斯克本人的技术口径披露；“完全可重复使用是人类成为多行星物种的根本突破”是其长期工程与战略判断。",
+   "url": "https://x.com/elonmusk/status/2135148038163190229",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/elonmusk/status/2135148038163190229"
+    },
+    {
+     "author": "Elon Musk",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/elonmusk/status/2135133225840472487"
+    },
+    {
+     "author": "SpaceX",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/SpaceX/status/2135141196024430752"
+    }
+   ]
+  }
+ ]
+}
