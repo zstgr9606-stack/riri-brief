@@ -1,0 +1,88 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-22",
+ "status": "已检查 6 个平台，5 个正常（X、Hacker News、GitHub、Product Hunt/hunted.space、YouTube）；部分信源读取失败：Reddit（arctic-shift 返回 500，官方 JSON 返回 403，官方 RSS 返回 429/404）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，Sonnet 5.6 成为免费版默认模型，新增 Claude 3D Builds",
+   "summary": "Anthropic 于 12 月 21 日发布 Claude Opus 5.6 和 Sonnet 5.6，API 定价与 5.5 持平（Opus 5.6 输入 $4 / 输出 $20 每百万 tokens，Sonnet 5.6 为 $2 / $10），思考模式默认常开且不可关闭；Sonnet 5.6 成为 claude.ai 免费版默认模型。两款模型接入主动代理 Claude Duet，并新增 Claude 3D Builds 工件类型，支持生成、修改并导出 3D 打印模型；12 月 21 日至明年 1 月 3 日向符合条件的老付费用户提供最高 2 倍额度。新模型在生物、网络安全、密码学及大模型预训练领域启用更严防护并可能将部分请求转至旧模型，官方承认可能出现误伤。Opus 5.6 极速模式（$8 / $40）目前仅上线 Google Cloud。性能增幅与基准分数为官方及早期测试自报。",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "Anthropic 官方博客",
+     "published": "2026-12-21",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "author": "Claude",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/claudeai/status/2135097185549070631"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI 推出 Voyager 计划并首发 GPT-Ada：向合作企业与研究机构开放下一代前沿模型",
+   "summary": "OpenAI 于 12 月 21 日推出 Voyager 计划，面向少量合作企业与研究机构开放前沿模型，覆盖芯片设计、内核优化、动画游戏、机器人、物理工程、预测和软件工程 7 个方向；首个开放模型为 GPT-Ada，合作方可通过 Codex、OpenAI API 及合作平台使用。官方称 GPT-Ada 从零设计的 64 位乱序 RISC-V（开源精简指令集架构）核心在最大推理档下 90% 通过三项仿真指标、平均估算吞吐量达参考核心 5.0 倍（GPT-6.3 Astra 为 2.1 倍），并能在仿真中启动 Linux；发布视频由 GPT-Ada 经提示词迭代后单次生成。目前仅限申请审核的合作机构使用，未公布对外定价与全面开放时间；仿真指标与合作方引语均为官方自报，尚无公开独立复现。",
+   "url": "https://openai.com/index/voyager/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI",
+     "platform": "OpenAI 官方博客",
+     "published": "2026-12-21",
+     "url": "https://openai.com/index/voyager/"
+    },
+    {
+     "author": "OpenAI",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/OpenAI/status/2135014448427565210"
+    }
+   ]
+  },
+  {
+   "title": "Google Antigravity 上线 Android 与 iOS 原生应用：手机端可远程审批并指挥本地或云端编程智能体",
+   "summary": "Google Antigravity 团队于 12 月 21 日推出 Android 与 iOS 原生移动应用，作为智能体远程指挥台：可加密配对 macOS/Windows/Linux 桌面端与命令行界面控制本地构建，也可在 Google 托管云端环境无电脑运行远程智能体。应用提供统一状态面板、任务阻塞或完成时的系统推送、单手审批终端命令与代码变更对比（diff）、方案文档划词批注以及折叠屏与 iPad 分屏视图。目前支持个人 @gmail.com 与符合条件的 Google Workspace（Gemini Team / 按量付费），不支持 Gemini Enterprise，且暂不向欧洲经济区、英国和瑞士开放。功能与体验为官方自报，尚无独立第三方实测。",
+   "url": "https://antigravity.google/blog/antigravity-mobile/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "The Antigravity Team",
+     "platform": "Google Antigravity 官方博客",
+     "published": "2026-12-21",
+     "url": "https://antigravity.google/blog/antigravity-mobile/"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-21",
+     "url": "https://news.ycombinator.com/item?id=50994007"
+    }
+   ]
+  },
+  {
+   "title": "Pi 推出多人协作智能体应用空间 Pi Roam（Alpha）：从终端走向桌面与浏览器，支持自托管",
+   "summary": "Pi 团队发布 Pi Roam（Alpha 版），将 Pi CLI 从终端扩展至桌面应用和自托管服务器，可在任意设备的浏览器中访问。除自带编程应用外，还提供智能体运行时、共享状态和从 Viewer 到 Admin 的分角色权限，用于多人协作搭建共享日程/邮件工作台或互动游戏；用户可自备隧道基础设施，或选用 Earendil 提供的可选付费服务 Roaming on Radius。官方标明仍处 Alpha 阶段，体验将继续变动，未公布付费服务定价，亦无独立第三方实测。",
+   "url": "https://pi.dev/roam",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Pi",
+     "platform": "Pi 官方页",
+     "published": "",
+     "url": "https://pi.dev/roam"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-21",
+     "url": "https://news.ycombinator.com/item?id=50993391"
+    }
+   ]
+  }
+ ]
+}
