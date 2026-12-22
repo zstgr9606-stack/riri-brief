@@ -1,0 +1,98 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-23",
+ "status": "已检查 8 个来源，7 个正常；Reddit 全渠道读取失败（官方 JSON/RSS 403、old.reddit 403、arctic-shift 500）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "🔄 更新 SpaceX 星舰第 16 次试飞二级飞船被发射塔机械臂成功捕获，人类首次实现轨道级火箭全箭体回收",
+   "summary": "SpaceX 星舰第 16 次试飞的二级飞船在完成约 22.5 小时轨道飞行并部署 24 颗 Starlink V3 卫星后，于北京时间 2026 年 12 月 23 日 03:46（UTC 12 月 22 日 19:46）返回德州星舰基地，被发射塔机械臂（Mechazilla）成功捕获。SpaceX 称这是人类首次实现轨道级火箭全箭体回收。",
+   "url": "https://x.com/SpaceX/status/2135491927021932996",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "SpaceX",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/SpaceX/status/2135491927021932996"
+    },
+    {
+     "author": "Space.com",
+     "platform": "Space.com",
+     "published": "2026-12-22",
+     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+    }
+   ],
+   "new_since": "相比 12 月 22 日「超重型助推器已回收、二级飞船仍在轨」的进展，二级飞船完成约 22.5 小时轨道飞行与 24 颗 Starlink V3 卫星部署后，于北京时间 12 月 23 日 03:46 被发射塔机械臂成功捕获，实现全箭体回收。",
+   "prior": [
+    {
+     "title": "12-22 星舰第 16 次试飞升空并回收第三代助推器",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+    }
+   ]
+  },
+  {
+   "title": "白宫 AI 特别工作组发布 19 页备忘录，要求联邦机构援引现有刑民法规追责 AI 企业（转述，未读到备忘录原文）",
+   "summary": "据 Axios 2026 年 12 月 22 日转述美联社首曝文件报道，白宫「超级智能特别工作组」（Super Intelligence Force）发布 19 页备忘录，要求联邦机构协同援引现有法律应对儿童与家庭安全、金融犯罪、网络攻击和国家安全四类 AI 风险，但未对 AI 开发企业施加新的安全合规义务，也未明确新增拨款或人力规模。本条仅读到 Axios 转述，备忘录原文未读。",
+   "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Axios",
+     "platform": "Axios",
+     "published": "2026-12-22",
+     "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws"
+    }
+   ]
+  },
+  {
+   "title": "🔄 更新 中国半导体行业协会就美国《2026 年出口管制现代化法案》（S.6088）发声明呼吁反制（据 IT之家/凤凰网转载，协会官网原文未读）",
+   "summary": "据 IT之家/凤凰网 2026 年 12 月 22 日转载声明全文，中国半导体行业协会就美国《2026 年出口管制现代化法案》（S.6088）发表声明，恳请中国政府在极端法案严重损害中国企业权益时采取有力反制、对推动单边限制及胁迫合作的境外机构和企业实施精准制裁，并重新审定美国半导体产品进口关税。本条读自媒体转载，协会官网原文未读。",
+   "url": "https://tech.ifeng.com/c/8z4XNT6DCPK",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "IT之家 / 凤凰网",
+     "platform": "凤凰网",
+     "published": "2026-12-22",
+     "url": "https://tech.ifeng.com/c/8z4XNT6DCPK"
+    }
+   ],
+   "new_since": "相比 12 月 22 日美国国会参众两院全票通过 S.6088 法案，中国半导体行业协会于 12 月 22 日发表正式声明，向中国政府提出反制、精准制裁境外机构与重审美半导体进口关税三项具体恳请。",
+   "prior": [
+    {
+     "title": "12-22 美国国会参众两院全票通过《2026 年出口管制现代化法案》（S.6088）",
+     "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
+    }
+   ]
+  },
+  {
+   "title": "国务院常务会议审议通过湖南浏阳华盛烟花厂「5·4」特别重大爆炸事故调查报告：系长期违法违规生产与监管失职致 38 死 62 伤",
+   "summary": "应急管理部 2026 年 12 月 22 日发布新华社通稿称，国务院常务会议审议通过湖南浏阳华盛烟花制造燃放有限公司「5·4」特别重大爆炸事故调查报告。2026 年 5 月 4 日该事故致 38 人死亡、62 人受伤，直接经济损失 8560.98 万元；直接原因为作业人员违章操作引爆烟火药粉并致 57 栋工库房连环燃爆，根本原因系企业长期「三超一改」、中介造假及地方监管失职渎职；相关公职人员线索已移交中央纪委国家监委。",
+   "url": "https://www.mem.gov.cn/xw/bndt/202612/t20261222_743560.shtml",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "新华社 / 应急管理部",
+     "platform": "应急管理部官网",
+     "published": "2026-12-22",
+     "url": "https://www.mem.gov.cn/xw/bndt/202612/t20261222_743560.shtml"
+    }
+   ]
+  },
+  {
+   "title": "美国司法部再次起诉康涅狄格州，挑战该州限制联邦移民执法的新法（SB 397）",
+   "summary": "美国司法部 2026 年 12 月 22 日宣布起诉康涅狄格州及州长 Ned Lamont、州总检察长 William Tong 等官员，指控该州参议院第 397 号法案（SB 397）限制联邦移民执法的条款违宪。此前联邦法院已于 2026 年 11 月 20 日在首次诉讼中初步禁令阻止该州对联邦执法人员执行口罩禁令、身份出示与武力限制条款，本次诉讼进一步挑战其余限制条款。",
+   "url": "https://www.justice.gov/opa/pr/department-justice-challenges-connecticut-laws-restricting-federal-immigration-enforcement",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "U.S. Department of Justice",
+     "platform": "justice.gov",
+     "published": "2026-12-22",
+     "url": "https://www.justice.gov/opa/pr/department-justice-challenges-connecticut-laws-restricting-federal-immigration-enforcement"
+    }
+   ]
+  }
+ ]
+}
