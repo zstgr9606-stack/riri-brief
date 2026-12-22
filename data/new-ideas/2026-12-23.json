@@ -1,0 +1,144 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-23",
+ "status": "已检查 16 位思想者（含 13 个 X 账号）及 4 项外网热议来源；部分信源读取失败：Reddit（arctic-shift 500，备用 RSS 403）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Paul Graham：向官僚型大公司销售的关键是把机制设计成“不买会显得丢人”",
+   "summary": "Paul Graham 认为，大型官僚机构里的员工主要动机是“不想显得失职或丢人（not wanting to look bad）”。因此，向大公司销售的一种有效做法，是把交易结构设计成“不买反而会显得丢人”，例如拍卖机制。该观点适用于决策链长、个人收益与公司收益脱钩的官僚型组织，属作者观点（无实证统计）。",
+   "url": "https://x.com/paulg/status/2134965303528550427",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Paul Graham",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/paulg/status/2134965303528550427"
+    }
+   ]
+  },
+  {
+   "title": "Cedric Chin：“意义建构（Sensemaking）”才是加速习得专家能力与隐性知识迁移的核心",
+   "summary": "Cedric Chin 复盘 Commoncog 2026 年实践称，认知技能可独立于程序性技能训练；基于认知转化理论（Cognitive Transformation Theory），4 周集中训练即可改变学习者从真实经验中提取信息的方式。他认为“意义建构（Sensemaking，在混乱快速变化的环境中通过数据-框架理论修正心智框架的过程）”是加速专长与隐性知识迁移的关键；面对 AI 信息洪流，最实用的原则是“只关注具体场景的详实一线使用报告”。以上为作者自报与教学复盘，未附对照实验数据。",
+   "url": "https://commoncog.com/2026-has-been-about-sensemaking/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Cedric Chin",
+     "platform": "Commoncog",
+     "published": "2026-12-21",
+     "url": "https://commoncog.com/2026-has-been-about-sensemaking/"
+    }
+   ]
+  },
+  {
+   "title": "Tyler Cowen：复杂性厌恶会让最优机制彻底简化，但长寿系统仍需“复杂性歧视”（转述 Gabaix 论文摘要，论文全文未读）",
+   "summary": "Tyler Cowen 引介经济学家 Xavier Gabaix 的工作论文《A Theory of Complexity Aversion》：当人意识到情境过于复杂会导致自己犯错时，会产生与预期误差成正比的效用损失（“一阶复杂性厌恶”）。不同于信息成本模型只带来温和钝化，足够强的复杂性厌恶会导致人对激励零响应，从而解释合同不挂钩通胀、固定定价、税制简化与选择过载。Tyler Cowen 补充指出，最稳健的宗教会像价格歧视一样提供“复杂性歧视”——日常实践极简，同时为深度参与者保留复杂层次。仅读 Tyler 原文与 SSRN 摘要，Gabaix 论文全文未读。",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html",
+   "label": "已读原文（含论文摘要转述）",
+   "sources": [
+    {
+     "author": "Tyler Cowen",
+     "platform": "Marginal Revolution",
+     "published": "2026-12-22",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html"
+    },
+    {
+     "author": "Xavier Gabaix",
+     "platform": "SSRN",
+     "published": "2026-08-13",
+     "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5185671"
+    }
+   ]
+  },
+  {
+   "title": "Rory Sutherland：极端高价的“随时票”几乎没人买，却用恐惧与坏口碑吓跑潜在客户",
+   "summary": "针对英国铁路票价上限争议，Rory Sutherland 指出铁路公司本就该出于营销目的主动设上限。作者称仅约 1/400 的乘客真正付全价，但天文数字般的随时票价恰恰落在低频乘客遇突发状况（如临时奔丧）别无选择时，让人产生强烈被宰感并发誓永不再用，造成的恐惧与口碑损失远超门票收入；UPS、FedEx 的非合约零售价同理。“1/400”为作者引述口径，未附原始统计报表。",
+   "url": "https://x.com/rorysutherland/status/2134773794380427344",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Rory Sutherland",
+     "platform": "X",
+     "published": "2026-12-20",
+     "url": "https://x.com/rorysutherland/status/2134773794380427344"
+    },
+    {
+     "author": "Rory Sutherland",
+     "platform": "X",
+     "published": "2026-12-21",
+     "url": "https://x.com/rorysutherland/status/2134995042833940709"
+    }
+   ]
+  },
+  {
+   "title": "Gurwinder Bhogal：大模型会赢下可规则化的“大众品味”，人类艺术的未来在于反向颠覆 AI 默认选择",
+   "summary": "Gurwinder Bhogal 认为，凡是能被归结为可验证规则的领域——包括“大众品味（popular taste）”——大语言模型都会超越人类；而人类艺术的本质在于颠覆（subversion），未来人类的品味与创意将被不断重新定义为与 AI 常见产出相反的东西。属作者观点，适用于追求差异化表达的创作领域。",
+   "url": "https://x.com/G_S_Bhogal/status/2135350615987667417",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Gurwinder Bhogal",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/G_S_Bhogal/status/2135350615987667417"
+    }
+   ]
+  },
+  {
+   "title": "LessWrong：市场为何偏好“灭绝风险”胜过“破产风险”",
+   "summary": "Sam Worthington 与 alkjash 借 Peter Thiel 思想实验推演：若两家公司各有 10% 概率赚 1 万亿美元、90% 概率失败，一家失败是破产，另一家失败是毁灭全人类，那么在“钱还有意义的世界”里后者在全部存活世界都获利，而前者仅在自己成功且世界未毁灭的 1% 世界获利，理性市场可给后者 10 倍估值。该逻辑仅适用于突发性、彻底摧毁货币与替代资产价值的极端风险。LessWrong 高赞评论提出反方：现实中不存在一破产就拉全人类垫背的“死手开关”公司，破产与灭绝是独立概率；若存在多家此类公司，联合存活概率极低，单公司估值放大逻辑无法简单叠加。",
+   "url": "https://www.lesswrong.com/posts/Hm3Cxz4XRJuDrQofR/markets-prefer-extinction-to-bankruptcy",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Sam Worthington, alkjash",
+     "platform": "LessWrong",
+     "published": "2026-12-21",
+     "url": "https://www.lesswrong.com/posts/Hm3Cxz4XRJuDrQofR/markets-prefer-extinction-to-bankruptcy"
+    }
+   ]
+  },
+  {
+   "title": "《Management Science》新研究：80 万条评分揭示“情绪同化”往往强于“品质对比”，不必总把最好的留到最后（转述，已读论文作者科普文，论文原文未读）",
+   "summary": "论文作者在 The Conversation（Phys.org 转载）介绍其发表于《Management Science》的研究：团队分析 IMDb 电影、Goodreads 图书、Tripadvisor 餐饮与景点 4 类场景超 80 万条在线评分，发现体验排序同时受“情绪同化（前段体验的情绪延续到下段）”与“品质对比（与前序高标杆比较产生落差）”影响。在 4 个场景中，情绪同化总体强于品质对比，且体验间隔越短、类型越相似时效应越强；模拟巴塞罗那 7 景点两日游显示，对部分初始心情好、预期温和的游客，早期或中段放入高光体验比按峰终定律留到最后满意度更高。以上为作者科普文表述，论文原文未读。",
+   "url": "https://phys.org/news/2026-12-psychology.html",
+   "label": "转述（作者科普文）",
+   "sources": [
+    {
+     "author": "Victor Martínez de Albéniz, Abhishek Deshmane, Guillaume Roels",
+     "platform": "The Conversation / Phys.org",
+     "published": "2026-12-19",
+     "url": "https://phys.org/news/2026-12-psychology.html"
+    },
+    {
+     "author": "Abhishek Deshmane 等",
+     "platform": "Management Science",
+     "published": "",
+     "url": "https://doi.org/10.1287/mnsc.2023.02150"
+    }
+   ]
+  },
+  {
+   "title": "《JNeurosci》新研究：辟谣标签部分有效，但确认偏误仍让人从“已被标明为假”的信息中学习（转述，已读神经科学学会新闻稿，论文原文未读）",
+   "summary": "神经科学学会在 Phys.org 发布新闻稿介绍 Hamid Razi 等人于 2026-12-21 发表在《Journal of Neuroscience》的研究：在两项抽象符号奖励学习实验中，受试者明确获知反馈是“已核实”还是“已证伪（辟谣）”。结果显示，人们从已证伪反馈中学习的程度确实低于已核实反馈，说明辟谣部分有效；但计算模型表明，一旦形成初步信念，人较容易忽略“被证伪且说自己错了”的反馈，却很难忽略“被证伪但说自己对了”的反馈。新闻稿未披露样本量与效应量数值，论文原文未读。",
+   "url": "https://phys.org/news/2026-12-bias-false.html",
+   "label": "转述（学会新闻稿）",
+   "sources": [
+    {
+     "author": "Society for Neuroscience",
+     "platform": "Phys.org",
+     "published": "2026-12-21",
+     "url": "https://phys.org/news/2026-12-bias-false.html"
+    },
+    {
+     "author": "Hamid Razi, Thomas Sambrook, Neil Garrett",
+     "platform": "Journal of Neuroscience",
+     "published": "2026-12-21",
+     "url": "https://doi.org/10.1523/JNEUROSCI.0750-26.2026"
+    }
+   ]
+  }
+ ]
+}
