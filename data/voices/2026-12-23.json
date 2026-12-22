@@ -1,0 +1,97 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-23",
+ "status": "采集窗口 2026-12-22 07:00 至 2026-12-23 07:00（北京时间）。已核查追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、No Priors / Dwarkesh / Lex Fridman / Lenny's / All-In / a16z / YC / BG2 / Joe Rogan / Peter Diamandis（Moonshots）公开更新及中文原创专访检索。本期共收录 5 条一手原声。Dario Amodei、Satya Nadella、扎克伯格，以及 Peter Thiel、Brian Chesky、张一鸣、梁文锋在窗口内无新增可核实重要一手观点；Sam Altman（仅简短转发 OpenAI 密码学可信访问试点）与 Demis Hassabis（仅简短转发 Google 年度研究回顾）未达到独立观点收录标准。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "黄仁勋在 No Priors 专访透露商业模式转向：对有合规疑虑的供应链不再卖芯片，改为保留所有权并「出租算力」",
+   "summary": "核心判断：面对出口管制外泄与国家安全审查压力，黄仁勋宣布英伟达商业模式将出现重大调整——仍向高度可信的美国及全球伙伴直接出售芯片，但凡是存在流向疑虑的环节，英伟达将贯穿整条供应链保留资产所有权，由「出售产品」转为「出租产品」，从而在全生命周期内实时掌握硬件的物理与数字位置；同时此举能降低生态伙伴的前期资本门槛、拉长算力变现周期，有望打造全球规模最大的经常性收入业务之一。原话：“wherever there are questions, we will retain ownership of our technology through the entire supply chain.”（“凡是存在疑虑的地方，我们都会在整条供应链中保留对自身技术的所有权。”）“Rather than selling the product, we're essentially going to be renting the product.”（“我们本质上不再是出售产品，而是出租产品。”）“We're gonna build one of the largest recurring revenues businesses in the world, hopefully.”（“我们希望借此打造出全球规模最大的经常性收入业务之一。”）上下文与条件：该表态出自 2026 年 12 月 22 日播出的 No Priors 特别专访（第 08:15 章节起），由 Sarah Guo 与 Gavin Baker 对话黄仁勋；访谈中他同时确认英伟达已启动直接向董事会汇报的首席合规官架构，并首次雇佣美国情报界资深人士作为正式员工与美政府协同监测终端用途。其中组织与人事架构调整为已启动的事实，而「保留所有权并出租」的覆盖范围、落地节奏及成为全球最大经常性收入业务之一，属于黄仁勋宣布的战略方向与商业预期，具体执行仍取决于客户接受度与合规细则。",
+   "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o&t=495s",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Jensen Huang（No Priors 访谈，主持 Sarah Guo、Gavin Baker）",
+     "platform": "YouTube / No Priors",
+     "published": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o&t=495s"
+    }
+   ],
+   "new_since": "相比 2026-12-22 期转述的英伟达年终内部信仅提及「加强董事会监督与安全合规领导层」，本次一手专访首次披露「保留所有权并出租算力」的商业模式转向，并首次确认雇佣美国情报界资深人士。"
+  },
+  {
+   "title": "黄仁勋谈 AI 网络安全：99% 的企业防卫应交给开源与免费模型，防守方需要「免费模型群」的数量不对称",
+   "summary": "核心判断：回应「前沿模型公司既放大网络风险又以高毛利出售防御方案」的质疑时，黄仁勋认为企业网络安全无法靠昂贵闭源模型兜底，99% 的企业防卫工作应由接近前沿的开源与免费模型配合工具链完成，因为防守方必须用「成群的免费模型」去对抗单个攻击模型，只有一方近乎免费才能形成不对称防御优势。在开源路线上，他表示英伟达不追求通用前沿大模型，而是以 Nemotron-4 为底座，联合 Mistral、Perplexity、Cognition 等伙伴做垂直后训练，推动「超级专用智能」。原话：“ninety-nine percent of the cybersecurity work that every company needs to do really ought to be done with open models and free models.”（“每家公司需要做的网络安全工作中，99% 都确实应该由开源模型和免费模型来完成。”）“One model attacking us should be defended by swarms of free models... You can't have asymmetry unless one side of it is practically free.”（“一个攻击我们的模型，应该由成群的免费模型来防御……除非其中一方几乎免费，否则你不可能获得这种不对称优势。”）“I believe that there's artificial general intelligence, but we're gonna see super specialized intelligence.”（“我相信会有通用人工智能，但我们将会看到的是超级专用智能。”）上下文与条件：出自同场 No Priors 专访（第 17:30 章节起）。事实层面，英伟达正以 Nemotron 系列与 CrowdStrike、Mistral 等伙伴推进开源及行业后训练合作；「99% 应由开源/免费模型承担」以及「超级专用智能在细分领域胜过通用模型」则属于黄仁勋的行业判断与路线预测。该观点与 Satya Nadella 在 12 月 21 日提出「防守方不能每次模型升级都再付一笔税」形成呼应，并给出了以开源免费模型群破局的具体路径。",
+   "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o&t=1050s",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Jensen Huang（No Priors 访谈，主持 Sarah Guo、Gavin Baker）",
+     "platform": "YouTube / No Priors",
+     "published": "2026-12-22",
+     "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o&t=1050s"
+    }
+   ]
+  },
+  {
+   "title": "马斯克披露 xAI 1.8T 与 3.6T 循环模型进度：3.6T 太大难以高效部署，定位为教师模型与强化学习评估器",
+   "summary": "核心判断：回应外界关于 SpaceXAI 是否转向「只卖算力、不做模型」的质疑时，马斯克披露 xAI 正在推进超大规模循环（looped）架构模型：1.8T 循环模型本周完成训练，3.6T 循环模型本周末启动训练；他同时明确表示 3.6T 模型因体量过大而无法高效直接提供推理服务，核心价值是作为更小模型的教师模型（teacher）和强化学习评估器（RL evaluator）。原话：“The 1.8T looped model finishes training this week. It’s legit. The 3.6T looped starts training end of week. Too big to serve efficiently, but it will be a great teacher / RL evaluator.”（“1.8T 循环模型本周完成训练，实力过硬。3.6T 循环模型本周末开始训练。它太大了，无法高效部署服务，但会是一个极佳的教师模型 / 强化学习评估器。”）上下文与条件：北京时间 2026 年 12 月 22 日 13:30，马斯克在 X 回复 @beffjezos 对 SpaceXAI 是否全力转向算力出租的质疑帖时作出上述表述。训练排期与内部用途为马斯克本人披露的研发进度（未附基准数据或对外发布时间），「实力过硬」及「极佳的教师/RL 评估器」属于其个人评价与预期。",
+   "url": "https://x.com/elonmusk/status/2135246488980639990",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/elonmusk/status/2135246488980639990"
+    },
+    {
+     "author": "Beff – e/acc (@beffjezos，被回复原帖)",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/beffjezos/status/2135221744545784247"
+    }
+   ]
+  },
+  {
+   "title": "Andrej Karpathy 罕见谈 X 平台倦怠与删帖：充斥互动农场、群起围攻和机器人垃圾信息，带来「倦怠感与后悔投入的注意力」",
+   "summary": "核心判断：被网友问及为何减少发帖并删除部分旧帖时，Karpathy 先说明自己因遭遇类似僵尸网络的持续垃圾信息轰炸而删掉一批帖子，随后坦言如今作为大账号使用 X 的体验已与 2009 年刚注册时截然不同——时间线和评论区被互动农场、表演式嘲讽、群起围攻、阴谋论与机器人占据，虽仍有一小部分高质量内容让他偶尔回访，但整体只剩下倦怠感和对注意力消耗的后悔。原话：“I deleted a number of posts, I was getting botnet like persistent spam on it”（“我删掉了一批帖子，上面一直遭到类似僵尸网络的持续垃圾信息轰炸。”）“There's a ton of what looks like engagement farming on my timeline and in my replies, performative dunks and pile-ons and conspiracy theories and all kinds of extreme views... There's still a small percent of high quality content that I keep coming back for but overall I feel a kind of malaise and regretted attention.”（“我的时间线和回复里充斥着大量看起来像互动农场的东西，还有表演式嘲讽、群起围攻、阴谋论和各种极端观点……虽然仍有一小部分高质量内容让我不断回来，但总体上我感到一种倦怠和后悔投入注意力的感觉。”）上下文与条件：北京时间 2026 年 12 月 23 日 00:48 至 01:13，Karpathy 在称赞开发者 @DanielZambrini 用纯代码程序化生成 3D 森林与松鼠动画的讨论串中，回应网友 @alexgetmancom 与 @Roseofwolf 追问其删帖与少发帖原因时写下上述评论。删帖原因为其本人陈述的事实，对平台氛围与注意力回报的评价属于其个人体验与判断。",
+   "url": "https://x.com/karpathy/status/2135423469009678683",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Andrej Karpathy (@karpathy)",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/karpathy/status/2135423469009678683"
+    },
+    {
+     "author": "Andrej Karpathy (@karpathy，同串补充说明删帖原因)",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/karpathy/status/2135417218179740080"
+    }
+   ]
+  },
+  {
+   "title": "马斯克称 Neuralink 盲视项目 Blindsight 已准备好首次人体植入，目前正等待 FDA 批准",
+   "summary": "核心判断：马斯克宣布 Neuralink 面向全盲人群的视觉恢复植入物 Blindsight 已具备首次人体植入条件，目前仅待美国 FDA 审批，并称该技术已在猴类实验中运行 5 年。原话：“Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval. It is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys.”（“Neuralink Blindsight 已准备好进行首次人体植入，目前正等待 FDA 批准。它能够让完全失明的人恢复视力，并且已经在猴子身上运行了 5 年。”）上下文与条件：北京时间 2026 年 12 月 23 日 03:06，马斯克在引用自己四分钟前关于 Neuralink 硬件设计（「隐形、与颅骨齐平、无线感应充电，不说没人知道你植入了设备」）及 @sourceryy 转发的 Ashlee Vance 访谈片段时发布上述声明。「已准备好首次人体植入」与「在猴子身上运行 5 年」为其本人自述的项目进展；能否获批以及在人体临床中恢复视力的具体程度，仍以 FDA 正式审批和后续临床结果为准。",
+   "url": "https://x.com/elonmusk/status/2135451845967634938",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/elonmusk/status/2135451845967634938"
+    },
+    {
+     "author": "Elon Musk (@elonmusk，同串前一条被引用原帖)",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/elonmusk/status/2135450804199043284"
+    }
+   ]
+  }
+ ]
+}
