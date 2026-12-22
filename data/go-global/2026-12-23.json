@@ -1,0 +1,70 @@
+{
+ "bot": "Go Global",
+ "date": "2026-12-23",
+ "status": "已检查 Reddit、Indie Hackers、Starter Story、Hacker News、Lenny、X 及独立博客/官方发布，收录 4 条；部分来源读取失败：Reddit 官方接口/RSS 403、Arctic Shift 500、Pullpush 403，Indie Hackers 403，Starter Story /stories 404，Business Wire 原页 403（均已走检索或转载补抓）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "BigIdeasDB 实测 37 款付费 iOS App 在 21 国的 App Store 定价：94.9% 照搬默认价，巴西/墨西哥默认价反而高于美国",
+   "summary": "市场：美国基准对比 20 个非美 App Store 市场（英、德、法、西、意、荷、爱、奥、瑞典、波兰、加拿大、日本、墨西哥、巴西、土耳其等共 21 国）。差异：苹果默认定价只按汇率与部分税费（含 VAT）换算，与当地人均收入（世界银行人均 GNI PPP）相关性仅 0.25；以 $4.99 App 为例，英国（£4.99≈$6.68）与瑞典（SEK 69≈$6.99）中位数比美国贵 34%，欧元区 7 国中位数为美价 112%，人均收入仅约美国 1/4 的巴西（R$29.90≈$5.43）和墨西哥（MXN 99≈$5.29）默认价反达美价 109% 和 107%，加拿大最低为 95%。做法与结果：可比美价的 25 款 App（495 次跨区核查）中，23 款（470/495，94.9%）完全照搬默认价，仅 1 款大型游戏在 17 国做深度降价（土/墨/巴降至约美价 30%），另 1 款在 8 国微调约 1 欧元；手动覆盖某国价格后，苹果不再自动随汇率/税费调整该区价格。口径：作者于 2026 年 11 月通过 Apple iTunes Lookup API 抓取、按 11-06 欧央行汇率折美元（美国价不含销售税，欧洲等含 VAT），未披露调价后转化率；作者为定价工具 BigIdeasDB 创始人。",
+   "url": "https://bigideasdb.com/app-store-pricing-by-country",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Om Patel (BigIdeasDB)",
+     "platform": "BigIdeasDB Blog",
+     "published": "2026-12-17",
+     "url": "https://bigideasdb.com/app-store-pricing-by-country"
+    }
+   ]
+  },
+  {
+   "title": "PricePush 拆解 Stripe Adaptive Pricing 与 PPP 在印度、巴西、波兰的差价：同显当地货币，前者仍比美价贵 2%–4%",
+   "summary": "市场：印度（INR）、巴西（BRL）、波兰（PLN）对比美国（USD）Web 订阅/结账页。差异：Stripe Adaptive Pricing（覆盖 150 国，不含尼日利亚、埃及、阿根廷）虽可展示当地货币并在一次性付款时解锁 Pix（巴西）、UPI（印度）、iDEAL（荷兰）、BLIK（波兰）等本地支付方式（跨境订阅仅限卡、Link、Apple Pay、Google Pay），但其按中间价汇率另向买家收 2%–4% 换汇费（卖家 0 附加费），不按当地购买力调价，$9.99 方案在印度（₹953–₹972）、巴西（R$58.90–R$60.05）、波兰（40.76–41.56 zł）折合美元均约 $10.19–$10.39。做法与结果：作者建议在同一 Stripe Price 上对重点低购买力市场手动设币种价（会覆盖 Adaptive Pricing，其按 PricePush-v3 模型测算为印度 ₹340≈$3.64、巴西 R$27.90≈$4.83、波兰 25.49 zł≈$6.37；手动价换汇费改由卖家承担，美国 Stripe 1%、荷兰 2%），其余国家由 Adaptive Pricing 自动转币种。口径：基于 2026-11-18 Stripe 文档与当日汇率估算，作者未做实盘结账或转化测试；文内援引 Stripe 2026-03-19 博客称 Adaptive Pricing 在 150 万次订阅结账测试（对照 1% 留出组）中平均提升 4.7% 转化（仅衡量切当地货币效果，不含降价）。",
+   "url": "https://pricepush.app/blog/stripe-adaptive-pricing-vs-ppp",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Antonio Cappiello (PricePush)",
+     "platform": "PricePush Blog",
+     "published": "2026-12-18",
+     "url": "https://pricepush.app/blog/stripe-adaptive-pricing-vs-ppp"
+    },
+    {
+     "author": "Stripe",
+     "platform": "Stripe Blog",
+     "published": "2026-03-19",
+     "url": "https://stripe.com/blog/adaptive-pricing-for-subscriptions"
+    }
+   ]
+  },
+  {
+   "title": "FlavorCloud 称 2026 黑五网一美国品牌出海结账转化率升 4.6 个百分点至 22.7%，爱尔兰/芬兰/西班牙订单翻倍",
+   "summary": "市场：美国品牌面向 46 个国际市场（以色列、加拿大、卡塔尔、新加坡、丹麦、爱尔兰、芬兰、西班牙、韩国、意大利、英国、澳大利亚等）。差异：非传统大市场转化与订单增幅居前且品类分化明显——结账转化率同比增幅前五为以色列（11.5%→27.8%，+16.3 个百分点）、加拿大（21.8%→33.3%，+11.5）、卡塔尔（17.1%→26.5%，+9.4）、新加坡（20.6%→27.8%，+7.2）、丹麦（14.3%→20.8%，+6.5）；订单增幅居前为爱尔兰（+120.1%）、芬兰（+109%）、西班牙（+106.3%）、韩国（+71.2%，客单价 +40.7%）；品类上英国电子科技订单 +176.8%、澳大利亚电子科技 +77.8%、新加坡美妆个护订单 +81.3% 且客单价 +57.1%。做法与结果：通过 FlavorCloud 跨境结账与履约网络承接 2026 年 Cyber Week（11-23 至 11-30，8 天）国际订单，同比 2025 年同期（11-24 至 12-01，8 天）全网结账转化率从 18.1% 升至 22.7%（+4.6 个百分点），两年均活跃的品牌订单量 +24.3%，客单价微降 0.9%。口径：FlavorCloud 自有网络同比数据，未披露总订单绝对值与商户样本量；网页顶栏标 12-14、正文电头标 12-17。",
+   "url": "https://flavorcloud.com/press-release/flavorcloud-cyber-week-2026-cross-border-checkout-conversion",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "FlavorCloud",
+     "platform": "官方新闻稿",
+     "published": "2026-12-17",
+     "url": "https://flavorcloud.com/press-release/flavorcloud-cyber-week-2026-cross-border-checkout-conversion"
+    }
+   ]
+  },
+  {
+   "title": "日本 Tabelog 多语言访日 App 上线约 1 年破 500 万下载：以本地评价+免日语即时预订打通 8 万家餐厅（转述，未读到 Business Wire 原页）",
+   "summary": "市场：面向访日国际游客的跨市场产品，下载中中国台湾、韩国、中国香港合计约占 50%，美澳加英合计约占 30%，其余来自欧洲和东南亚等；已支持英语、繁体中文、韩语、泰语 4 语，计划 2027 年新增西班牙语。差异：海外游客到日本找餐厅的两大障碍是担心踩「游客店」（更信任日本本地食客评价）以及大量餐厅需要日语电话预订。做法：Kakaku.com 旗下 Tabelog 于 2025 年 11 月推出独立多语言 App，开放日本本地约 90 万家餐厅、超 1 亿条本地评价与 2 亿张照片，并把全国超 8 万家餐厅做成多语言免审核即时预订（instant booking），2026-11-24 又新增美食导览、寿司课、茶道等体验预订。结果与口径：公司称截至 2026-12-15 累计下载破 500 万（2026 年 4 月破 200 万后，5–11 月日均新增超 1 万，10 月单月破 40 万），援引 Sensor Tower 称 2025-11 至 2026-11 在美、台、港、韩、泰均列同类下载第 1；未披露预订转化率或营收。注：Business Wire 原页 403，本文基于 The Canadian Press 2026-12-16 转载全文。",
+   "url": "https://www.thecanadianpressnews.ca/businesswire_press_releases/5-million-downloads-in-about-1-year-since-launch-tabelogs-multilingual-app-for-travelers-to/article_75f75083-d1c6-5283-a045-ab8222b5805c.html",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Kakaku.com / Tabelog（经 Business Wire 发布，The Canadian Press 转载）",
+     "platform": "The Canadian Press",
+     "published": "2026-12-16",
+     "url": "https://www.thecanadianpressnews.ca/businesswire_press_releases/5-million-downloads-in-about-1-year-since-launch-tabelogs-multilingual-app-for-travelers-to/article_75f75083-d1c6-5283-a045-ab8222b5805c.html"
+    }
+   ]
+  }
+ ]
+}
