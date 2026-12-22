@@ -1,0 +1,74 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-23",
+ "status": "已检查 X、Hacker News、Product Hunt、YouTube，收录 3 条；Reddit（403/429/500）与 Indie Hackers（403）直连受阻，经检索回退未发现近 24 小时达门槛条目",
+ "corrections": [],
+ "items": [
+  {
+   "title": "BandLab 宣布 2027 年 1 月 22 日起将核心创作工具 Studio 移出免费版，须订 Pro/Max 会员",
+   "summary": "音乐创作平台 BandLab 12 月 22 日发布帮助中心公告称，自 2027 年 1 月 22 日起（部分地区已先实施），Web、iOS 及 Android 端的录音、编辑与混音工具 Studio 将不再包含于免费版，须订阅 Pro（3 天试用后月付 14.99 美元，年付首年 99 美元、次年 149 美元）或 Max（年付首年 199 美元、次年 299 美元）。历史项目仍保留在曲库中并支持导出成品音频与分轨（stems），但打开编辑及多人协作项目要求所有协作者均持有效付费会员。官方未公布转化目标或现有付费率，公告发布后在 X 引发免费用户反弹。",
+   "url": "https://help.bandlab.com/hc/en-us/articles/63415042774553-An-update-to-BandLab-s-Free-Plan",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "BandLab",
+     "platform": "BandLab Help Center",
+     "published": "2026-12-22",
+     "url": "https://help.bandlab.com/hc/en-us/articles/63415042774553-An-update-to-BandLab-s-Free-Plan"
+    },
+    {
+     "author": "BandLab",
+     "platform": "BandLab Help Center",
+     "published": "2026-12-20",
+     "url": "https://help.bandlab.com/hc/en-us/articles/20758981227033-BandLab-Membership-FAQ"
+    },
+    {
+     "author": "lexinreverie",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/lexinreverie/status/2135399974565523597"
+    }
+   ]
+  },
+  {
+   "title": "OpenRouter 上线「Verified ZDR（经审计零数据留存）」分级，首日覆盖 127 个模型",
+   "summary": "AI 模型聚合平台 OpenRouter 宣布推出 Verified ZDR 分级，在原有合同承诺型 ZDR（零数据留存，不将提示词与输出写入硬盘、日志或训练库）基础上设两条认证路径：一是由批准的独立安全机构每季度审计源码与线上云配置（费用由模型供应商直付审计方，OpenRouter 不收审计或上架费，Modal 为首家）；二是通过 Stripe 供应商安全评估（涵盖 Google Vertex、Amazon Bedrock、OpenAI），同时配合持续金丝雀测试并公开例外留存项。官方称上线首日覆盖 127 个模型，未披露开启该分级后的成本或延迟变化。",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Abhinav Pola (OpenRouter)",
+     "platform": "OpenRouter Blog",
+     "published": "2026-12-21",
+     "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-22",
+     "url": "https://news.ycombinator.com/item?id=51012951"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 明确 Claude Opus 5.6 商业自助 API 默认留存数据 30 天，零留存须另行验证或走企业方案",
+   "summary": "Anthropic 12 月 22 日更新 Claude Opus 5.6 数据留存说明称，消费端套餐（Free/Pro/Max/Ultra 及 Claude Code）规则不变，但自助（self-serve）Claude Platform API 客户使用 Opus 5.6 时默认留存数据 30 天以检测跨会话安全攻击（未经明确许可不用于训练）。无专属客户团队的公司须通过官方验证门户（Verification Portal）另行申请零数据留存（ZDR）；企业客户仍可使用 ZDR 或由客户自加密托管、自动化系统监测滥用的 EFS（Enterprise Frontier Safeguards）。官方未披露自助客户申请 ZDR 的资质门槛与审批周期。",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "Claude Changelog",
+     "published": "2026-12-22",
+     "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-22",
+     "url": "https://news.ycombinator.com/item?id=51009951"
+    }
+   ]
+  }
+ ]
+}
