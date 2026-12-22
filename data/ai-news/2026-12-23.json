@@ -1,0 +1,88 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-23",
+ "status": "已检查 6 个平台，5 个正常（X、Hacker News、GitHub/Search API 备用、Product Hunt/hunted.space、YouTube）；部分信源读取失败：Reddit（arctic-shift 返回 500，官方 .json/.rss 与 pullpush 返回 403/超时）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Kimi 发布轻量快模型 K3.2 Flash：1M 上下文与原生图视输入，API 定价 $0.30/$1.20 每百万 token",
+   "summary": "月之暗面发布 K3 系列首个轻量快模型 Kimi K3.2 Flash，支持 1M 上下文及原生图片、视频输入，已于 12 月 22 日在 Kimi Work、Kimi Code、Kimi.ai 与 Kimi App 上线（12 小时内全量）。官方公布 API 定价为输入 $0.30/百万 token、输出 $1.20/百万 token，缓存输入 $0.006/百万 token（降价 98%），API 与开源权重将在未来数周开放。官方同时说明 K3.1 Pro 在高难度任务上仍更强，K3.2 Flash 与其他前沿模型存在差距，主打与 K3.1 Pro 搭配作并行子智能体，并适配华为昇腾 950DT 与平头哥真武 M890。热度：X 11,719 赞 / 1,091 转，HN 884 分 / 173 评（累计，12-23 07:18–07:19 北京时间）。来源/原话：已核实｜结论/数字：仅官方自报（API 与开源权重尚未开放供第三方复测）。",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Kimi / Moonshot AI",
+     "platform": "官方博客",
+     "published": "2026-12-22",
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+     "author": "@Kimi_Moonshot",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724"
+    }
+   ]
+  },
+  {
+   "title": "Claude 上线「保存网站登录」Beta：任务需登录时可代登，默认每次经 Passkey 人工批准",
+   "summary": "Anthropic 宣布 Claude 新增网站登录信息保存功能（Beta），正向美国区 Pro、Max、Ultra 订阅用户逐步推送，支持网页版、Mac（macOS 15+）、iOS 及 Claude Duet（不含 Android），可在云端浏览器与 Mac 内置浏览器中使用，暂不支持 Android、Windows 与 Claude in Chrome。官方文档提供「每次询问」（默认，由用户 Passkey 加密锁定，每次须确认）和「始终允许」（由 Anthropic 持有密钥加密，可免确认登录，定时任务首次须批准）两种模式；两种模式下 Anthropic 均可见网站域名与用户名，不支持查看或导出已存密码。热度：X 9,994 赞 / 440 转（累计，12-23 07:18 北京时间）。来源/原话：已核实｜结论/数字：仅官方自报。",
+   "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "Claude 帮助中心",
+     "published": "2026-12-22",
+     "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you"
+    },
+    {
+     "author": "@claudeai",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/claudeai/status/2135407515081064800"
+    }
+   ]
+  },
+  {
+   "title": "开发者用 Claude 审计自有网站 XSS 遭拦截：提交人脸扫描与证件申办「Defense Access」后获批",
+   "summary": "独立开发者 @ian 在 Comentr 发帖称，自己按测试驱动方式让 Claude 对自有网站进行 XSS 安全审计，被 Claude 拒绝完成并提示须申请 Anthropic 的「Defense Access」。其申请表措辞面向为客户做安全服务的公司团队，但作者以个人身份提交申请、完成人脸扫描并上传身份证件后最终获批。该经历在 Hacker News 引发关于安全护栏误伤正常开发测试流程的热议。热度：HN 1,669 分 / 506 评（累计，12-23 07:19 北京时间）。来源/原话：已核实｜结论/数字：未核实（单名开发者自述经历，Anthropic 未就该个案公开回应）。",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "@ian",
+     "platform": "Comentr",
+     "published": "2026-12-22",
+     "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+    },
+    {
+     "author": "Hacker News 社区",
+     "platform": "Hacker News",
+     "published": "2026-12-22",
+     "url": "https://news.ycombinator.com/item?id=51002442"
+    }
+   ]
+  },
+  {
+   "title": "Mistral 成立开放科学团队 Mistral Discovery：联合 CNRS、INRIA、CERN，承诺开源科学数据集与思维链",
+   "summary": "Mistral AI 宣布成立科学研究团队 Mistral Discovery，目前约十余名科学家并计划未来一年扩招，合作机构包括 CNRS、INRIA 和 CERN。团队主打开源、开放权重的科研模型与物理仿真工具（覆盖量子物理、材料、药物研发等），并承诺公开方法、数据集与思维链。官方称旗下开源模型 Mistral 5 Flash 与 Nano 在 CritPt 和 RiemannBench 物理与数学基准上领先 Claude Fable 5.1，体积为 Kimi K3.1 的七分之一，Nano 可在单台笔记本上运行。热度：X 12,571 赞 / 1,915 转，HN 1,191 分 / 244 评（累计，12-23 07:18–07:19 北京时间）。来源/原话：已核实｜结论/数字：仅官方自报（基准对比与硬件运行宣称尚未见独立第三方复现）。",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Mistral AI",
+     "platform": "官方博客",
+     "published": "2026-12-22",
+     "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+     "author": "@MistralAI",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/MistralAI/status/2135411818650534072"
+    }
+   ]
+  }
+ ]
+}
