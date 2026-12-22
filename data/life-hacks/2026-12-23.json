@@ -1,0 +1,48 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-23",
+ "status": "已检查 Reddit（官方 JSON 403、RSS 429、arctic-shift 500，已改用网页抓取 8 个版块）、HN 与 X，收录 2 条",
+ "corrections": [],
+ "items": [
+  {
+   "title": "博世 800 旗舰洗碗机碗篮 5 年就生锈断齿：高价机也避不开「包塑钢丝篮」通病，官方内胆终身防锈但碗篮保修仅 5 年",
+   "summary": "Reddit r/BuyItForLife 讨论帖（208 赞、147 评）中，楼主反映 2021 年购入的博世 800 系列洗碗机使用 5 年后下层碗篮包塑失效、插齿从根部锈断，因超出 5 年碗篮保修期 60 天未获赔付；155 赞热评称 2023 年款也出现类似锈断，108 赞热评指出包塑钢丝碗篮普遍存在该通病，另有用户分享用硅胶保护套延缓生锈，并讨论硬水与高氯水质对涂层老化的影响。核查博世美国官网保修说明：洗碗机不锈钢内胆与门体防锈穿为终身配件保修，但碗篮仅享第 2–5 年配件保修（不含碗篮小配件）；不同国家/地区保修政策可能不同。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1yrbr1a/5_year_old_bosch_800_racks_failing_already/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/BuyItForLife",
+     "platform": "Reddit",
+     "published": "2026-12-22",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1yrbr1a/5_year_old_bosch_800_racks_failing_already/"
+    },
+    {
+     "author": "Bosch Home Appliances US",
+     "platform": "官网保修说明",
+     "published": "2026-12-10",
+     "url": "https://www.bosch-home.com/us/owner-support/warranty-information"
+    }
+   ]
+  },
+  {
+   "title": "按住 Alt（Mac 为 Option）键再拖选，就能直接复制超链接里的部分文字，不用怕点开或拖走链接",
+   "summary": "Reddit r/LifeProTips 热帖（683 赞、73 评）分享，在桌面浏览器中按住 Alt 键（Mac 为 Option 键）再拖选超链接，可直接选中链接内的部分可见文字并复制，避免误点跳转或整条拖拽，无需浏览器扩展；热评另补充按住 Shift 滚轮可横向滚动页面。核查 Mozilla Firefox 官方帮助文档：明确列出「选择链接文字」快捷键为 Alt + 拖拽（Shift + 滚轮为左右滚动）；若 Firefox 手动开启了非默认的 browser.altClickSave，Alt+单击则会触发保存链接。",
+   "url": "https://www.reddit.com/r/LifeProTips/comments/1yr30fy/lpt_if_you_hold_the_alt_key_on_your_keyboard_you/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/LifeProTips",
+     "platform": "Reddit",
+     "published": "2026-12-22",
+     "url": "https://www.reddit.com/r/LifeProTips/comments/1yr30fy/lpt_if_you_hold_the_alt_key_on_your_keyboard_you/"
+    },
+    {
+     "author": "Mozilla Support",
+     "platform": "Firefox 官方帮助",
+     "published": "2026-09-12",
+     "url": "https://support.mozilla.org/en-US/kb/mouse-shortcuts-perform-common-tasks"
+    }
+   ]
+  }
+ ]
+}
