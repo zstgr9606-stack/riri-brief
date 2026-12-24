@@ -1,0 +1,90 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-25",
+ "status": "已检查 6 个外网平台（X、Hacker News、GitHub、Product Hunt、YouTube、Reddit）；Reddit 三条采集路径均失败（arctic-shift 500，官方 RSS/JSON 403），GitHub Trending 日榜页空返回已用 Search API 补查。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "OpenAI 在 ChatGPT 与 Codex 上线立体声「Sound」文本生音频模型",
+   "summary": "OpenAI 发布 Sound System Card 并宣布在 ChatGPT 与 Codex 桌面端、网页端上线专用文本生音频模型，可分层生成音效、环境音、器乐和按用户文稿配音，不支持编辑现有录音。功能面向 Go 及以上付费订阅开放，官方称搭配 GPT-6.3 Astra 效果最佳（官方自报，尚缺独立第三方测评）。",
+   "url": "https://deploymentsafety.openai.com/sound",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI",
+     "platform": "官方 System Card",
+     "published": "2026-12-23",
+     "url": "https://deploymentsafety.openai.com/sound"
+    },
+    {
+     "author": "OpenAIDevs",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/OpenAIDevs/status/2135893530501685493"
+    }
+   ]
+  },
+  {
+   "title": "多名开发者报告 OpenAI Codex 上线 Sound 后拒绝直接写 MIDI、乐谱或代码作曲",
+   "summary": "GitHub Issue #70477（codex-cli 0.179.0、GPT-6.3 Astra）及多名用户反馈，Sound 插件上线后 Codex 与 ChatGPT 拒绝直接输出原创 MIDI、乐谱或作曲代码，转而要求改用 Sound 生成音频；即便在 config.toml 禁用 Sound，拒答限制仍存在，且影响调用外部音乐插件。截至 2026-12-25 07:01 北京时间该 Issue 仍未关闭，OpenAI 尚未回应（网友经验）。",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "jasonaicardi 等",
+     "platform": "GitHub Issues",
+     "published": "2026-12-24",
+     "url": "https://github.com/openai/codex/issues/70477"
+    },
+    {
+     "author": "Hacker News 社区",
+     "platform": "Hacker News",
+     "published": "2026-12-24",
+     "url": "https://news.ycombinator.com/item?id=51042083"
+    }
+   ]
+  },
+  {
+   "title": "Fermion Research 开源 4.8 GB 本地推理模型 Neutrino-2：将 26.4B 循环模型压缩 11 倍",
+   "summary": "Fermion Research 基于 Thinking Machines Lab 的 26.4B 循环推理模型 Inkling-2-Mini 推出 4.80 GB 压缩版 Neutrino-2，官方自报在 9 项基准保留 98.8% 精度（86.97% vs 88.01%），在 16 GB 无风扇 M5 MacBook Air 上开启 131 MB 推测解码头可达 102.1 tok/s（关闭 44.4 tok/s，纯 CPU 17.3 tok/s），配合 Fermion-KV 可在 6.3 GB 内存运行 131K 上下文。权重采用 Fermion Community License 1.1，年营收与融资均低于 100 万美元的企业和个人免费（官方自报，尚无独立复现）。",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Fermion Research",
+     "platform": "官方博客",
+     "published": "2026-12-24",
+     "url": "https://www.fermionresearch.com/research/neutrino-2/"
+    }
+   ]
+  },
+  {
+   "title": "Mistral 为编程智能体 Vibe 发布新版 Harness，自报 Mistral 5 Nano/Flash 基准提分",
+   "summary": "Mistral 宣布为编程智能体 Vibe 推出新版 Harness（智能体执行框架），官方自报在 Artificial Analysis Coding Agent Index 上，Mistral 5 Nano 分数由 31 升至 42，Flash 由 43 升至 47。官方未附新版 Harness 详细改动清单，也未提供 Artificial Analysis 独立页链接（官方自报）。",
+   "url": "https://x.com/MistralAI/status/2136113685974421903",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Mistral AI",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/MistralAI/status/2136113685974421903"
+    }
+   ]
+  },
+  {
+   "title": "🔁 补看｜Cognition（Devin）公开生产对比：Gemini 4 Neon 越界修改投诉比 Opus 5.5 少 22.1%",
+   "summary": "Devin 团队 12 月 17 日发文对比非企业生产会话路由数据：从 Claude Opus 5.5 切到 Gemini 4 Neon 后，越界修改投诉降 22.1%、明确挫败感降 9.4%、任务完成率升 4.8%、合并 PR 会话升 4.4%，但已开启 PR 的合并率持平；Opus 5.5 主动跑本地测试频率高 28%，在仓库规范与前端细节上占优。部分指标由 LLM 裁判自动打分且未公开原始样本，对比版本为 Opus 5.5 而非 Opus 5.6（作者自报）。",
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Cognition (Devin)",
+     "platform": "官方博客",
+     "published": "2026-12-17",
+     "url": "https://devin.ai/blog/neon-vs-opus"
+    }
+   ]
+  }
+ ]
+}
