@@ -1,0 +1,50 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-25",
+ "status": "已检查 6 个外网平台（X、Hacker News、Product Hunt、Reddit、Indie Hackers、YouTube），收录 3 条；Reddit 直连接口（www/old 403、RSS 404、arctic-shift 500/超时）与 Indie Hackers 首页（403）已通过备用搜索渠道检索，Product Hunt 日榜前 5 均为工具类发布无新增商业数据未收录",
+ "corrections": [],
+ "items": [
+  {
+   "title": "雇主自述不再续聘合作两年的印尼 Upwork 前端外包，称 AI 迭代更快、哪怕免费也不再外包",
+   "summary": "X 用户 @ChaseHDalton 发帖自述，两年前在 Upwork（海外自由职业外包平台）合作过一位英语好、交付靠谱的印尼前端网页设计师，对方当天来询新活时被其回绝。作者称除非达到前 0.001% 水平，否则用 AI 做前端迭代更快更省钱，哪怕对方收费 0 美元/小时也更愿用 AI，并称对方在需求不明时难承担每月 200 美元的 AI 编程工具订阅。仅为单一雇主个人经历与主观判断，未附项目复杂度、报价及耗时对比，不代表整体外包市场统计。",
+   "url": "https://x.com/ChaseHDalton/status/2135897611848802583",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "@ChaseHDalton",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/ChaseHDalton/status/2135897611848802583"
+    }
+   ]
+  },
+  {
+   "title": "印度电动网约车 Shoffr 宣布停运：联合创始人复盘 70 辆车租约、税改与股东诉讼拖垮现金流",
+   "summary": "Shoffr 联合创始人 Vikas Bardia 在 X 发文宣布，公司已于 12 月 1 日关闭德里、12 月 6 日关闭班加罗尔运营。其自述 2026 年 3 月签下 70 辆异地上牌电动车租约，4 月当地加征电动车道路税后无法在班加罗尔运营，6 月转开海得拉巴深折 4 个月仍无需求，退车损失押金；7 月愿低于 2024 年 3 月用户轮约 10 亿卢比估值折价融资，但 8 月第三位股东向 NCLT（印度国家公司法法庭）起诉，9 月法庭下达临时禁令禁止变更股权结构，致投资人退出、11 月底仅剩 40%–50% 车队可运行。仅为创始人单方自述，未读到起诉方回应及法庭文件，且「单车收入行业领先」未附财务明细。",
+   "url": "https://x.com/vikasbardia/status/2136024352667893940",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Vikas Bardia (@vikasbardia)",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/vikasbardia/status/2136024352667893940"
+    }
+   ]
+  },
+  {
+   "title": "HN 网友警示：Vultr 新加坡生产服务器断网 3 天且工单无回复，发帖约 7 小时后恢复",
+   "summary": "HN 用户 nojs 发帖称，其 Vultr 生产服务器在新加坡机房维护后连续 3 天断网且仍被计费，实例无法获取 DHCP（自动分配 IP 地址协议）租约致无法 SSH 迁出数据，多张工单无回应；发帖约 7 小时后其更新称收到客服回复，网络工程师已修复 DHCP/IPv4 问题。评论区另有用户反馈托管 Kubernetes 异常或同类问题等回复 7 天，亦有法兰克福区用户称客服体验良好。均为网友自述，未见 Vultr 官方故障公告或复盘。",
+   "url": "https://news.ycombinator.com/item?id=51031812",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "nojs",
+     "platform": "Hacker News",
+     "published": "2026-12-24",
+     "url": "https://news.ycombinator.com/item?id=51031812"
+    }
+   ]
+  }
+ ]
+}
