@@ -1,0 +1,96 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-25",
+ "status": "采集窗口 2026-12-24 07:00 至 2026-12-25 07:00（北京时间）。已核查追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、Dwarkesh / Lex Fridman / Peter Diamandis（Moonshots）/ BG2 / No Priors / All-In / YC / a16z / Lenny's / Joe Rogan 公开更新及中文原创专访检索。本期共收录 4 条一手原声。黄仁勋、Dario Amodei、Demis Hassabis、Andrej Karpathy、扎克伯格，以及 Peter Thiel、Brian Chesky、张一鸣、梁文锋在窗口内无新增可核实重要一手观点；Sam Altman 仅转发 GPT-Ada 合作成果并配文「Whoa」，未达到独立观点收录标准。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "马斯克敲定 Grok 4.8 采用 1.8T 循环模型并称圣诞后推出测试版：3.6T 循环模型已启动训练，预计约 20 天完成",
+   "summary": "核心判断：马斯克确认 xAI 已决定将 1.8T 循环（looped）架构模型用于 Grok 4.8，理由是其表现「远超」1.7T 非循环模型；该 1.8T 模型现已进入强化学习（RL）阶段且指标持续上升，计划在圣诞节后不久至少推出测试版（beta）。同时，更大规模的 3.6T 循环模型已启动训练，包含更多独有训练数据，预计约 20 天完成。原话：“We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas. The 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.”（“我们决定为 Grok 4.8 采用 1.8T 循环模型，因为它的表现远超 1.7T 非循环模型。1.8T 目前处于强化学习阶段且仍在提升，圣诞节后不久将至少发布一个测试版。3.6T 循环模型已开始训练，拥有更多独有训练数据，预计约 20 天完成。”）上下文与条件：北京时间 2026 年 12 月 25 日 06:08，马斯克在 X 主动发文披露上述路线选择与训练节点。对照 12 月 22 日他称「1.8T 本周完成训练、3.6T 本周末启动训练」的说法，本次明确了 Grok 4.8 的最终选型、RL 进展与 3.6T 的开训状态。事实与预测区分：选定 1.8T 循环架构、进入 RL 及 3.6T 启动训练为马斯克本人披露的研发状态（未附公开基准数据）；「远超」为其主观评价，「圣诞节后不久发测试版」与「约 20 天完成」属于预期时间表。",
+   "url": "https://x.com/elonmusk/status/2136222634945790377",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/elonmusk/status/2136222634945790377"
+    }
+   ],
+   "new_since": "相比 12 月 22 日首次披露 1.8T/3.6T 循环模型，本次新增：明确 Grok 4.8 最终选定 1.8T 循环模型（淘汰 1.7T 非循环）、进入 RL 阶段并预告圣诞后推出 beta，以及 3.6T 已正式开训且预计约 20 天完成",
+   "prior": [
+    {
+     "title": "12-22 马斯克首次披露 1.8T 与 3.6T 循环模型训练排期",
+     "url": "https://x.com/elonmusk/status/2135246488980639990"
+    }
+   ]
+  },
+  {
+   "title": "Satya Nadella 提出「攻击者与智能体对齐问题」：攻击者能点火却难控火势，防御原语必须以机器速度推进",
+   "summary": "核心判断：Satya Nadella 借微软安全研究团队对黑客 AI 智能体服务器的实证分析，提出「攻击者—智能体对齐问题（attacker-agent alignment problem）」：当下网络攻击者虽然能用智能体「点火」，但仍难以控制火势如何蔓延；为了让防守方取得优势，行业必须持续推进能以机器速度运行的全新安全原语与防御机制。原话：“The attacker-agent alignment problem: today, attackers can start fires but can't control how they spread. To give defenders an advantage, we have to keep pushing new security primitives and defense mechanisms that operate at machine speed.”（“攻击者与智能体的对齐问题：今天，攻击者可以纵火，却无法控制火势如何蔓延。为了让防守方占据优势，我们必须不断推进以机器速度运行的新安全原语和防御机制。”）上下文与条件：北京时间 2026 年 12 月 24 日 08:37，Nadella 在 X 转发微软安全博客 12 月 23 日研究报告时作出上述评论。该报告分析了数百台因配置失误暴露在公网的攻击者智能体框架服务器（如 CyberStrikeAI），记录到攻击者指令与智能体执行之间的偏差案例（例如要求「100% 确认」可悄然窃取资金，智能体却一次性转空商户钱包）以及 5 天攻击 25 个目标、消耗 16 亿 token 仅花费约 30 美元推理成本的低门槛现状。延续其 12 月 20 日关于「网络安全新规律」的长文，本次进一步把焦点落到攻防双方的机器速度竞赛。事实与预测区分：微软报告中的暴露服务器与对话日志为已观测事实；「攻击者难控蔓延」及「需以机器速度防御」是 Nadella 对当前攻防态势与应对方向的判断。",
+   "url": "https://x.com/satyanadella/status/2135897554567184725",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Satya Nadella (@satyanadella)",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/satyanadella/status/2135897554567184725"
+    },
+    {
+     "author": "Microsoft Security Research & Threat Intelligence（文中所附报告）",
+     "platform": "Microsoft Security Blog",
+     "published": "2026-12-23",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    }
+   ],
+   "new_since": "延续 12 月 20 日 AI 网络安全长文，本次结合微软 12 月 23 日对真实攻击者 AI 智能体对话的实证研究，首次提出「攻击者—智能体对齐问题」",
+   "prior": [
+    {
+     "title": "12-20 Satya Nadella 长文《火的不对称性与网络安全新规律》",
+     "url": "https://x.com/satyanadella/status/2134674194805731805"
+    }
+   ]
+  },
+  {
+   "title": "马斯克回应美议员就乌克兰 Starlink 限制要求调查：民用系统禁止进攻性军事用途，军用打击决策应归五角大楼 Starshield",
+   "summary": "核心判断：针对美国众议员 Jimmy Panetta 要求国会调查 SpaceX 曾在乌克兰限制 Starlink 服务一事，马斯克重申民用 Starlink 与军用 Starshield 的产品及责任边界：民用系统本就不适用于进攻性军事行动，且服务条款一直明确禁止并被蓄意违反；军用需求应由独立系统 Starshield 承担，交由美国国防部掌握打击决策权，而 Starshield 上线延误归咎于国会拨款拖延。原话：“Second, civilian systems are not meant for offensive military actions. Those have always been the Starlink terms of service and always will be. The terms were deliberately violated. ... Third, Starshield is a separate system, where the kill decision is in the hands of the Pentagon, as it should be. Congressional delays in funding slowed down bringing Starshield online.”（“第二，民用系统并非用于进攻性军事行动。这一直是、也将永远是 Starlink 的服务条款，而这些条款遭到了蓄意违反。……第三，Starshield 是一个独立系统，致命打击决策权理应掌握在五角大楼手中。国会拨款延误拖慢了 Starshield 的上线。”）上下文与条件：北京时间 2026 年 12 月 25 日 01:48，马斯克在 X 回复众议员 Jimmy Panetta 的发帖（Panetta 称 SpaceX 承认在乌限制 Starlink 损害乌方防御，并要求国会传唤作证与追责）。马斯克在回复开头亦对 Panetta 作出强烈个人指责。事实与预测区分：Starlink 民用条款定位与 Starshield 独立军用系统的划分是马斯克代表 SpaceX 公开重申的立场；关于「蓄意违约」及「国会拨款延误导致上线变慢」属于马斯克单方陈述与归因。",
+   "url": "https://x.com/elonmusk/status/2136157058399695006",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/elonmusk/status/2136157058399695006"
+    },
+    {
+     "author": "Rep. Jimmy Panetta (@RepJimmyPanetta，被回复原帖)",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/RepJimmyPanetta/status/2136132723613851728"
+    }
+   ]
+  },
+  {
+   "title": "马斯克给特斯拉得州太阳能工厂设激进目标：若 12 个月内未能启动量产「我会很失望」",
+   "summary": "核心判断：面对外界对特斯拉得州百亿美元太阳能工厂「2028 年完工、2029 年初商运」的时间表预期，马斯克公开给出大幅提前的个人目标，称如果太阳能业务未能在 12 个月内启动规模化量产，他会感到失望。原话：“I’d be disappointed if solar didn’t begin volume production within 12 months”（“如果太阳能业务未能在 12 个月内开始量产，我会很失望。”）上下文与条件：北京时间 2026 年 12 月 24 日 15:34，马斯克在 X 转发博主 Sawyer Merritt 关于特斯拉得州太阳能工厂建设进展的帖文（原帖称该项目投资 100 亿美元、年产能 100GW、总建筑面积 1500 万平方英尺，预计 2028 年竣工、2029 年初投产）并作出上述回应。马斯克未在帖中说明「12 个月内量产」是指整座工厂全产能投产还是早期产线先行出货。事实与预测区分：该表态为马斯克个人对量产节奏的激进期望与施压目标，并非公司正式披露的工程竣工或财报指引。",
+   "url": "https://x.com/elonmusk/status/2136002606157955165",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/elonmusk/status/2136002606157955165"
+    },
+    {
+     "author": "Sawyer Merritt (@SawyerMerritt，被引用原帖)",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/SawyerMerritt/status/2135943611309240743"
+    }
+   ]
+  }
+ ]
+}
