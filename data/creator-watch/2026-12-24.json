@@ -1,0 +1,104 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-24",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（李厂长、黄白、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、HN、Bluesky、Product Hunt @marclou。读取失败的信源：Reddit（arctic-shift，u/marclouv 与备用 u/marclouvion 的帖子和评论接口均返回 HTTP 500，不能视为无更新）。其余信源读取成功（黄白、木子小红书首次返回空列表，重试后读到；Product Hunt 首次出现 Cloudflare「Just a moment...」，重新加载后主页正常打开，最新发布仍为约 9 天前的 MailCheap，无新发布）。补记：黄白 GitHub 的 huangbai-dubbing 仓库创建于 12-21，此前几期只看了 atom 动态、漏掉了仓库列表，本期补录。未收录的零散内容：Zara 在 X 的其余动态多为用 Pomelo 给网友网站做重设计的回复，另在 Lenny 的提问下推荐了几个产品经理个人网站；Marc Lou 在 X 说自己在塞浦路斯遇到一位有 10 万 Instagram 粉丝、靠讲新 AI 工具每月收入 5 万到 10 万美元的人，另有健康指标更新和个人动态及回复；李厂长、木子、黄白在 X 无新帖；李厂长、木子、Zara、Marc Lou 的 YouTube 无新视频；李厂长、木子、黄白的 B站和小红书无新作品；Zara Substack 无新文章；Zara GitHub follow-builders 仍只有机器人定时提交；Marc Lou GitHub mailcheap 在 12-23 有一次本人同步提交（改从备用库读取管理员邮件统计），属代码同步，未单列；HN 无新内容；Bluesky 新帖为 DataFast Replays，与 X 同文，已合并。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "黄白（GitHub）：公开「黄白配音」技能，用本人音色做 AI 口播、画外音和局部补录",
+   "summary": "仓库 huangbai-AI/huangbai-dubbing 创建于 12-21 19:23（北京时间）。说明写的是一套技能：用黄白本人音色做整篇 AI 口播、画外音、局部补录或改词，基于 LibTV 的 Seed Audio 1.5。覆盖全稿读法标注、提示词编写、试读回听、原速干声交付，以及真人出镜（A-roll）局部改词时的口播画面补录和与剪映的衔接流程。安装方式是把含 SKILL.md 的文件夹放进 ~/.codex/skills/ 等 skills 目录。说明注明，实际生成配音或补录画面需配合已登录的 LibTV 工具和本人已授权的干净参考音频。同系列还有黄白 Aroll Maker、Broll Maker、Video Editor 和 LibTV 课程。",
+   "url": "https://github.com/huangbai-AI/huangbai-dubbing",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-21",
+     "url": "https://github.com/huangbai-AI/huangbai-dubbing"
+    }
+   ]
+  },
+  {
+   "title": "黄白（GitHub）：公开 macOS 微信 4.x 后台自动回复系统 wechat-auto-reply",
+   "summary": "仓库创建于 12-23 16:32（北京时间）。说明称这是面向 macOS 微信 4.x 的本地自动读取与纯后台静默回复系统，设计目标是零注入的读写分离、六道防封控护栏、零打扰后台投递和零弹窗系统常驻。读消息只走本地 SQLCipher 只读数据库轮询，不注入微信进程；发消息基于 BiboyQG/WeChat-MCP 的 background 模式，不移动鼠标、不把微信拉到前台。六道闸门包括白名单、连发合并、拟人延迟、频率限流、键鼠与草稿保护、连续失败熔断。回复会参考与该好友的历史聊天样本模仿本人日常口吻；语音消息先本地解码再做语音识别，转不出来就放进草稿箱等人工处理；分享卡片、图片和表情包也会结合上下文接话。另有只监听 127.0.0.1:18660 的本地中文看板，带一键急停、白名单管理和演练测试。以上均为仓库说明自述，未实测。",
+   "url": "https://github.com/huangbai-AI/wechat-auto-reply",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-23",
+     "url": "https://github.com/huangbai-AI/wechat-auto-reply"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：圣诞礼物，24 小时内免费帮网友「去 AI 味」重设计网站",
+   "summary": "12-23 09:20（北京时间）在 X 发帖：作为圣诞礼物，接下来 24 小时免费帮大家 de-slop（去掉网站的 AI 套路感）网站，请大家回复想被重设计的网站，先到先得。之后她陆续回复和引用了多位网友发来的网站，贴出用 Pomelo 重设计后的效果，有的写明用了 5 个或 7 个提示词，并请对方私信获取链接；对有些网站她回复说本来就已经很好。有人问她的去 AI 味流程或是否在用自己做的 skill，她回复说用的是 Pomelo。",
+   "url": "https://x.com/zarazhangrui/status/2135546168788824081",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/zarazhangrui/status/2135546168788824081"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：给 DataFast 上线 Replays 会话回放功能",
+   "summary": "12-23 19:44（北京时间）在 X 发帖，Bluesky 同步为同一内容。他说终于给 DataFa.st 加上了 Replays，现在可以观看访客在网站上的操作。实现上用 rrweb 给页面拍快照，再像视频一样回放点击、滚动和页面切换。该功能面向 Growth 套餐和保留原套餐权益的老用户（grandfathered plans）。在回复中他说回放有存储限制，取决于套餐；有人问 PostHog 开源版已免费提供类似功能，他回答理由和 1,170 人选择 DataFast 而不是 PostHog 的原因一样。",
+   "url": "https://x.com/marclou/status/2135702984365678826",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/marclou/status/2135702984365678826"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-23",
+     "url": "https://bsky.app/profile/marclou.bsky.social/post/3n5dihs5s7t2x"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：让 GPT 6.3 Astra 用 31 分钟做出蚂蚁版「帝国时代」，并感慨「RIP I made」",
+   "summary": "12-23 22:48（北京时间）在 X 发帖并附视频。他说看到 @montakaoh 的应用后，让 GPT 6.3 Astra 按「build Age of Empires but with ants」做一个以蚂蚁为主角的即时战略游戏，游戏花了 31 分钟建成，并附上 ants-of-empire.vercel.app。他感叹做应用正变得越来越容易、越来越便宜。12-24 00:19 他又引用这条帖子写道：多年来每条发布推文都以「I made…」开头，即使 2025 年 AI 接手写代码，他仍要在提示词上花心思；现在一个好点子加一个糟糕的提示词就能得到一个漂亮的应用，他已经不觉得应用是自己做的了，最后写「RIP “I made”」。",
+   "url": "https://x.com/marclou/status/2135749266563830231",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/marclou/status/2135749266563830231"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/marclou/status/2135772167996629467"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou 周报 Just Ship It：6 of my 50 startups made $100,000+",
+   "summary": "12-24 00:37（北京时间）发布。Marc Lou 说他的 50 个创业项目里有 6 个收入超过 10 万美元，另外 44 个没有。他公布 $150K Hackathon（此前称 $100K Hackathon，由 Higgsfield 赞助、与 @jackfriks 共同举办）的结果：7,898 名参与者、来自 131 个国家，合计收入 904,130 美元；312 人赚到钱，其中 118 人赚到 100 美元以上、42 人赚到 1,000 美元以上、11 人赚到 10,000 美元以上。有收入的作品类别为：营销和销售工具 53 个、照片和视频产品 50 个、效率工具 46 个、开发者工具 28 个、圣诞产品 26 个、教育产品 14 个、游戏 10 个。他说正在和 jackfriks 筹备一场直播发放奖品。后半部分回顾了此前已发布的 DataFast Wrapped 2026 数据（1,137 位客户、追踪支付金额约 10.19 亿美元等）。",
+   "url": "https://marclou.com/p/6-of-my-50-startups-made-100-000",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "Just Ship It 周报",
+     "published": "2026-12-24",
+     "url": "https://marclou.com/p/6-of-my-50-startups-made-100-000"
+    }
+   ]
+  }
+ ]
+}

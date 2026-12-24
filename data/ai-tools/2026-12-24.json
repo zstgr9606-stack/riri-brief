@@ -1,0 +1,114 @@
+{
+ "bot": "AI Tools",
+ "date": "2026-12-24",
+ "status": "已检查 Hacker News Show HN、GitHub、Hugging Face、Product Hunt Atom 和 X；Product Hunt 网页与榜单、There's An AI For That、Futurepedia 返回 403，PH 候选取不到票数未收。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Sparcero EU & UK Exchanges API 给做行情和回测的开发者免费提供 38 家欧英交易所 JSON 数据，基于 MiFID II 法规采集但有约 15 分钟延迟",
+   "summary": "开发者（HN 用户 janmo）基于欧盟与英国 MiFID II 盘后公开数据规则，汇总 25 国 38 家交易所的股票、ETF、债券、期权与期货行情：用邮箱免费注册即可按 ISIN 查询最新价、逐笔成交与 K 线，每日限 5 万次请求和 2 GB，无实时价与复权且非企业版需署名。12 月 24 日查看时 Hacker News 331 分、57 条评论；暂无公开的使用或收入数据。将监管强制公开但零散的短期文件整理成统一接口，是开发者数据服务的切入方向。",
+   "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+   "label": "关注度 12/24 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "Sparcero",
+     "platform": "官网",
+     "published": "",
+     "url": "https://sparcero.com/apis/eu-uk-exchanges/"
+    },
+    {
+     "author": "janmo",
+     "platform": "Hacker News",
+     "published": "2026-12-21",
+     "url": "https://news.ycombinator.com/item?id=50987780"
+    }
+   ]
+  },
+  {
+   "title": "Paraph 把自托管 Markdown 协作做成类似 Google Docs 的批注与修订工具：单文件 Rust 服务，内置 MCP 让 AI 只能提修改建议、由人审批",
+   "summary": "开发者 Karan Sharma 用单文件 Rust 服务端配合 SQLite 或 PostgreSQL 实现自托管 Markdown 实时协作：支持修订建议、页边批注、版本审批（文档改动后旧审批自动标过期），内置 MCP 服务可给 AI 代理分配只提建议不直接改文的权限，AGPL-3.0 开源。12 月 24 日查看时 Hacker News 68 分、12 条评论，GitHub 145 个星标、1 个 fork；暂无公开的使用或收入数据。把 AI 权限收口在「提建议、人审批」是协作类应用的实用形态。",
+   "url": "https://github.com/mr-karan/paraph",
+   "label": "关注度 12/24 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "Karan Sharma",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/mr-karan/paraph"
+    },
+    {
+     "author": "mr-karan",
+     "platform": "Hacker News",
+     "published": "2026-12-22",
+     "url": "https://news.ycombinator.com/item?id=51010129"
+    }
+   ]
+  },
+  {
+   "title": "Inferrax 是专为 Apple Silicon 写的 Rust + Metal 4.1 大模型推理引擎：不依赖 Python 或 llama.cpp，把 95B 稀疏混合专家模型压进约 23 GiB 内存",
+   "summary": "开发者 Erfan Zare Chavoshi 针对大参数稀疏混合专家模型在消费级 Mac 上容易爆内存的问题，用 Rust 和原生 Metal 4.1 写了纯文本推理服务：直接只读映射 MLX SafeTensors 权重、按需把命中专家块载入固定 GPU 显存池，并提供 OpenAI 与 Anthropic 接口（可接 Claude Code），仅支持 Apple Silicon macOS，MIT 开源。12 月 24 日查看时 Hacker News 285 分、81 条评论，GitHub 309 个星标、11 个 fork；暂无公开的使用或收入数据，在 64 GiB M5 Max 上峰值内存 23.19 GiB 及相对 Apple MLX 1.55 倍速度为作者自报。",
+   "url": "https://github.com/erfanzar/inferrax",
+   "label": "关注度 12/24 观察，性能作者自报，暂无使用数据",
+   "sources": [
+    {
+     "author": "Erfan Zare Chavoshi",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/erfanzar/inferrax"
+    },
+    {
+     "author": "erfanzar",
+     "platform": "Hacker News",
+     "published": "2026-12-23",
+     "url": "https://news.ycombinator.com/item?id=51022963"
+    }
+   ]
+  },
+  {
+   "title": "MesmerTools TTS Generator 把蒸馏版 KokoroTTS 塞进约 0.74 MB 的网页 WebAssembly 引擎，文本不离开浏览器即可离线朗读",
+   "summary": "开发者 mesmertech 将开源语音模型 KokoroTTS 蒸馏压缩后做成免注册网页工具：输入英文文本、从 10 个音色中任选即可在浏览器本地合成语音，主音色 Heart v4 原始体积 0.58 MB（含引擎压缩包 0.74 MB），权重以 Apache-2.0 开源。12 月 24 日查看时 Hacker News 240 分、55 条评论，Hugging Face 45 个赞；同日 Hugging Face 显示模型下载 301 次（平台统计，非用户数），单核 CPU 1326 倍实时速度为作者自报，网页端暂无公开使用或收入数据。超轻量浏览器本地模型可实现极低算力成本的免费工具站。",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "label": "关注度与 HF 下载 12/24 观察，速度作者自报",
+   "sources": [
+    {
+     "author": "mesmertech",
+     "platform": "官网",
+     "published": "",
+     "url": "https://mesmer.tools/free-tools/tts-generator"
+    },
+    {
+     "author": "mesmertech",
+     "platform": "Hugging Face",
+     "published": "2026-12-21",
+     "url": "https://huggingface.co/mesmertech/mesm-tts"
+    },
+    {
+     "author": "mesmertech",
+     "platform": "Hacker News",
+     "published": "2026-12-22",
+     "url": "https://news.ycombinator.com/item?id=51000025"
+    }
+   ]
+  },
+  {
+   "title": "Semblense 给自托管相册 Immich 的 Mac 用户做了原生桌面端：支持离线下载相册与 RAW 调色，但要求 macOS 26 以上且导出 RAW 需订阅",
+   "summary": "独立开发者（HN 用户 ricobecks）针对开源自托管相册 Immich 缺少原生 Mac 桌面端的问题做了 Semblense：输入服务器地址与 API 密钥即可按日期、地点或人物浏览，支持拖拽到访达、整本相册离线缓存和 RAW 调色；目前 TestFlight 免费，正式版 12.99 欧元买断，保存 RAW 导出 JPEG 需另购 Develop 订阅。12 月 24 日查看时 Hacker News 92 分、25 条评论；暂无公开的使用或收入数据。围绕热门开源自托管服务的客户端短板做付费原生应用，是清晰的独立变现路径。",
+   "url": "https://semblense.ricobeck.de/",
+   "label": "关注度 12/24 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "ricobecks",
+     "platform": "官网",
+     "published": "",
+     "url": "https://semblense.ricobeck.de/"
+    },
+    {
+     "author": "ricobecks",
+     "platform": "Hacker News",
+     "published": "2026-12-22",
+     "url": "https://news.ycombinator.com/item?id=51008514"
+    }
+   ]
+  }
+ ]
+}

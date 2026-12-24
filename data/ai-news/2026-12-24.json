@@ -1,0 +1,115 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-24",
+ "status": "已检查 5 个平台（X、Hacker News、GitHub、Product Hunt、YouTube），收录 5 条（含 1 条补看）；Reddit 读取失败（arctic-shift 返回 500，官方 RSS 与 JSON 返回 403）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "智谱 Z.ai 开放 GLM-5.4 模型权重：约 754B 参数 Loop Transformer，支持 SGLang/vLLM 部署",
+   "summary": "Z.ai 在 Hugging Face 开放旗舰模型 GLM-5.4 权重（safetensors 共约 7540 亿参数、总文件约 780 GB，支持 SGLang、vLLM、TokenSpeed 与 Transformers 部署）。官方博客称其采用 Loop Transformer（共享权重层多轮迭代）架构，智力水平可比肩 2T–3T 参数模型，但也自述易陷入过长思考循环；协议允许免费商用与微调，但年营收超 10 亿美元的 MaaS 服务商商用前须通过 Z.ai 安全审查。参数量与协议已核实，性能比肩 2T–3T 为官方自报，尚缺第三方实测。",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Z.ai",
+     "platform": "Hugging Face",
+     "published": "2026-12-23",
+     "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+     "author": "Z.ai",
+     "platform": "官方博客",
+     "published": "2026-11-23",
+     "url": "https://z.ai/blog/glm-5.4"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI 公开「Animating Worlds」预览：展示人类与 GPT-Ada 用代码驱动 3D 工具制作可编辑动画",
+   "summary": "OpenAI 发布「Animating Worlds」预览页，展示创作者借助 Voyager 计划前沿模型 GPT-Ada，通过编写代码并调用专业 3D 工具生成角色、灯光、布料与镜头运动均可独立二次编辑的动画场景，并可将同一 3D 世界直接改造成可交互游戏。页面未公布生成耗时、人工修改比例及成本，且 GPT-Ada 目前仅限 Voyager 合作企业与研究机构使用；属官方演示，未见独立第三方复现。",
+   "url": "https://openai.com/index/animating-worlds/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI",
+     "platform": "官方博客",
+     "published": "2026-12-23",
+     "url": "https://openai.com/index/animating-worlds/"
+    },
+    {
+     "author": "@OpenAI",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/OpenAI/status/2135793003688288338"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-22 OpenAI 推出 Voyager 计划并首发 GPT-Ada",
+     "url": "https://openai.com/index/voyager/"
+    }
+   ]
+  },
+  {
+   "title": "Mistral 上线 Vibe Max 订阅档：月费 $74.99，提供 5 倍 Pro 额度用于全天候编程与 Agent 任务",
+   "summary": "Mistral 宣布为旗下个人与编程智能体 Vibe 推出 Max 订阅档，月费 74.99 美元（不含税），面向在 CLI、IDE 与网页端重度使用的用户。官方定价页显示，Max 档基于 Mistral 5 Flash 和 Nano 模型，包含 Pro 档（14.99 美元/月）全部功能，并提供 5 倍于 Pro 档的额度、更快响应与高峰期优先访问权；定价页未披露具体的消息数或 token 上限。",
+   "url": "https://mistral.ai/pricing/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Mistral AI",
+     "platform": "官网定价页",
+     "published": "",
+     "url": "https://mistral.ai/pricing/"
+    },
+    {
+     "author": "@MistralAI",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/MistralAI/status/2135646884492714155"
+    }
+   ]
+  },
+  {
+   "title": "🔄 更新 HN 1,572 分热议：开发者称 Claude 全系列模型拒绝为其自有硬件与协议做模糊测试",
+   "summary": "HN 用户 cik 发帖称自己开发了一套通信协议与硬件开发板，但 Claude 全系列模型现已拒绝协助进行模糊测试（fuzz），促使其停用 Claude 并转向开放权重模型；该帖在约 15 小时内升至 1,572 分、702 条评论。原帖未公开具体提示词与截屏，属单一作者自述且未独立复现，Anthropic 尚未回应。",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "cik",
+     "platform": "Hacker News",
+     "published": "2026-12-23",
+     "url": "https://news.ycombinator.com/item?id=51019938"
+    }
+   ],
+   "new_since": "继此前单模型拦截生物代码及自有网站 XSS 审计后，开发者反馈误拦波及全系列模型的常规硬件与协议模糊测试，HN 讨论热度升至 1,572 分 / 702 评",
+   "prior": [
+    {
+     "title": "12-23 开发者用 Claude 审计自有网站 XSS 遭拦截并申办 Defense Access",
+     "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+    }
+   ]
+  },
+  {
+   "title": "🔁 补看 NVIDIA 开源多桌面电脑操控智能体工具包 NOCA，今日登顶 GitHub Trending",
+   "summary": "博客与论文发布于 12 月 18 日，今日以单日新增 2,976 星冲上 GitHub Trending 总榜第一。NVIDIA 开源的实验性工具包 NOCA（Apache 2.0 协议）支持从单个终端在多台隔离虚拟机上并行运行跨桌面应用、浏览器与命令行的智能体任务，并借助 NVIDIA OpenShell 在模型外部强制执行文件、网络、凭据隔离与人工审批。官方定位为面向研究者的实验工具包，非开箱即用的消费级助手，尚缺第三方实测。",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "NVIDIA",
+     "platform": "GitHub",
+     "published": "2026-12-18",
+     "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+     "author": "NVIDIA Research",
+     "platform": "官方博客",
+     "published": "2026-12-18",
+     "url": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope"
+    }
+   ]
+  }
+ ]
+}

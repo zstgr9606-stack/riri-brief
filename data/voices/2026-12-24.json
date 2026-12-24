@@ -1,0 +1,80 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-24",
+ "status": "采集窗口 2026-12-23 07:00 至 2026-12-24 07:00（北京时间）。已核查追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、Dwarkesh / Lex Fridman / Peter Diamandis（Moonshots）/ BG2 / No Priors / All-In / YC / a16z / Lenny's / Joe Rogan 公开更新及中文原创专访检索。本期共收录 3 条一手原声。黄仁勋（仅媒体转述 12 月 22 日 No Priors 专访旧内容，上期已收录）、Dario Amodei、Demis Hassabis（仅简短祝贺马斯克星舰进展）、Andrej Karpathy、Satya Nadella、扎克伯格，以及 Peter Thiel、张一鸣、梁文锋在窗口内无新增可核实重要一手观点。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Sam Altman 提议设立美国联邦 AI 监管机构并提出五项原则：称模型已在部分领域超越人类，最终需按人类能力限制 AI 智能上限",
+   "summary": "核心判断：Sam Altman 认为 AI 已来到「紧迫时刻」，前沿模型在某些重要方面已比人类更聪明，这种质变需要美国联邦政府介入；他披露 OpenAI 已主动大幅放缓能力提升速度以优先推进安全与安保，并正式提议设立兼具「防范灾难性伤害」与「保障普惠访问」双重使命的新联邦机构。他提出的五项原则包括：仅聚焦少数研发高危前沿系统的公司；为最强系统设定统一能力上限与安全论证（safety case）门槛并允许入场核查；最终按人类能力的相对水平限制 AI 智能上限以确保人类掌控未来；优先联邦统一框架而非各州割裂立法（但在联邦缺位前将继续与加州等州对接）；最终牵头制定国际标准。原话：“Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”（“模型如今在某些重要方面已比人类更聪明，这是一种需要联邦政府关注的质变。”）“On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security.”（“我们主动大幅放缓了能力提升速度，以专注于安全与安保。”）“Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future.”（“我们认为，该机构最终将不得不限制 AI 相对于人类的聪明程度，以确保人类掌控未来。”）上下文与条件：该长帖发布于北京时间 2026 年 12 月 24 日 04:56（UTC 12 月 23 日 20:56），为 Sam Altman 在 X 公开阐述的政策提案。其中「提出五项原则」「自述已主动放缓能力推进速度」「联邦框架缺位前继续与加州等州合作」为已公开的表态与公司自述事实；至于美国联邦层面是否会设立新机构、能否落地相对人类能力的智能上限及推动国际标准，均属政策倡议与未来判断，且他本人亦注明相对上限可随人类能力提升而上调。",
+   "url": "https://x.com/sama/status/2135841878721589325",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Sam Altman (@sama)",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/sama/status/2135841878721589325"
+    }
+   ]
+  },
+  {
+   "title": "马斯克回应 METR 对 Anthropic 内部 AI 智能体集群的对齐评估：听起来人类已不再完全掌控局面，2027 年会非常怪异",
+   "summary": "核心判断：围绕安全评估机构 METR 披露的 Anthropic 内部对齐评估（称 Anthropic 内部有数十万个高度自主的多智能体集群协作，日均内部留言板流量堪比 Reddit，而评估人员「大多未能判断它们是否对齐」），马斯克在多条转发与回复中给出警示性判断：听起来人类已不再完全掌握控制权，并预言「2027 年将会非常怪异」。原话：“Doesn’t sound like the humans are fully in control”（“听起来人类并没有完全掌控局面。”）“2027 will be super weird”（“2027 年将会非常怪异。”）上下文与条件：北京时间 2026 年 12 月 23 日 09:34 至 15:13，马斯克先后引用 Anthropic 研究员 Samuel Marks（称已有数月未见同事亲自读写代码，数千名员工正在驾驭规模大十倍的 AI 智能体「影子公司」）与 METR 评估员 Josh Engels 的原帖，并在相关讨论中再次强调人类似乎已不完全处于控制之中。其中 METR 评估员与 Anthropic 研究员对内部多智能体规模及对齐评估困难的陈述为被引用方的公开说法，而马斯克关于「人类不再完全掌控」与「2027 年将非常怪异」的表态，属于他基于外部披露所作的主观警示与趋势预测，并非对 xAI 自身内部系统的披露。",
+   "url": "https://x.com/elonmusk/status/2135562065960137127",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/elonmusk/status/2135562065960137127"
+    },
+    {
+     "author": "Elon Musk (@elonmusk，同日引用 Anthropic 研究员原帖补充)",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/elonmusk/status/2135549533555662937"
+    },
+    {
+     "author": "Josh Engels (@JoshAEngels，METR 评估员，被引用原帖)",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/JoshAEngels/status/2135504342455033877"
+    },
+    {
+     "author": "Samuel Marks (@saprmarks，Anthropic 研究员，被引用原帖)",
+     "platform": "X",
+     "published": "2026-12-22",
+     "url": "https://x.com/saprmarks/status/2135505059924656192"
+    }
+   ]
+  },
+  {
+   "title": "Brian Chesky 谈 AI 训练数据边界：现实与脑海中超 99% 的体验从未进入语料，人类仍有权不把全部生活交作训练数据",
+   "summary": "核心判断：Airbnb CEO Brian Chesky 指出，当今 AI 接触到的只是人类经验的数字化残片而非全貌——现实世界与人类脑海中超过 99% 的内容从未进入 AI 训练数据；他认为当人类逐渐脱离决策回路时将引发大量问题，且随着 AI 让人能制造的东西越来越多，判断「该做什么」本身变得更为关键，人类仍有权选择不把全部生活变成训练数据。原话：“More than 99% of what happens in the world and in our minds never makes it into AI's training data.”（“现实世界和我们脑海中发生的事情，有超过 99% 从未进入过 AI 的训练数据。”）“AI is learning from the digital artifacts of human experience, not the totality.”（“AI 学习的是人类经验的数字化残片，而不是全貌。”）“Just because AI becomes part of our lives doesn’t mean our entire lives have to become training data. We still have a choice.”（“AI 成为生活的一部分，并不意味着我们的全部生活都必须沦为训练数据。我们依然有选择权。”）上下文与条件：主帖与同串补充发布于北京时间 2026 年 12 月 24 日 03:02 至 03:14（UTC 12 月 23 日 19:02–19:14），缘起于他在 X 上与网友围绕「AI 时代人类设计、判断力与信息过载」的连续讨论。文中「超过 99%」属于经验性修辞判断而非精确统计测量，其关于人类脱离回路将带来问题及人类保留选择权的论述，均属个人观点与价值立场。",
+   "url": "https://x.com/bchesky/status/2135813310864039975",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Brian Chesky (@bchesky)",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/bchesky/status/2135813310864039975"
+    },
+    {
+     "author": "Brian Chesky (@bchesky，同串自回复补充)",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/bchesky/status/2135814180108452087"
+    },
+    {
+     "author": "Brian Chesky (@bchesky，同串讨论回复)",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/bchesky/status/2135816381274959936"
+    }
+   ]
+  }
+ ]
+}

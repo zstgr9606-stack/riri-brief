@@ -1,0 +1,42 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-24",
+ "status": "已检查 Reddit（8 版块，官方 JSON 403、RSS 超时、arctic-shift 500，改用网页抓取读取）、Hacker News 与 X，收录 2 条（HN 与 X 无过门槛生活条目）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "做嵌入式冰箱/酒柜封边别把螺丝腻死：热评支招用「暗埋钕磁铁 + 铁片」固定收口条，日后换家电拿小吸盘一吸就拆",
+   "summary": "Reddit r/HomeImprovement 热帖（221 赞、54 评）里，一名维修工吐槽更换中岛嵌入式酒柜时，上方收口条的螺丝头被前人用木腻子填平刷漆，只能硬抠腻子才拆下，且新旧机型尺寸不统一导致顶部留缝。165 赞最高评分享自建厨房时的做法：在收口条背面暗埋齐平钕磁铁、柜体对应处用环氧胶粘铁片，外观同样无螺丝缝隙，日后检修或换机用小吸盘即可无损吸下；145 赞回复提醒应把隐藏拆法写进房屋维护手册，另有多条热评指出嵌入式酒柜常因柜内散热口未清理而过保即坏。上述磁吸改法与酒柜寿命说法属维修工及 DIY 网友经验，尚无专业橱柜标准背书。",
+   "url": "https://www.reddit.com/r/HomeImprovement/comments/1yry8df/whoever_built_this_kitchen_island_never_planned/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/HomeImprovement",
+     "platform": "Reddit",
+     "published": "2026-12-23",
+     "url": "https://www.reddit.com/r/HomeImprovement/comments/1yry8df/whoever_built_this_kitchen_island_never_planned/"
+    }
+   ]
+  },
+  {
+   "title": "刚要打喷嚏时用舌尖轻挠上颚能「截停」？网友称灵验但缺医学实证，克利夫兰诊所确认强行憋喷嚏确实可能伤耳膜与鼻窦",
+   "summary": "Reddit r/YouShouldKnow 热帖（151 赞、35 评）分享，刚觉鼻痒时用舌尖轻挠上颚可提前截停喷嚏，63 赞最高评补充用手指横按鼻下（人中）也有效，另有评论反对憋喷嚏、建议直接对肘弯打。核查克利夫兰诊所（Cleveland Clinic）医生审校科普：喷嚏气流时速可超 70 英里，强行捏鼻闭嘴憋住可能将高压空气与黏液逆推入咽鼓管或鼻窦，引发中耳炎、鼓膜穿孔、鼻窦感染、眼压短暂升高，极端情况可致头颈血管破裂；官方建议用纸巾或肘弯遮挡自然打出，缓解鼻痒可试远离刺激源、生理盐水喷鼻、加湿、深呼吸或哼鸣，并未验证或推荐「舌尖挠上颚 / 按人中」等网友手法。",
+   "url": "https://www.reddit.com/r/YouShouldKnow/comments/1ys4jx4/ysk_theres_a_quick_and_easy_way_of_stopping_a/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/YouShouldKnow",
+     "platform": "Reddit",
+     "published": "2026-12-23",
+     "url": "https://www.reddit.com/r/YouShouldKnow/comments/1ys4jx4/ysk_theres_a_quick_and_easy_way_of_stopping_a/"
+    },
+    {
+     "author": "Cleveland Clinic",
+     "platform": "官方医学科普",
+     "published": "2024-11-04",
+     "url": "https://health.clevelandclinic.org/dont-stifle-that-sneeze-you-could-get-hurt"
+    }
+   ]
+  }
+ ]
+}

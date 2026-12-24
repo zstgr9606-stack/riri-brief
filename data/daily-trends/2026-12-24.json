@@ -1,0 +1,93 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-24",
+ "status": "已检查 8 个来源，7 个正常（X、GitHub、HN、Product Hunt、知乎、微信微小榜、微博）；部分信源读取失败：Reddit（官方 JSON/old 403、RSS 429、arctic-shift r/news 500 且 r/worldnews 停留在 12-17）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "SpaceX 官方确认曾在乌克兰对 Starlink/Starshield 实施 80 英里/小时限速，称系阻止无人机违规军用",
+   "summary": "SpaceX 于 2026 年 12 月 23 日发布官网声明称，美空军商业卫星通信办公室（CSCO）为其承包了约 3,500 条乌克兰 Starshield Roaming 线路（UGSP），合同明文仅限陆海用途、禁止用于航空器。SpaceX 称 10 月中旬发现线路及零售民用 Starlink mini 终端被广泛用于无人机作战后，将乌克兰境内 Starlink 通信默认限速设为 80 英里/小时（民用线原为 35 英里/小时）；现已自愿取消乌控区 UGSP 线路限速以保护平民，俄控区限速仍保留，且不影响美政府自控的太空数据网络（SDN）。该声明系 SpaceX 单方发布，未附美空军公开书面文件或乌方回应。",
+   "url": "https://www.spacex.com/updates",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "SpaceX",
+     "platform": "SpaceX 官网",
+     "published": "2026-12-23",
+     "url": "https://www.spacex.com/updates"
+    },
+    {
+     "author": "Barron's",
+     "platform": "Barron's",
+     "published": "2026-12-23",
+     "url": "https://www.barrons.com/news/spacex-confirms-limiting-starlink-starshield-in-ukraine-7cfa0adc"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI CEO 萨姆·奥尔特曼公开提议设立美国联邦 AI 监管机构，对前沿模型设能力上限",
+   "summary": "2026 年 12 月 23 日，OpenAI CEO Sam Altman 在 X 发长文称前沿 AI 模型在部分重要方面已超过人类，提议美国设立具双重使命（防严重危害与保障广泛可及）的联邦监管机构，仅监管少数开发可能引发灾难性危害模型的企业，设定统一能力上限与安全论证（safety case）门槛、具备入企核查权，未来限制 AI 相对人类的智能上限，并以联邦统一框架取代各州分头立法。文中并宣称 OpenAI 已主动大幅放缓能力提升速度以专注安全；此为企业负责人公开倡议而非官方立法草案，放缓能力提升的说法系作者自报、缺乏第三方核实。",
+   "url": "https://x.com/sama/status/2135841878721589325",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Sam Altman",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/sama/status/2135841878721589325"
+    },
+    {
+     "author": "Amanda Silberling",
+     "platform": "TechCrunch",
+     "published": "2026-12-23",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    }
+   ]
+  },
+  {
+   "title": "山西运城新绛县德鑫化工有限公司发生爆炸，目前已致至少 2 人死亡、当班 15 人已救出 9 人",
+   "summary": "据新华社及央视新闻消息，2026 年 12 月 23 日 22 时 10 分左右，山西省运城市新绛县经济技术开发区德鑫化工有限公司发生爆炸。运城市相关部门证实目前已至少造成 2 人死亡；新绛县相关部门称工厂当班 15 人，目前已救出 9 人，救援仍在进行，其余人员最终伤亡情况及事故原因尚未有官方定论。",
+   "url": "https://www.news.cn/local/20261224/2cebaab87ea14daa8edc88ce2e0954e7/c.html",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "新华社",
+     "platform": "新华网",
+     "published": "2026-12-24",
+     "url": "https://www.news.cn/local/20261224/2cebaab87ea14daa8edc88ce2e0954e7/c.html"
+    },
+    {
+     "author": "央视新闻",
+     "platform": "澎湃新闻",
+     "published": "2026-12-24",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34772937"
+    }
+   ]
+  },
+  {
+   "title": "🔄 更新 据路透社引述知情人士称中方正评估扩大稀土出口管制以回应美国芯片法案（转述，未读到路透社原文）",
+   "summary": "据《卫报》12 月 23 日转述路透社报道，知情人士称中方正评估出台新一轮稀土出口限制措施（包括可能实施全面禁令），以回应美国国会刚通过的对华 AI 芯片及设备出口管制法案，并权衡将管制延伸至含中国稀土的外国产芯片制造设备。消息源自媒体引述匿名知情人士，中国官方尚未证实或发布正式文件，且本次仅读到《卫报》转述、未读到路透社原文。",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Rebecca Bailey and agencies",
+     "platform": "The Guardian",
+     "published": "2026-12-23",
+     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+    }
+   ],
+   "new_since": "相比上期（12 月 22 日美参众两院通过 S.6088 法案、12 月 23 日中国半导体行业协会发声明呼吁反制），本次新增进展为外媒 12 月 23 日引述消息人士称中方正评估扩大稀土出口管制（含可能全面禁令及延伸至含中国稀土的外国产芯片制造设备）。",
+   "prior": [
+    {
+     "title": "12-22 美国国会参众两院全票通过《2026 年出口管制现代化法案》（S.6088）",
+     "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
+    },
+    {
+     "title": "12-23 中国半导体行业协会就美国 S.6088 法案发声明呼吁反制",
+     "url": "https://tech.ifeng.com/c/8z4XNT6DCPK"
+    }
+   ]
+  }
+ ]
+}

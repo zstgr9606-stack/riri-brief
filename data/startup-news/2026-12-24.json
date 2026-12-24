@@ -1,0 +1,82 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-24",
+ "status": "已检查 6 个外网平台（X、Hacker News、Product Hunt、Reddit、Indie Hackers、YouTube）；Reddit 直连接口（403/429）与 Indie Hackers 首页（403）已通过备用搜索渠道检索，archive.org 历史快照返回 429",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Gumroad 创始人晒出内部运营 Agent「Gumclaw」分工图：3 人对接 878 个定时任务、7 天 55.5 万次模型调用",
+   "summary": "Gumroad 创始人 Sahil Lavingia 在 X 公开内部运营 Agent 系统 Gumclaw 的任务分布图：3 名团队成员（Sahil 512 个、Gianfranco 113 个、Ershad 13 个）对接 878 个定时任务（218 个周期任务、660 个一次性跟进），覆盖财务、风控、客服、运维与增长，过去 7 天共运行 8,554 次会话、555,236 次模型调用，任务之间通过 GitHub Issue 与 Skill 文件共享信息。作者在回复中称客服质量大幅提升。以上数字与效果均为作者自报，未披露 API 成本、错误率及人工介入比例。",
+   "url": "https://x.com/shl/status/2135705849163309540",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Sahil Lavingia (@shl)",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/shl/status/2135705849163309540"
+    }
+   ]
+  },
+  {
+   "title": "Postiz 创始人复盘 B2B SaaS 获客：靠开源借势 OpenClaw 获现金流后转向创作者与 UGC 投放",
+   "summary": "开源社媒排期工具 Postiz 创始人 Nevo David 在 X 复盘称，当下做 B2B SaaS 单靠公开开发（Build in Public）内容已难跑出大收入，更有效的做法是加大创作者、广告与 UGC（用户生成内容）投放。他自述早期几乎零预算，因开源正好赶上 OpenClaw 爆发获得现金流，不到一年达到 600–700 万美元 ARR（年化经常性收入，其 X 主页标注 58.3 万美元/月），但坦言运气成分大，若从零重做预计需数年才能到 10 万美元 MRR。收入与归因均为作者自报，未披露获客成本与利润率。",
+   "url": "https://x.com/wickedguro/status/2135654310918951250",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Nevo David (@wickedguro)",
+     "platform": "X",
+     "published": "2026-12-23",
+     "url": "https://x.com/wickedguro/status/2135654310918951250"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 官方：Claude Opus 5.6 / Sonnet 5.6 改用 Structured Outputs v2，不再保证 JSON 匹配 Schema 且失败仍可能计费",
+   "summary": "Anthropic 官方更新日志宣布，Claude Opus 5.6 与 Sonnet 5.6 启用 Structured Outputs v2，不再保证 JSON 输出或严格工具调用一定匹配预设 Schema（数据结构规范），不匹配时返回停止原因 schema_enforcement_failed（Amazon Bedrock 暂返回 400 错误）。官方文档注明开发者需自行校验 stop_reason、丢弃失败输出并重试，且在无法匹配 Schema 的「罕见情况」下仍可能被计费。官方未公布具体失败率。",
+   "url": "https://claude.com/changelog/structured-outputs-v2",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "官方更新日志",
+     "published": "2026-12-21",
+     "url": "https://claude.com/changelog/structured-outputs-v2"
+    },
+    {
+     "author": "Anthropic",
+     "platform": "官方文档",
+     "published": "",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs"
+    },
+    {
+     "author": "Hacker News 讨论",
+     "platform": "Hacker News",
+     "published": "2026-12-23",
+     "url": "https://news.ycombinator.com/item?id=51022703"
+    }
+   ]
+  },
+  {
+   "title": "Cloudflare Responsible AI 页面现行表述限定为「不用客户数据训练公开可用的 LLM」",
+   "summary": "Hacker News 讨论指出 Cloudflare 的 Responsible AI 页面在 12 月 8 日至 15 日间删去了「我们自己不训练大语言模型（LLM）」的表述。核对现行官方页面可见，条款现写为「不使用客户数据训练、改进或开发任何公开可用的（publicly available）LLM 或生成式 AI 系统」，并说明可能使用网络威胁信号与流量样本训练内部机器学习模型（如 WAF、邮件安全）。12 月 8 日旧版原文来自 HN 帖主引用的 archive.org 快照（本次抓取 archive.org 返回 429 未直接核对），Cloudflare 尚未就改写原因公开说明。",
+   "url": "https://www.cloudflare.com/trust-hub/responsible-ai/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Cloudflare",
+     "platform": "官方页面",
+     "published": "",
+     "url": "https://www.cloudflare.com/trust-hub/responsible-ai/"
+    },
+    {
+     "author": "Hacker News 讨论",
+     "platform": "Hacker News",
+     "published": "2026-12-23",
+     "url": "https://news.ycombinator.com/item?id=51016411"
+    }
+   ]
+  }
+ ]
+}
