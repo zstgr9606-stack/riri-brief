@@ -1,0 +1,70 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-25",
+ "status": "已检查 8 个来源，6 个正常；Reddit 全部 3 条渠道失败或滞后、GitHub Trending 页面未返回榜单",
+ "corrections": [],
+ "items": [
+  {
+   "title": "荷兰阿姆斯特丹地方法院裁定 Meta 立即停售智能眼镜并禁用荷兰居民影像训练 AI",
+   "summary": "当地时间 12 月 24 日，荷兰阿姆斯特丹地方法院就消费者组织 Consumentenbond 及隐私组织 Offlimits、The Firewall 提起的诉讼作出临时裁定，责令 Meta 立即停止在荷兰销售内置摄像头的 Ray-Ban 和 Oakley 智能眼镜，并禁止其处理或使用荷兰居民的影像资料训练 AI 模型。法院书面摘要称设备可能引发大规模、结构性隐私侵害；若 Meta 未自 2027 年 1 月 18 日起遵守，将面临每日 10 万欧元、上限 1,000 万欧元罚款。Meta 称符合 GDPR 并将上诉。注：已读 AP 与 BBC 报道原文，未读到法院判决书全文。",
+   "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Associated Press",
+     "platform": "The Guardian",
+     "published": "2026-12-24",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+    },
+    {
+     "author": "Imran Rahman-Jones",
+     "platform": "BBC",
+     "published": "2026-12-24",
+     "url": "https://www.bbc.com/news/articles/cqdrrd642v36o"
+    }
+   ]
+  },
+  {
+   "title": "新加坡将于 12 月 28 日就涉嫌转移英伟达 AI 芯片案起诉云服务商 Megaspeed",
+   "summary": "法新社（AFP）12 月 24 日查阅新加坡法院管理系统记录显示，新加坡检方定于 12 月 28 日在国家法院正式起诉总部位于新加坡的云服务商 Megaspeed，指控其涉嫌违反反腐败与严重犯罪相关法律，共涉两项处理犯罪所得罪名。新加坡警方与关税局自 2025 年 2 月起调查该公司涉嫌在服务器采购中虚假申报并将先进英伟达 AI 芯片违规转运至中国；新加坡财政部本周亦委派检查员对其及另外三家关联公司展开调查。具体涉案金额、芯片型号与数量待开庭披露，Megaspeed 尚未公开回应。",
+   "url": "https://www.afp.com/en/singapore-says-megaspeed-be-charged-after-nvidia-chips-diversion-allegations",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "AFP",
+     "platform": "AFP",
+     "published": "2026-12-24",
+     "url": "https://www.afp.com/en/singapore-says-megaspeed-be-charged-after-nvidia-chips-diversion-allegations"
+    }
+   ]
+  },
+  {
+   "title": "Google 安全团队披露 Debian 上游 anacron 自 2025 年 12 月起被植入 root 后门",
+   "summary": "Google Security 研究员 Charlie Schaezlein 于 12 月 24 日在 oss-security 邮件列表披露，在审计 Debian 软件包时发现定时任务工具 anacron 2.3-46 至 2.3-53 版本存在后门。该后门借提交者自报的 Debian 缺陷 #1120956 补丁混入上游仓库，将 SHA256 哈希隐藏在 readtab.c 错误提示字符串中，当 /tmp/anacron-XXXXXXX 存在且为匹配该哈希的 4KB 文件时即以 root 权限执行并隐藏日志。团队已在本地复现并于 12 月 23 日通报 Debian 安全团队；真实攻击载荷、提交者身份及官方安全公告尚待公布。",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Charlie Schaezlein (Google Security)",
+     "platform": "oss-security",
+     "published": "2026-12-24",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    }
+   ]
+  },
+  {
+   "title": "中美就《中美吉隆坡经贸磋商联合安排》延期达成共识，延长 6 个月至 2027 年 7 月 10 日",
+   "summary": "据新华社 12 月 24 日电，中国商务部当日发布，在中美两国元首迈阿密会晤重要共识引领下，双方经贸团队经磋商达成共识，同意将双方元首 2025 年 10 月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排由 2027 年 1 月 10 日延长至 2027 年 7 月 10 日，双方将根据各自国内程序适时公布落实公告。本次发布未披露具体关税或产品清单细则，美方正式公告尚未发布。",
+   "url": "https://www.gov.cn/lianbo/202612/content_7089636.htm",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "中国商务部 / 新华社",
+     "platform": "中国政府网",
+     "published": "2026-12-24",
+     "url": "https://www.gov.cn/lianbo/202612/content_7089636.htm"
+    }
+   ]
+  }
+ ]
+}
