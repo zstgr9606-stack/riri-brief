@@ -1,0 +1,60 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-25",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（李厂长、黄白、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、HN、Bluesky、Product Hunt @marclou。读取失败的信源：Reddit（arctic-shift，u/marclouv 帖子接口返回 HTTP 500「Technical difficulties」；评论接口及备用 u/marclouvion 的帖子和评论接口返回 HTTP 301 并陷入重定向循环，不能视为无更新）。其余信源读取成功（木子 B站首次全部实例失败，重试后由 rsshub.ktachibana.party 读到；黄白小红书首次返回空列表，重试后读到；Product Hunt 先出现安全验证页，随后主页正常打开，最新发布仍为 2026 年 12 月的 MailCheap，无新发布）。未收录的零散内容：木子 12-24 在 B站和小红书同步发布的「零基础『AI视频剪辑』终极教程」是 12-21 YouTube 那期的同步发布，12-22 已收录；Zara 在 X 发帖称粉丝刚过 10 万并引用 12-22 公开的涨粉复盘，另发了一条 2027 新年愿望、分享一张指向 marc.pomelo.app/holidaycard/ 的圣诞贺卡，并在回复里推荐 Pomelo，其余为短回复；黄白在 X 只回复了别人的设计作品「都别活了」；Marc Lou 在 X 的其余内容为回复、转推，以及一条关于训练安排的个人回复；李厂长、木子在 X 无其他新帖；木子、Zara、Marc Lou 的 YouTube 无新视频；黄白 B站和小红书无新作品；Zara Substack 无新文章；Marc Lou 周报无新文章；Zara GitHub follow-builders 仍只有机器人定时提交；黄白 GitHub 近期更新的仓库没有新的代码提交；Marc Lou GitHub mailcheap 最新提交仍是 12-23 的同步提交；HN 无新内容；Bluesky 新帖为 DataFast 上 ChatGPT 与 Claude 带来的流量对比，与 X 同文，已合并。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "李厂长来了：Claude Opus 5.6 正式发布！更聪明了，却不一定更好用？",
+   "summary": "12-24 13:00（北京时间）在 YouTube 发布新视频，X、B站和小红书同步。简介称 Anthropic 这次同时推出 Opus 5.6 和 Sonnet 5.6，编程、视觉设计、3D 建模和视频制作都有明显突破，性能大幅提升且价格不变；但他在日常办公中发现处理速度变慢、反复要求确认，最高推理档位的 Token 消耗甚至能达到超高档的 10 倍左右。视频要回答的是：模型越来越聪明，是否真的意味着越来越好用，以及 Opus 5.6 最适合做什么、哪些任务没必要浪费使用额度。简介时间轴：开场；Opus 5.6 和 Sonnet 5.6；基准测试结果；官方案例演示；三个案例演示；日常工作性能；总结。仅据标题和简介，未看视频。",
+   "url": "https://www.youtube.com/watch?v=7X5PCYYqAtA",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "李厂长来了",
+     "platform": "YouTube",
+     "published": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=7X5PCYYqAtA"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/limingxuanalex/status/2135965470490763509"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "B站",
+     "published": "2026-12-24",
+     "url": "https://www.bilibili.com/video/BV1WMSszmEFK"
+    },
+    {
+     "author": "李厂长来了",
+     "platform": "小红书",
+     "published": "2026-12-24",
+     "url": "https://www.xiaohongshu.com/user/profile/5f08e344000000000100238e"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：DataFast 数据显示，ChatGPT 带来的流量是 Claude 的 27 倍，但 Claude 每千次浏览带来的收入更高",
+   "summary": "12-24 19:49（北京时间）在 X 发帖，Bluesky 同步为同一内容。他说自己运营 DataFa.st（2026 年页面浏览量 23.8 亿），在其追踪的网站里，ChatGPT 带来的流量是 Claude 的 27 倍：ChatGPT 为 800 万次浏览、82.1 万美元，Claude 为 29.7 万次浏览、5.4 万美元。但按每 1,000 次页面浏览计算，Claude 带来的收入高 80%。样本为 362 个网站。以上为作者自报数据。",
+   "url": "https://x.com/marclou/status/2136066614290436407",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/marclou/status/2136066614290436407"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-24",
+     "url": "https://bsky.app/profile/marclou.bsky.social/post/3n5fz7n5umx2c"
+    }
+   ]
+  }
+ ]
+}
