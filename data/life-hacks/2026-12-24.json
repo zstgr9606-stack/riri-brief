@@ -1,60 +1,40 @@
 {
  "bot": "Life Hacks",
  "date": "2026-12-24",
- "status": "已检查 Reddit（8 版块，官方 JSON 403、RSS 429、arctic-shift 重定向循环失败，改用网页抓取读取）、Hacker News 与 X，收录 3 条（HN 与 X 无过门槛生活条目）",
+ "status": "已检查 Reddit（8 版块，官方 JSON 403、RSS 超时、arctic-shift 500，改用网页抓取读取）、Hacker News 与 X，收录 2 条（HN 与 X 无过门槛生活条目）",
  "corrections": [],
  "items": [
   {
-   "title": "冻肉忘了提前解冻其实不用硬等：热评支招直接「冷冻进烤箱」或流动冷水冲，USDA 证实冻着也能直接烹调（耗时约多 50%）",
-   "summary": "Reddit r/Cooking 帖子（48 赞、41 评）讨论 6 磅肋眼烤肉忘了提前解冻如何救急：81 赞最高评建议直接从冷冻状态进烤箱（总耗时按翻倍预估，先烤约 1 小时待表面化开再抹盐和香料，调料才挂得住），47 赞与 24 赞热评指出用流动冷水比静水浸泡化得快得多。核查美国农业部食品安全检验局（USDA FSIS）官方指南：肉禽可安全地从冷冻状态直接烹调，耗时约为解冻状态的 1.5 倍（多约 50%）；采用冷水解冻时，食材须装入防漏密封袋浸入冷自来水、静水每 30 分钟换水，解冻后须立即烹调，切勿用热水或常温台面放置超过 2 小时。",
-   "url": "https://www.reddit.com/r/Cooking/comments/1ysl162/help_prime_rib_is_still_frozen/",
-   "label": "已读原文",
-   "sources": [
-    {
-     "author": "r/Cooking",
-     "platform": "Reddit",
-     "published": "2026-12-24",
-     "url": "https://www.reddit.com/r/Cooking/comments/1ysl162/help_prime_rib_is_still_frozen/"
-    },
-    {
-     "author": "USDA FSIS",
-     "platform": "官方指南",
-     "published": "2013-06-15",
-     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods"
-    }
-   ]
-  },
-  {
-   "title": "冷硬黄油 5 分钟均匀回软、不用微波炉：热评实测「开水烫玻璃碗倒扣」不融化还省事",
-   "summary": "Reddit r/Cooking 热帖（1440 赞、119 评）分享快速软化冷藏黄油的办法：往深玻璃碗里倒满开水静置 2–3 分钟，倒掉水后立刻将温热碗倒扣在冷黄油上焖软。655 赞最高评当场实测约 5 分钟即可均匀回软，避免微波炉常见的外融内硬；20 赞热评补充先将黄油切小块可进一步提速。该法属网友厨房经验，缺乏实验室控温数据，实际操作宜用耐热高硼硅玻璃碗或厚陶瓷碗以防沸水导致普通玻璃炸裂。",
-   "url": "https://www.reddit.com/r/Cooking/comments/1ys74on/an_irish_butter_tip_from_ireland_this_christmas_time/",
+   "title": "做嵌入式冰箱/酒柜封边别把螺丝腻死：热评支招用「暗埋钕磁铁 + 铁片」固定收口条，日后换家电拿小吸盘一吸就拆",
+   "summary": "Reddit r/HomeImprovement 热帖（221 赞、54 评）里，一名维修工吐槽更换中岛嵌入式酒柜时，上方收口条的螺丝头被前人用木腻子填平刷漆，只能硬抠腻子才拆下，且新旧机型尺寸不统一导致顶部留缝。165 赞最高评分享自建厨房时的做法：在收口条背面暗埋齐平钕磁铁、柜体对应处用环氧胶粘铁片，外观同样无螺丝缝隙，日后检修或换机用小吸盘即可无损吸下；145 赞回复提醒应把隐藏拆法写进房屋维护手册，另有多条热评指出嵌入式酒柜常因柜内散热口未清理而过保即坏。上述磁吸改法与酒柜寿命说法属维修工及 DIY 网友经验，尚无专业橱柜标准背书。",
+   "url": "https://www.reddit.com/r/HomeImprovement/comments/1yry8df/whoever_built_this_kitchen_island_never_planned/",
    "label": "网友经验",
    "sources": [
     {
-     "author": "r/Cooking",
+     "author": "r/HomeImprovement",
      "platform": "Reddit",
-     "published": "2026-12-24",
-     "url": "https://www.reddit.com/r/Cooking/comments/1ys74on/an_irish_butter_tip_from_ireland_this_christmas_time/"
+     "published": "2026-12-23",
+     "url": "https://www.reddit.com/r/HomeImprovement/comments/1yry8df/whoever_built_this_kitchen_island_never_planned/"
     }
    ]
   },
   {
-   "title": "老式陶土药壶/老茶壶能不能直接上明火？评论区吵翻，热评补出「敲击听声辨暗裂」与「古董釉面测铅」两道关",
-   "summary": "Reddit r/BuyItForLife 热帖（640 赞、68 评）晒出一把 1966 年日本龟甲纹绿釉土瓶（药壶）：1062 赞最高评强调内壁无釉用于养茶香、忌用洗洁精和洗碗机；291 赞坚称绝不可上灶，但 102 赞与 52 赞热评翻译随附原厂纸条证实其本就是可耐燃气强火的煎药土瓶。42 赞热评提醒长期干放的老陶上火前先用指甲或木勺轻敲听声（清脆为完好、发闷多有肉眼难见的暗裂），另有评论提示老绿釉须先测铅。核查美国 FDA 官方问答：古董陶器、手工粗陶、破损磨损及来源不明釉陶均属潜在铅溶出「问题品类」，建议使用前以铅检测试纸筛查，若测出可溶出铅或无法确认安全则勿用于烹饪或盛装饮食；敲击辨裂纹属网友经验。",
-   "url": "https://www.reddit.com/r/BuyItForLife/comments/1ysiprj/my_wifes_aunt_gave_us_this_old_japanese_potanyone/",
+   "title": "刚要打喷嚏时用舌尖轻挠上颚能「截停」？网友称灵验但缺医学实证，克利夫兰诊所确认强行憋喷嚏确实可能伤耳膜与鼻窦",
+   "summary": "Reddit r/YouShouldKnow 热帖（151 赞、35 评）分享，刚觉鼻痒时用舌尖轻挠上颚可提前截停喷嚏，63 赞最高评补充用手指横按鼻下（人中）也有效，另有评论反对憋喷嚏、建议直接对肘弯打。核查克利夫兰诊所（Cleveland Clinic）医生审校科普：喷嚏气流时速可超 70 英里，强行捏鼻闭嘴憋住可能将高压空气与黏液逆推入咽鼓管或鼻窦，引发中耳炎、鼓膜穿孔、鼻窦感染、眼压短暂升高，极端情况可致头颈血管破裂；官方建议用纸巾或肘弯遮挡自然打出，缓解鼻痒可试远离刺激源、生理盐水喷鼻、加湿、深呼吸或哼鸣，并未验证或推荐「舌尖挠上颚 / 按人中」等网友手法。",
+   "url": "https://www.reddit.com/r/YouShouldKnow/comments/1ys4jx4/ysk_theres_a_quick_and_easy_way_of_stopping_a/",
    "label": "已读原文",
    "sources": [
     {
-     "author": "r/BuyItForLife",
+     "author": "r/YouShouldKnow",
      "platform": "Reddit",
-     "published": "2026-12-24",
-     "url": "https://www.reddit.com/r/BuyItForLife/comments/1ysiprj/my_wifes_aunt_gave_us_this_old_japanese_potanyone/"
+     "published": "2026-12-23",
+     "url": "https://www.reddit.com/r/YouShouldKnow/comments/1ys4jx4/ysk_theres_a_quick_and_easy_way_of_stopping_a/"
     },
     {
-     "author": "FDA",
-     "platform": "官方问答",
-     "published": "2010-11-01",
-     "url": "https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-lead-glazed-traditional-pottery"
+     "author": "Cleveland Clinic",
+     "platform": "官方医学科普",
+     "published": "2024-11-04",
+     "url": "https://health.clevelandclinic.org/dont-stifle-that-sneeze-you-could-get-hurt"
     }
    ]
   }
