@@ -1,0 +1,82 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-26",
+ "status": "已检查 6 个外网平台（X、Hacker News、Product Hunt、Reddit、Indie Hackers、YouTube），收录 4 条；Reddit 直连接口（www/old 403、RSS 429、arctic-shift 500/超时）与 Indie Hackers 首页（403）已通过备用渠道检索，Product Hunt 日榜前 5 为工具发布无新增商业数据未收录，YouTube 近 24 小时无达标条目",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Marc Lou 整理 TrustMRR 9,700+ 创业项目数据：同批 352 家 SaaS 月流失率（10.5%）几乎未变，称「SaaS 末日论」未在数据中出现",
+   "summary": "独立开发者 Marc Lou 在 X 发文自述，其整理支付验证榜单 TrustMRR 上 9,700+ 家以中小 SaaS、AI 工具和移动应用为主的项目（过去 12 个月经 Stripe 等支付商验证总营收 3.41 亿美元）显示：同一批 352 家项目的月流失率（每月取消订阅的付费客户比例）从 2025 年 12 月的 10.6% 变为 2026 年 12 月的 10.5%；2,187 家项目入驻 3 个月后仍在增长的比例由 37%（11–2 月入驻）微升至 39%（3–7 月入驻）。仅为作者整理的汇总数字，未公开底层明细；同批 352 家存在幸存者偏差（中途关停或退出榜单者未计入），且样本偏向自愿接入的中小项目，不能代表全行业。",
+   "url": "https://x.com/marclou/status/2136426995223580856",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou (@marclou)",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/marclou/status/2136426995223580856"
+    }
+   ]
+  },
+  {
+   "title": "7 人团队关停 15 万美元收入旧产品、48 小时做 AI 代理沙箱 InstaBox，自报转型两个月冲到 100 万美元年化运行率",
+   "summary": "创始人 @hanghuang_ 在 X 自述，7 人团队原用 15 个月开发 InsForge（自报 1.3 万 GitHub Star、6 万用户、15 万美元收入、月增 40%），因观察到大量用户拿它托管 Claude Code、Codex、Hermes 等 AI 代理，遂在内部黑客松用 48 小时做出云电脑沙箱产品 InstaBox；10 月 20 日上线 MVP（最小可行产品）首日获 1 万注册，年化运行率（按当月收入×12 推算）自报从 10 月 3 万美元升至 11 月 30 万美元、12 月达 100 万美元，团队已关停 InsForge 并通知用户迁移。所有收入与用户数字均为创始人单方自报，无第三方支付审计，且短期年化运行率尚未体现长期留存与算力毛利。",
+   "url": "https://x.com/hanghuang_/status/2136307948703871361",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "@hanghuang_",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/hanghuang_/status/2136307948703871361"
+    },
+    {
+     "author": "InstaBox",
+     "platform": "Official Website",
+     "published": "",
+     "url": "https://instabox.sh/"
+    }
+   ]
+  },
+  {
+   "title": "HN 热议 Bitbucket 永久删除多年未登录免费仓库；Atlassian 官方确认 12 月 4 日起启动清理且曾误判 CLI 活跃度",
+   "summary": "HN 网友 wg0 发帖称其自 2012 年起托管在 Bitbucket 的多年未登录个人仓库被永久删除且邮箱未见提醒，评论区贴出 Atlassian 通知邮件标题为「Information only – no action required」。Atlassian 官方社区公告确认，2026 年 12 月 4 日起已对停用超 6 个月的免费闲置工作区启动不可恢复的永久删除；12 月 14 日官方又更新承认因 bug 未捕获宽限期内部分 CLI（命令行工具）访问等活动，误停用了部分含仓库的免费工作区，正在恢复被误停用的工作区。政策与误判 bug 已获官方公告核实，发帖人个案是否未收到任何提前邮件未独立核实。",
+   "url": "https://news.ycombinator.com/item?id=51048950",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "wg0",
+     "platform": "Hacker News",
+     "published": "2026-12-25",
+     "url": "https://news.ycombinator.com/item?id=51048950"
+    },
+    {
+     "author": "Atlassian Team",
+     "platform": "Atlassian Community",
+     "published": "2026-12-14",
+     "url": "https://community.atlassian.com/forums/discussion/3144063/bitbucket-cleanup-of-free-unused-workspaces-what-you-need-to-know"
+    }
+   ]
+  },
+  {
+   "title": "ZeroTier 官方披露安全事件：攻击者 12 月 18–22 日侵入内网、数据库及部分账单数据，建议用户重建网络并重置 MFA",
+   "summary": "ZeroTier 在官方状态页发布公告称，12 月 21 日检测到未授权访问，初步调查显示入侵发生于 12 月 18–22 日，涉及内部网络、数据库、部分账单数据、可能的代码仓库以及可能的 ZeroTier 托管控制器密钥（理论上可用于修改网络配置或添加未授权设备，但暂无滥用证据，且网络流量本身保持端到端加密）。官方称已轮换全部凭证与密钥，建议用户新建 ZeroTier 网络并迁移全部设备，并重新绑定 MFA（多因素认证）。事件仍在调查中，控制器密钥与代码仓库是否实际被读取尚无法确认。",
+   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "ZeroTier",
+     "platform": "Official Status Page",
+     "published": "2026-12-25",
+     "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+    },
+    {
+     "author": "Hacker News Discussion",
+     "platform": "Hacker News",
+     "published": "2026-12-25",
+     "url": "https://news.ycombinator.com/item?id=51045551"
+    }
+   ]
+  }
+ ]
+}
