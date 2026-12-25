@@ -1,0 +1,116 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-26",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（李厂长、黄白、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、HN、Bluesky、Product Hunt @marclou。读取失败的信源：Reddit（arctic-shift，u/marclouv 与备用 u/marclouvion 的帖子和评论接口返回 HTTP 301，并重定向回同一地址形成循环；其中备用账号评论接口另一次返回 HTTP 500「Technical difficulties」，不能视为无更新）。其余信源读取成功（Product Hunt 先出现 Cloudflare 安全验证页，随后主页正常打开，最新发布仍为 2026 年 12 月的 MailCheap，无新发布）。未收录的零散内容：Zara 在 X 回复别人求推荐个人网站时列出几个用 Pomelo 做的个人网站，并推荐自己的网站和教程，其余为「Love the design」「So cute」一类短回复和转推；Marc Lou 在 X 发了一条「Merry Christmas X」节日问候，其余为回复，以及对自己 SaaSpocalypse 帖子的转推；李厂长、木子、黄白在 X 无新帖；李厂长、木子、Zara、Marc Lou 的 YouTube 无新视频；李厂长、木子、黄白的 B站和小红书无新作品；Zara Substack 无新文章；Marc Lou 周报无新文章；Zara GitHub follow-builders 仍只有机器人定时提交；黄白 GitHub 近期更新的仓库没有新的代码提交；Marc Lou GitHub mailcheap 在 12-25 17:17（北京时间）有一次本人同步提交，说明为「Suggest existing tags while editing signup forms」和「Add RSS feeds to newsletter websites」，属产品维护同步，无单独发布说明，未单列；HN 无新内容；Bluesky 新帖为 SaaSpocalypse 数据帖及其续帖，与 X 同文，已合并。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Zara Zhang（X）：把一张家庭照片做成 3D 圣诞立体贺卡",
+   "summary": "12-25 11:09（北京时间）在 X 发帖并附约 10 秒视频：「Turned a family photo into a 3D popup card」。随后在自己的回复里给出作品链接 https://zara.pomelo.app/familycard/ 。该页面标题为「Family Pop-Up Card」，说明文字为「Merry Christmas from us!」。仅据帖子文字和页面标题，未观看视频。",
+   "url": "https://x.com/zarazhangrui/status/2136298217474245020",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/zarazhangrui/status/2136298217474245020"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/zarazhangrui/status/2136298324168999250"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：继续用 Pomelo 给网友发来的网站做重设计",
+   "summary": "12-26 01:59 至 05:17（北京时间）在 X 连续引用多位网友此前发来的网站，贴出用 Pomelo 重设计后的效果视频。她的说法包括「Gave this a quick makeover in Pomelo」「Redesigned this in Pomelo」「Here's the redesigned version made with Pomelo! Better than Claude's version?」，以及给 @AndrewAppX 的独立影视动漫追踪站做了重设计并说会私信链接。这是 12-24 期已收录的「圣诞礼物，24 小时内免费帮网友去 AI 味重设计网站」之后继续交付的重设计效果。视频未观看。",
+   "url": "https://x.com/zarazhangrui/status/2136522128380092440",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/zarazhangrui/status/2136522128380092440"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/zarazhangrui/status/2136524190849389049"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/zarazhangrui/status/2136555438363791616"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/zarazhangrui/status/2136561002036797547"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/zarazhangrui/status/2136567044829282547"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/zarazhangrui/status/2136569067909869642"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/zarazhangrui/status/2136570383969173978"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/zarazhangrui/status/2136572171413786818"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-24 圣诞礼物，24 小时内免费帮网友「去 AI 味」重设计网站",
+     "url": "https://x.com/zarazhangrui/status/2135546168788824081"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：用 TrustMRR 数据看「SaaSpocalypse」是否属实",
+   "summary": "12-25 19:41（北京时间）在 X 发帖，Bluesky 同步为同一内容并有一条续帖。他问「Is the SaaSpocalypse real?」，称查看了 TrustMRR 上 9,700 多个创业项目，这些项目过去 12 个月合计收入 3.41 亿美元，收入经 Stripe 等支付服务商核验。同一批 352 个项目的月流失率：2025 年 12 月为 10.6%，2026 年 12 月为 10.5%。加入满 3 个月后仍在增长的项目：11 月至 2 月加入的为 37%，3 月至 7 月加入的为 39%，样本为 2,187 个项目。他注明数据主要来自中小型 SaaS、AI 工具和移动应用。以上为作者自报数据。",
+   "url": "https://x.com/marclou/status/2136426995223580856",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/marclou/status/2136426995223580856"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-25",
+     "url": "https://bsky.app/profile/marclou.bsky.social/post/3n5ijabsr2m2d"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-25",
+     "url": "https://bsky.app/profile/marclou.bsky.social/post/3n5ijac73vx2h"
+    }
+   ]
+  }
+ ]
+}
