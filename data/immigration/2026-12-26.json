@@ -1,0 +1,49 @@
+{
+ "bot": "Immigration",
+ "date": "2026-12-26",
+ "status": "已检查美、日、加、澳、新、英、荷、新加坡及欧洲多国官方来源与美国联邦公报；正值欧美圣诞假期，日本及加澳新英欧过去 7 天无新签证政策变动；travel.state.gov 直连 403 已改用浏览器核实，Reddit 多条直连渠道 403/429/重定向异常（已用搜索补查）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "美国 EB-5 最低投资额 2027-01-01 起法定上调：标准额升至 125 万美元，TEA/基建升至 93.75 万美元",
+   "summary": "美国国土安全部（DHS）与 USCIS 在《联邦公报》（2026-26241，正式刊期 2026-12-28，2027-01-01 生效）发布通知，依据《2022 年 EB-5 改革与诚信法案》（RIA）每 5 年按 CPI-U（2022 年 1 月至 2026 年 11 月累计涨幅 19.5242%）自动调整的规定，上调 EB-5 投资移民最低投资额。自 2027-01-01 至 2031-12-31 递交的 I-526/I-526E 申请，标准最低投资额由 105 万美元调至 125 万美元，目标就业区（TEA）及基建项目由 80 万美元调至 93.75 万美元（标准额的 75%）；2027-01-01 前递交的申请仍适用旧额。本次属法定技术性通知，不设公众评议期或延迟生效期。来源：已核实；结论/数字：已核实。",
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "DHS / U.S. Citizenship and Immigration Services",
+     "platform": "Federal Register",
+     "published": "2026-12-28",
+     "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts"
+    }
+   ]
+  },
+  {
+   "title": "美国 2027 年 1 月排期公布：中国大陆职业移民表 A 大幅前进，国务院同时预警后续可能倒退",
+   "summary": "美国国务院发布《Visa Bulletin For January 2027》（CA/VO 2026-12-17），中国大陆出生申请人 Final Action Dates（表 A，最终批准日）为：EB-1 01OCT23（进 2 个月）、EB-2 01APR22（进 6 个月）、EB-3 22JUN23（进 17 个月）、EB-5 非预留 01JUN17（进 5 个月）、EB-5 预留类（乡村/高失业/基建）继续 C（无排期）；亲属类 F2A 进 1 个月至 22DEC26，F1（22JAN21）、F2B（22AUG20）、F3（22OCT15）、F4（22OCT12）不变。USCIS 确认 2027 年 1 月美国境内 I-485 申请继续全部使用 Dates for Filing（表 B，可递交日：中国大陆 EB-1 01JUL24、EB-2 01JAN23、EB-3 01APR24、EB-5 非预留 01MAR21、EB-5 预留 C、亲属 F2A C）。国务院 B 节提示，近期排期拉前源于行政措施（含总统公告 10949、10998）导致签证签发率下降，未来几个月可能出现倒退（retrogression）或在财年结束前变为 Unavailable。来源：已核实；结论/数字：已核实。",
+   "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "U.S. Department of State (CA/VO)",
+     "platform": "travel.state.gov",
+     "published": "2026-12-17",
+     "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html"
+    },
+    {
+     "author": "U.S. Citizenship and Immigration Services",
+     "platform": "uscis.gov",
+     "published": "",
+     "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/when-to-file-your-adjustment-of-status-application-for-family-sponsored-or-employment-based-132"
+    }
+   ],
+   "new_since": "相比 2026 年 12 月公告，中国大陆表 A：EB-1 前进 2 个月、EB-2 前进 6 个月、EB-3 前进 17 个月、EB-5 非预留前进 5 个月、F2A 前进 1 个月；表 B 保持不变。",
+   "prior": [
+    {
+     "title": "Visa Bulletin For December 2026",
+     "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html"
+    }
+   ]
+  }
+ ]
+}
