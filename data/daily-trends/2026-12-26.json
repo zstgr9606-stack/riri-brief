@@ -1,0 +1,76 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-26",
+ "status": "已检查 8 个来源，7 个正常或经备用渠道获取（知乎经 uapis.cn、Reddit r/news 经网页读取），Reddit r/popular 各渠道均 403/429；微信微小榜快照已刷新至 2026-12-25",
+ "corrections": [],
+ "items": [
+  {
+   "title": "芬兰政府通报：12 月 23 日击落的闯入领空物体「极有可能」是俄制 Kh-101 巡航导弹",
+   "summary": "芬兰总统与政府外交和安全政策部长委员会（TP-Utva）12 月 25 日发布公报称，官方调查显示 12 月 23 日闯入芬兰领空并被空军击落的物体「极有可能」是一枚俄制空射 Kh-101 巡航导弹，目前无证据表明系蓄意针对芬兰，芬兰未面临直接军事威胁。据 CNN 引述芬兰国家广播公司（YLE）报道，芬兰空军司令在 25 日记者会上称，圣彼得堡空管曾发出预警，该导弹在芬兰领空停留约 30 分钟并飞向中部哈帕耶尔维弹药库方向，这是芬兰自二战以来首次在领空击落飞行物；总统斯图布称其可能载有爆炸物。俄方尚未就 25 日最新认定作正式回应。",
+   "url": "https://valtioneuvosto.fi/-/tp-utva-ssa-esilla-23.12.2026-tapahtunut-alueloukkaus",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "芬兰政府总理府（Valtioneuvosto）",
+     "platform": "芬兰政府官网",
+     "published": "2026-12-25",
+     "url": "https://valtioneuvosto.fi/-/tp-utva-ssa-esilla-23.12.2026-tapahtunut-alueloukkaus"
+    },
+    {
+     "author": "Ivana Kottasová",
+     "platform": "CNN",
+     "published": "2026-12-25",
+     "url": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl"
+    }
+   ]
+  },
+  {
+   "title": "据韩联社报道：韩国关税厅称旅客申报网站遭疑似 AI 辅助网络攻击，约 86 万人数据或受影响（未读到原公告）",
+   "summary": "据韩联社 12 月 25 日报道，韩国关税厅（Korea Customs Service）当日通报称，其旅客海关申报网站遭遇疑似涉及人工智能的网络攻击，估计约 86 万人的个人信息可能面临泄露风险。关税厅于 12 月 22 日发现异常访问并立即封堵，潜在受影响数据涵盖近五年采集的姓名、出生日期、护照号前三位及随行家庭成员人数，当局已通过 KakaoTalk 向潜在受影响者发送通知，韩国国家安保室正协同国家情报院加强岁末年初政军民网络安全戒备。注：已读韩联社报道原文，韩国关税厅韩文原公告未读；实际泄露规模与攻击细节仍在调查中。",
+   "url": "https://en.yna.co.kr/view/AEN20261225002551320",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Choi Kyong-ae",
+     "platform": "Yonhap News Agency",
+     "published": "2026-12-25",
+     "url": "https://en.yna.co.kr/view/AEN20261225002551320"
+    }
+   ]
+  },
+  {
+   "title": "施普林格·自然（Springer Nature）旗下 Nature.com 等平台圣诞期间持续 503 宕机（网络安全调查说法系转述）",
+   "summary": "学术出版观察博客 The Geyser 于 12 月 25 日报道，全球主要学术出版商施普林格·自然（Springer Nature）旗下服务器已连续不可用超过一天，旗下期刊站点返回 HTTP 503（服务不可用）错误；北京时间 12 月 26 日 06:53 实测访问 nature.com 仍返回 HTTP 503。X News 摘要称该公司正调查一起网络安全事件，The Geyser 称其公关团队已在 LinkedIn 发布回应，但均未直接读到公司 LinkedIn 原帖，宕机具体原因与恢复时间尚待官方进一步说明。",
+   "url": "https://www.the-geyser.com/http-503-at-springer-nature/",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Kent Anderson",
+     "platform": "The Geyser",
+     "published": "2026-12-25",
+     "url": "https://www.the-geyser.com/http-503-at-springer-nature/"
+    }
+   ]
+  },
+  {
+   "title": "巴基斯坦吊销半岛电视台伊斯兰堡分社运营许可，双方就报道措辞与牌照续期发生争议",
+   "summary": "据巴基斯坦《黎明报》（Dawn）12 月 25 日报道，巴基斯坦投资委员会（BOI）12 月 24 日致函吊销半岛电视台（Al Jazeera）驻巴联络处运营许可（原批复于 2016、2017 年），称其许可已过期且经多次提醒仍未获续期批准；巴信息部证实函件属实。巴信息部长塔拉尔 25 日批评半岛电视台在报道 12 月 4–5 日雷科迪克（Reko Diq）矿区遇袭案（致 8 人死亡，含 3 名外籍人员）时将袭击者称为「武装分子」「分离主义者」而非「恐怖分子」，称信息部 12 月 9 日要求更正但未获回复。半岛电视台称约 15 名警员与安全人员参与关闭分社，并谴责此举升级打压新闻自由。",
+   "url": "https://www.dawn.com/news/2053739",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Kalbe Ali",
+     "platform": "Dawn",
+     "published": "2026-12-25",
+     "url": "https://www.dawn.com/news/2053739"
+    },
+    {
+     "author": "Al Jazeera",
+     "platform": "Al Jazeera",
+     "published": "2026-12-25",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad"
+    }
+   ]
+  }
+ ]
+}
