@@ -1,0 +1,70 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-26",
+ "status": "已检查 16 位思想者和各热议来源。部分信源读取失败：Reddit（arctic-shift 500，官方接口与 RSS 403）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Morgan Housel：信息变多之后，把钱做好的限制因素仍然几乎总是行为，而不是智力",
+   "summary": "Morgan Housel 在 2026-12-24 的播客中把两件事放在一起：几乎人人都能用手机使用接近“超人”的 AI，同时体育博彩、预测市场等赌博大幅扩张。他说美国没有官方赌博总额，他找到的口径约为每年 3000 亿到 8000 亿美元；并称过去几年合法化体育博彩的州，破产申请大约增加 30%。他的主张是：坏的财务决定若发生在人人都能查到信息的时候，“不知道”越来越难成立；做好财务的限制因素几乎从来不是智力，几乎总是行为。这些数字是作者口述估算，不是节目中展示的独立统计。",
+   "url": "https://www.youtube.com/watch?v=ct5iB0p_lhk",
+   "label": "作者观点（数字仅作者自报）",
+   "sources": [
+    {
+     "author": "Morgan Housel",
+     "platform": "YouTube / The Psychology of Money",
+     "published": "2026-12-24",
+     "url": "https://www.youtube.com/watch?v=ct5iB0p_lhk"
+    }
+   ]
+  },
+  {
+   "title": "David Deutsch：数学里自动的“汗水”从 1966 年起开始压过灵感，不要把更强的穷举当成超人的灵感",
+   "summary": "David Deutsch 在 2026-12-24 写道，数学中的灵感从 1966 年起开始被自动的汗水（perspiration，指大量尝试和计算）压过，并说有人认为灵感很快会过时。他举例所依据的帖子称，欧拉 1769 年的一个猜想维持了 197 年，直到 1966 年 Lander 和 Parkin 用一篇两句话的论文给出反例。Deutsch 随后回复：许多人正在把更强的汗水理解成超人的灵感，或者明确否认两者有区别。这是作者评论，不是对机器能力的测量。",
+   "url": "https://x.com/DavidDeutschOxf/status/2136150271051088112",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "David Deutsch",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/DavidDeutschOxf/status/2136150271051088112"
+    },
+    {
+     "author": "David Deutsch",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/DavidDeutschOxf/status/2136170694660559187"
+    }
+   ]
+  },
+  {
+   "title": "Scott Alexander：人们是否觉得“意识的困难问题”是真问题，与心像缺失、抑郁、PTSD 等差异几乎无关",
+   "summary": "Scott Alexander 在 2026-12-23 的 ACX 文章中，用 ACX 调查检验一个猜想：人们对意识困难问题的直觉差异，是否和心像缺失、解离或内感受困难有关。量表 1 到 5 分，受访者平均 3.33；抑郁者 3.35，PTSD 3.37，心像缺失者 3.36，差异不显著。性别、政治、IQ、自闭和情绪也没有效果。若干政治担忧与该量表有小的正相关，作者认为更像回答偏差，只解释百分之几的方差。更明显的是灵性倾向，以及是否认为大模型有意识。作者把总体结果视为阴性。样本是 ACX 读者，不是代表性样本。",
+   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "label": "作者调查分析",
+   "sources": [
+    {
+     "author": "Scott Alexander",
+     "platform": "Astral Codex Ten",
+     "published": "2026-12-23",
+     "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"
+    }
+   ]
+  },
+  {
+   "title": "Gurwinder Bhogal 转引德博诺：智力高不等于会思考，思考能力是另一件事",
+   "summary": "Gurwinder Bhogal 在 2026-12-24 发帖，全文是爱德华·德博诺的引语：许多高智力的人并不擅长思考，许多智力平常的人却善于思考；汽车的动力和驾驶方式是分开的。主帖没有另加评论。同日他在回复中说，智力仍然重要，但不再像过去那样构成瓶颈，前提是培养能动性、好奇心和辨别力。德博诺原话的原始出处本期未另核。",
+   "url": "https://x.com/G_S_Bhogal/status/2136141839338279013",
+   "label": "转引观点",
+   "sources": [
+    {
+     "author": "Gurwinder Bhogal",
+     "platform": "X",
+     "published": "2026-12-24",
+     "url": "https://x.com/G_S_Bhogal/status/2136141839338279013"
+    }
+   ]
+  }
+ ]
+}
