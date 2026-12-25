@@ -1,0 +1,74 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-26",
+ "status": "已检查 Reddit（8 版块，官方 JSON 403、RSS 异常、arctic-shift 重定向循环失败，改用网页抓取读取）、Hacker News 与 X，收录 3 条（HN 与 X 无过门槛生活条目）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "别迷信「纯蒸馏水最护电器」：象印电热水瓶连用两年蒸馏水生锈引热议，厂商指南拆解低矿物质水的腐蚀边界",
+   "summary": "Reddit r/BuyItForLife 帖子（150 赞、90 评）反映一台日本产象印不锈钢电热水瓶仅用两年且全程使用蒸馏水却出现内胆生锈。1127 赞与 483 赞热评称蒸馏水缺乏矿物质缓冲、加热会腐蚀金属内胆并建议改用滤水壶过滤自来水；但实查象印 CV-DYC40 说明书仅写明矿泉水与碱性离子水可用、并未明文禁用蒸馏水。Espresso Outlet 技术文章进一步澄清，水并不会「主动抢夺金属离子」，真正风险来自超纯水零碱度、缺乏 pH 缓冲能力，是否腐蚀取决于溶氧、pH、温度与金属材质；且不同家电要求相反（如摩飞英国支持页对硬水区蒸汽熨斗反而推荐纯蒸馏/去离子水）。来源与资料已核实，原帖个案生锈原因未核实。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1yt2lko/zojirushi_water_boiler_after_2_years/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/BuyItForLife",
+     "platform": "Reddit",
+     "published": "2026-12-25",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1yt2lko/zojirushi_water_boiler_after_2_years/"
+    },
+    {
+     "author": "Espresso Outlet",
+     "platform": "技术指南",
+     "published": "2024-09-25",
+     "url": "https://espressooutlet.com/blogs/news/why-distilled-water-and-reverse-osmosis-water-cause-corrosion-of-metal-components-in-espresso-machines"
+    },
+    {
+     "author": "Zojirushi CV-DYC40 Manual",
+     "platform": "说明书（ManualsLib）",
+     "published": "",
+     "url": "https://www.manualslib.com/manual/3372959/Zojirushi-Cv-Dyc40.html?page=20"
+    }
+   ]
+  },
+  {
+   "title": "烤红薯别急着预热烤箱：「冷烤箱起步」220°C 烤 35–45 分钟甜度翻倍，原理是延长内源淀粉酶转麦芽糖的时间",
+   "summary": "Reddit r/Cooking 热帖（784 赞、72 评）分享高甜焦糖烤红薯做法：红薯对半切开刷油撒盐静置 10 分钟吸干水分，再补刷油、切面朝下放入未预热的冷烤箱，设 220°C 烤 35–45 分钟。421 赞最高评指出冷烤箱缓慢升温能让红薯在淀粉转糖温度区间停留更久，134 赞热评补充整颗不切冷烤箱慢烤法（烤 1 小时、翻面 1 小时、关火焖 1 小时）。核查 2024 年《食品科学与技术杂志》（PMC11754544）论文，证实红薯富含内源 α/β-淀粉酶，加热时主要将淀粉水解为麦芽糖，且温控—时间曲线显著影响糖化程度。具体 35–45 分钟时长受烤箱升温速度、红薯品种与大小影响，属网友经验。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1ytfs6m/caramelized_sweet_potatoes_are_insane/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/Cooking",
+     "platform": "Reddit",
+     "published": "2026-12-25",
+     "url": "https://www.reddit.com/r/Cooking/comments/1ytfs6m/caramelized_sweet_potatoes_are_insane/"
+    },
+    {
+     "author": "Journal of Food Science and Technology",
+     "platform": "PMC 论文",
+     "published": "2024-05-27",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11754544/"
+    }
+   ]
+  },
+  {
+   "title": "不锈钢单槽水槽敲起来像铁皮桶？网友拿「汽车丁基橡胶止震板」贴满槽底和侧面，回声秒变实心闷响",
+   "summary": "Reddit r/HomeImprovement 帖子（51 赞、10 评）分享在安装 33 英寸 18 规 Kraus 不锈钢单槽水槽前，将剩余的汽车丁基橡胶止震板贴满原厂隔音垫四周的槽底与侧面，敲击声从薄铁皮回响变为实心闷响，放杯子和餐具回声明显减轻。11 赞热评称在旧水槽和洗碗机排水口对侧 PVC 管上同样有效；-29 赞反对评质疑水槽无需降噪，被反驳薄壁不锈钢槽落餐具噪音刺耳。核查 Kraus 官网产品说明，中高端不锈钢水槽出厂同样采用底面与侧面的吸音止震垫来抑振。具体降噪幅度缺乏分贝仪实测，属网友改装经验，选购止震板时需避开异味沥青款。",
+   "url": "https://www.reddit.com/r/HomeImprovement/comments/1ytjnfd/added_leftover_truck_sounddeadening_butyl_to_my/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/HomeImprovement",
+     "platform": "Reddit",
+     "published": "2026-12-25",
+     "url": "https://www.reddit.com/r/HomeImprovement/comments/1ytjnfd/added_leftover_truck_sounddeadening_butyl_to_my/"
+    },
+    {
+     "author": "Kraus USA",
+     "platform": "官网产品说明",
+     "published": "",
+     "url": "https://www.kraususa.com/kraus-kht300-33-33-drop-in-16-gauge-stainless-steel-single-bowl-kitchen-sink.html"
+    }
+   ]
+  }
+ ]
+}
