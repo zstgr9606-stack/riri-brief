@@ -1,0 +1,138 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-26",
+ "status": "采集窗口 2026-12-25 07:00 至 2026-12-26 07:00（北京时间）。已核查追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、Dwarkesh / Lex Fridman / Lenny's / All-In / No Priors / a16z / YC 播客及官方源，以及 Moonshots / BG2 / Joe Rogan 与中文原创专访公开检索（注：BG2 公开 RSS 返回 404，已改用公开网页检索核查）。本期共收录 4 条一手原声，均来自马斯克在 X 的圣诞节技术与战略密集问答；黄仁勋、Sam Altman、Dario Amodei、Demis Hassabis、Andrej Karpathy、Satya Nadella、扎克伯格及 Peter Thiel、Brian Chesky、张一鸣、梁文锋在窗口内无新增可核实重要一手发言。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "马斯克披露 3.6T 循环模型完整训练细节：22 万张 GB300 用 C/C++ 与 Starlink 网络栈跑约 20 天，总算力约 2.5×10²⁶ BF16 FLOPs",
+   "summary": "核心判断：马斯克补充披露 3.6T 循环（k=2，从头开始循环）模型的完整工程口径——在 22 万张 Nvidia GB300 上以约 130 万亿（130T）token 训练视界、总算力约 2.5×10²⁶ FLOPs（最低精度为 BF16）仅需约 20 天即可完成；他将提速归功于第一性原理重写的 C/C++ 训练栈，以及直接复用 Starlink 卫星通信软件作为训练网络层以解决链路抖动和降低封包开销，并指出若沿用旧的 JAX 栈（无法扩展到约 4.5 万张 GPU 以上）将耗时超过 6 个月。原话：“To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.” / “This run would not be possible without using Starlink software for the training networking layer. Very big deal.”（“说清楚一点，我的意思是 SpaceX 现在在 22 万张 GB300 上训练一个 3.6T 循环（k=2）、约 130T token 视界的模型只需约 20 天。我们从第一性原理构建的 C/C++ 栈正在显现效率优势。”/“如果不用 Starlink 软件作为训练网络层，这次训练根本不可能实现。这是非常重大的突破。”）上下文与条件：北京时间 2026 年 12 月 26 日 01:03 至 05:21，马斯克在 X 回复自己前一日关于 3.6T 开训的原帖及多位研究者（@genericname2134、@junyuan_shang、@bp22）的算力测算与提问时作出系列补充。他还透露：当前算力仍有充足余量，主要瓶颈在 NVLink 与以太网带宽，后续若在可行处量化至 NVFP4 将显著提速；GPU 机柜平均功耗利用率远超 50%、峰值约达 Nvidia MaxP 额定值的 90%，且大规模训练中修复/剔除掉队 GPU（straggler GPUs）是现实难题；此外，阶梯实验尚未对 k>2 代码给出足够信心，但他预计本次训练结束前可攻克 k>2，并正获取海量新的独有训练 token。注：马斯克在原帖中直接使用「SpaceX」指代训练主体。事实与预测区分：22 万张 GB300、k=2 从头循环、130T token 视界、BF16 精度、约 2.5×10²⁶ FLOPs、采用 C/C++ 与 Starlink 网络层及功耗区间均为马斯克本人披露的内部工程数据（未附第三方独立审计）；「约 20 天完成」「NVFP4 将显著提速」及「本次训练结束前攻克 k>2」属于预期与预测。",
+   "url": "https://x.com/elonmusk/status/2136508265571721228",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/elonmusk/status/2136508265571721228"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（总算力 ~2.5e26 回复）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/elonmusk/status/2136549641315594365"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（BF16/NVFP4 瓶颈与 Starlink 网络层致谢）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/elonmusk/status/2136553813024854368"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（机柜功耗利用率与波动）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/elonmusk/status/2136565993875100110"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（k>2 阶梯实验进展）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/elonmusk/status/2136569344268161506"
+    }
+   ],
+   "new_since": "相比 12 月 25 日仅披露 3.6T 循环模型开训与约 20 天周期，本次新增完整集群与工程口径：22 万张 GB300、130T token 视界、~2.5×10²⁶ BF16 FLOPs、C/C++ 替换 JAX、Starlink 软件承担训练网络层、机柜功耗 50%–90% MaxP 及 k>2 研发状态",
+   "prior": [
+    {
+     "title": "12-25 马斯克披露 3.6T 循环模型已启动训练、预计约 20 天完成",
+     "url": "https://x.com/elonmusk/status/2136222634945790377"
+    }
+   ]
+  },
+  {
+   "title": "马斯克称大模型训练应看「日历效率」而非单纯算力效率：同等智能下唯一重要的是迭代周期",
+   "summary": "核心判断：围绕循环（looped）架构与集群算力利用率（MFU）的业内讨论，马斯克提出明确的方法论判断——循环架构的价值随模型规模呈非线性增长，且在训练阶段「CE」中的 C 应当指「日历（calendar）」而非「算力（compute）」；在同等智能水平（iso-intelligence）下，唯一重要的是决定研发迭代间隔的「日历效率」，在意其他指标毫无意义。原话：“Btw, the C should really refer to calendar, not compute, as regards training. The iteration interval is what matters.” / “Iso-intelligence, the only thing that matters is calendar efficiency, which is what sets your iteration interval. Pointless to care about anything else.”（“顺便说一句，就训练而言，CE 里的 C 其实应该指日历，而不是算力。真正重要的是迭代间隔。”/“在同等智能下，唯一重要的是日历效率，它决定了你的迭代周期。在意其他任何东西都没有意义。”）上下文与条件：北京时间 2026 年 12 月 25 日 23:10 至 26 日 04:58，马斯克先后回复纽约大学教授 Andrew Gordon Wilson（@andrewgwils，指出训练中增加循环次数可带来随规模复利增长的算力效率收益）以及估算其 22 万卡集群 MFU 偏低的研究者（@AngCao3），作出上述表态。针对网友（@LSourcecoder）提出循环模型在推理阶段存在开销惩罚的质疑，马斯克在北京时间 12 月 26 日 01:25 回应称确实存在惩罚，但该架构能让系统通过调整循环次数 k（1、2 或更多次）轻松设定推理投入档位，并在不同档位间获得清晰的效果区分度。事实与预测区分：上述表态均为马斯克本人的工程方法论与架构权衡观点（判断），不代表学界或行业共识；「循环价值随规模非线性放大」亦属其基于内部实验的判断，未附公开论文或消融数据。",
+   "url": "https://x.com/elonmusk/status/2136479778613903643",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/elonmusk/status/2136479778613903643"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（回应 MFU 测算、强调日历效率）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/elonmusk/status/2136567402083074477"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（回应循环模型推理开销与 k 档位控制）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/elonmusk/status/2136513604933341468"
+    },
+    {
+     "author": "Andrew Gordon Wilson (@andrewgwils)（被回复原帖）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/andrewgwils/status/2136278150715969828"
+    }
+   ]
+  },
+  {
+   "title": "马斯克回应硅谷质疑其难赢前沿 AI 竞争：反问「如果让现有超级智能公司去造 SpaceX 和特斯拉，它们能做到吗？」",
+   "summary": "核心判断：针对硅谷圈内常将马斯克归类为「擅长制造与机械工程、却不够精通机器学习以在前沿取胜」的论调，马斯克主张「把棋盘反过来想」：如果让现有的超级智能（SI）公司去创办 SpaceX 和特斯拉，它们能否做到？他同时强调自家 AI 团队的成立时间仅为 Anthropic 的一半、OpenAI 的四分之一，并重提自己当年创办 OpenAI 只是出于安全关切的「副业」，而 Anthropic 又从 OpenAI 拆分而出。原话：“One way to think about it is to turn the chess board around. If the current SI companies had to create SpaceX and Tesla, could they do it? And, btw, I created OpenAI as a side hustle simply because Larry Page didn’t seem to care about safety (at the time, anyway) and called me a speciesist for being pro-human! Then Anthropic spun out of OpenAI, etc …” / “We are 1/2 the age of Anthropic and 1/4 age of OpenAI”（“一种思考方式是把棋盘转过来：如果让现在的超级智能公司去造出 SpaceX 和特斯拉，它们能做到吗？顺便说一句，我当年创办 OpenAI 只是个副业，纯粹因为 Larry Page（至少当时）似乎不在乎安全，还因为我站在人类一边而叫我‘物种主义者’！后来 Anthropic 又从 OpenAI 拆分出去，如此等等……”/“我们的成立时间只有 Anthropic 的一半、OpenAI 的四分之一。”）上下文与条件：北京时间 2026 年 12 月 26 日 02:29，马斯克在 X 回复科技评论者 Arthur MacWaters（@ArthurMacwaters）的长帖。该长帖引用马斯克约一小时前「成立时间仅为 Anthropic 一半、OpenAI 四分之一」的发言，批评旧金山精英圈低估马斯克系团队的算力储备与执行力，同时也指出 SpaceX/xAI 尚未产出顶尖编程模型且 AI 团队人员流动较大。事实与预测区分：xAI/马斯克系 AI 团队较 OpenAI、Anthropic 更晚成立以及 Anthropic 由前 OpenAI 成员创立为公开事实；马斯克对创办 OpenAI 动因与 Larry Page 当年言论的叙述属于其个人长期坚持的单方说法，而「翻转棋盘」则是其对跨领域工程壁垒与竞争力的主观论断。",
+   "url": "https://x.com/elonmusk/status/2136529889599602826",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/elonmusk/status/2136529889599602826"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（团队成立年限对比）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/elonmusk/status/2136513836333085119"
+    },
+    {
+     "author": "Arthur MacWaters (@ArthurMacwaters)（被回复长帖）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/ArthurMacwaters/status/2136520474322670012"
+    }
+   ]
+  },
+  {
+   "title": "马斯克给出「数字超级智能」时间线预测：2027 年将在所有方面超越几乎所有（甚至所有）人类",
+   "summary": "核心判断：马斯克在转发关于 MIT 物理学家 Max Tegmark 警示「AI 公司内部人士普遍认为 2027 年可能是人类失控节点」的帖子时，给出更直接的能力时间表判断——数字超级智能（Digital super intelligence）将在 2027 年在所有事情上超越几乎所有、甚至所有人类。原话：“Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027”（“数字超级智能将在 2027 年在所有方面超越几乎所有（也许是所有）人类。”）上下文与条件：北京时间 2026 年 12 月 25 日 13:17，马斯克在 X 引用博主 @0xqinshi 于 12 月 19 日发布的一条含 5 分钟视频的帖文，该帖转述 Max Tegmark 称「AI 擅长数学与编程即可自我迭代，不少 AI 公司内部人士认为失控年份在 2027 年」。相比 12 月 23 日马斯克回应 METR 对齐评估时仅称「2027 年会非常怪异」，本次明确给出了「全面超越几乎所有人类」的能力界定。事实与预测区分：本条核心内容完全属于马斯克对未来 AI 能力边界的个人激进预测，不构成既成事实；被引用帖文转述的 Max Tegmark 观点亦为外部安全学者与匿名业内人士的判断。",
+   "url": "https://x.com/elonmusk/status/2136330436267622853",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/elonmusk/status/2136330436267622853"
+    },
+    {
+     "author": "Qin! (@0xqinshi)（被引用原帖，转述 Max Tegmark 观点）",
+     "platform": "X",
+     "published": "2026-12-19",
+     "url": "https://x.com/0xqinshi/status/2134274050717282812"
+    }
+   ],
+   "new_since": "相比 12 月 23 日回应 METR 评估时仅称「2027 年会非常怪异」，本次明确给出「2027 年数字超级智能将在所有方面超越几乎所有（甚至所有）人类」的能力时间线预测",
+   "prior": [
+    {
+     "title": "12-23 马斯克回应 METR 对齐评估称「2027 年会非常怪异」",
+     "url": "https://x.com/elonmusk/status/2135562065960137127"
+    }
+   ]
+  }
+ ]
+}
