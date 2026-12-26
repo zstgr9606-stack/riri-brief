@@ -1,0 +1,64 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-27",
+ "status": "已检查 6 个平台，收录 4 条（X 2 条、Hacker News 2 条）；部分信源受限已走搜索补查：Reddit（官方 JSON 403、RSS 429、Arctic Shift 500/重定向异常）与 Indie Hackers（首页 403、jina 代理 401）；Product Hunt 当日前 5 均为纯 AI 工具未收，YouTube 未见近 24 小时达标创业/职场新片。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Pragmatic Engineer 创始人自述用 Codex Computer Use 跑通季度报销对账，省下每季约 1 天手工整理时间",
+   "summary": "独立技术媒体创始人 Gergely Orosz 在 X 自述，每季度需手工处理数百张公司发票（拉取银行流水、多平台及邮件下载发票、标记个人消费并做税务分类，给会计师做前置准备），以往耗时约 1 天；本季改用 Codex computer use 配合 Astra 首次完整跑通前置流程，但仍保留本人核对并交由付费会计师入账。未披露出错率、实际使用成本及具体银行/税务系统清单，属作者自报个案。",
+   "url": "https://x.com/GergelyOrosz/status/2136736612448907666",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "@GergelyOrosz",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/GergelyOrosz/status/2136736612448907666"
+    }
+   ]
+  },
+  {
+   "title": "OpenCode 核心开发者称团队全员只用默认原版配置交付产品，质疑复杂多代理工作流建议",
+   "summary": "开发工具 OpenCode（SST 团队）核心开发者 Dax Raad 在 X 发文称，团队过去数月对外交付的全部软件均由全员使用默认原版（vanilla）OpenCode 配置完成，并借此提醒开发者审视网上泛滥的复杂代理编排建议。原帖未提供团队规模、交付周期或与复杂方案的对照数据，且作者本人为产品核心开发者，存在利益相关。",
+   "url": "https://x.com/thdxr/status/2136838792271282384",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "@thdxr",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/thdxr/status/2136838792271282384"
+    }
+   ]
+  },
+  {
+   "title": "HN 热议独立开发供需失衡：发帖者称「人人都在造工具却没人用」，评论区分化出小工具付费与自用软件两条路径",
+   "summary": "Hacker News 一则获 1,091 分、796 条评论的帖子称，大量非低质软件项目每日上线，但原本的垂直受众如今都在自己写工具，导致几乎无人安装使用他人产品。评论区明显分化：一方认同通用软件拥挤且个人定制自用软件更普遍（有 20 年经验求职者自称投约千份简历仅获约 2 次面试）；另一方举反例称过去半年购买的 $4.99–$24.99 细分 Mac 实用小工具超过此前职业生涯总和。全帖均为网友主观体验与个案，无行业统计数据支撑。",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "thelamer",
+     "platform": "Hacker News",
+     "published": "2026-12-26",
+     "url": "https://news.ycombinator.com/item?id=51061881"
+    }
+   ]
+  },
+  {
+   "title": "HN 激辩「是否该停止读代码」：自称 99% 代码由 LLM 生成的开发者仍坚持细读关键源码",
+   "summary": "Hacker News 一则获 255 分、237 条评论的帖子反驳近期「别再读代码、只用自然语言提示」的观点。作者自称 99% 代码由大语言模型生成，但仍逐段通读关键代码，理由是代码比文档更精确、生产系统需要清晰心智模型，且代码评审有助于培养新人。评论区分化为两派：支持者称人工读码能拦截需求偏差与维护隐患，反对者称让另一 AI 总结流程图更快、仅在出 Bug 时再看源码。双方均未提供故障率或效率对照数据。",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "pacarvalho",
+     "platform": "Hacker News",
+     "published": "2026-12-26",
+     "url": "https://news.ycombinator.com/item?id=51063238"
+    }
+   ]
+  }
+ ]
+}
