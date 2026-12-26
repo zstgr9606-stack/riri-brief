@@ -1,0 +1,36 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-27",
+ "status": "已检查 16 位思想者和各热议来源。部分信源读取失败：mattridley.co.uk 连接失败（已改查 Rational Optimist Society 与 Spectator）；Reddit（arctic-shift 重定向循环，官方接口与 RSS 403，PullPush 429）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Shane Parrish：最难放弃的想法，往往是那些曾经有效的想法",
+   "summary": "Shane Parrish 在 Brain Food 第 713 期《The Act of Striving》（页面日期 2026-12-27）的 Tiny Thoughts 中写道：The hardest ideas to give up are the ones that used to work. 同一组还有：人会停留在自己安于现状的水平上；初创公司的优势是学得快，在位者的劣势是必须忘掉的东西多。这些句子没有展开论证，也没有数据。",
+   "url": "https://fs.blog/brain-food/december-27-2026/",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Shane Parrish",
+     "platform": "Brain Food",
+     "published": "2026-12-27",
+     "url": "https://fs.blog/brain-food/december-27-2026/"
+    }
+   ]
+  },
+  {
+   "title": "Naval Ravikant：操作发明机器，不等于做出一项发明",
+   "summary": "Naval Ravikant 在 2026-12-26 的原创帖中写道：Operating the invention machine is not the same thing as making an invention. 帖文没有解释 invention machine 具体指什么，也没有附论证。",
+   "url": "https://x.com/naval/status/2136840621264654719",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Naval Ravikant",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/naval/status/2136840621264654719"
+    }
+   ]
+  }
+ ]
+}
