@@ -1,0 +1,68 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-27",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（李厂长、黄白、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、HN、Bluesky、Product Hunt @marclou。读取失败的信源：Reddit（arctic-shift，u/marclouv 与备用 u/marclouvion 的帖子和评论接口均返回 HTTP 301，并重定向回同一地址形成循环，不能视为无更新）。其余信源读取成功。小红书访客页脚本因页面里的 new Set([]) 解析失败，改用同一访客页数据解析后读到三位主页，最新笔记时间与上次位置相同。木子 B站首次公共实例失败，换实例后读到，最新仍为 12-24 的 AI 视频剪辑教程。未收录的零散内容：Zara 在 X 的其余新帖是回复和一条转推，包括回复别人关于 Pomelo 能做什么、试用反馈，以及一条关于日本麝香瓜的闲聊；Marc Lou 在 X 只有回复（节日问候、鼓励参赛者、「Not available in EU」、「amen」等）；李厂长、木子、黄白在 X 无新帖；李厂长、木子、Zara、Marc Lou 的 YouTube 无新视频；李厂长、木子、黄白的 B站和小红书无新作品；Zara Substack 无新文章；Marc Lou 周报最新仍为 12-23 的「6 of my 50 startups made $100,000」；Zara GitHub 个人动态为空，follow-builders 仍只有机器人定时提交，仓库列表未见新仓库；Marc Lou GitHub 最新仍为 12-25 对 mailcheap 的同步提交，上期已记为产品维护，未单列；HN 无新内容；Bluesky 最新仍为 12-25 的 SaaSpocalypse 帖，上期已收录；Product Hunt 先出现 Cloudflare 安全验证页，随后主页正常打开，最新发布仍为 2026 年 12 月的 MailCheap，无新发布。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Zara Zhang（X）：认为 2027 年 Twitter 会比 LinkedIn 更适合在科技行业找人和招人",
+   "summary": "12-27 01:33（北京时间）在 X 发帖：「Twitter, not LinkedIn, will become the best place to find and hire talent in tech in 2027」。这是一条观点帖，没有附链接或展开说明。",
+   "url": "https://x.com/zarazhangrui/status/2136878010079097273",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-27",
+     "url": "https://x.com/zarazhangrui/status/2136878010079097273"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：补充说明注册 Pomelo 可获得 30 美元免费额度和免费域名托管",
+   "summary": "12-27 02:12（北京时间）在 X 引用自己 12-18 的 Pomelo 发布帖「Introducing Pomelo: REDESIGN EVERYTHING」，写道之前忘了提：现在注册 Pomelo 可获得 30 美元免费额度（她说够做不少东西）、免费域名和托管，以及免费把站点接到自己的域名。约 5 分钟后她在自己这条帖下回复「Try now」并附上 pomelo.app。",
+   "url": "https://x.com/zarazhangrui/status/2136887900273086535",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-27",
+     "url": "https://x.com/zarazhangrui/status/2136887900273086535"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-27",
+     "url": "https://x.com/zarazhangrui/status/2136889101190369507"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-18 Introducing Pomelo: REDESIGN EVERYTHING",
+     "url": "https://x.com/zarazhangrui/status/2133657545223160154"
+    }
+   ]
+  },
+  {
+   "title": "黄白（GitHub）：向 Orca 提交修复，让 macOS 上「在 Finder 中显示」把 Finder 窗口带到前台",
+   "summary": "12-27 02:21（北京时间）黄白账号 huangbai-AI 在 stablyai/orca 开了 issue #84986，说明在 macOS 26.3、Orca v1.4.323 上点击「Reveal in Finder」时，Finder 会在 Orca 窗口后面打开或选中文件，但不会到前台，重复点击会在后面叠出多个 Finder 窗口。她认为原因是较新的 macOS 协作激活机制下，Electron 的 shell.showItemInFolder 常常只显示文件而不激活 Finder，并建议在 darwin 上随后执行 /usr/bin/open -a Finder。02:33 她提交了仍处于打开状态、尚未合并的 PR #85004「fix(macos): bring Finder to foreground when revealing files」，关联该 issue：新增主进程辅助函数 revealItemInFolder，先调用 shell.showItemInFolder，再在 macOS 上尽力拉起 Finder；Windows 和 Linux 行为不变，并加了单元测试。PR 说明称这样做不需要自动化或辅助功能权限。",
+   "url": "https://github.com/stablyai/orca/pull/85004",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-27",
+     "url": "https://github.com/stablyai/orca/pull/85004"
+    },
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-27",
+     "url": "https://github.com/stablyai/orca/issues/84986"
+    }
+   ]
+  }
+ ]
+}
