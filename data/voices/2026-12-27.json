@@ -1,0 +1,140 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-27",
+ "status": "采集窗口 2026-12-26 07:00 至 2026-12-27 07:00（北京时间）。已核查追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、Dwarkesh / Lex Fridman / Lenny's / All-In / No Priors / a16z / YC 播客及官方源，以及 Moonshots / BG2 / Joe Rogan 与中文原创专访公开检索（注：BG2 公开 RSS 返回 404，已改查 BG2 的 X 公开账号，窗口内无追踪人物新访谈）。本期共收录 4 条一手原声，均来自马斯克在 X 的回复。黄仁勋相关「前沿模型公司」说法为 12 月 22 日 No Priors 访谈的再传播，且该访谈已在 12 月 23 日收录，不作为新增。Sam Altman、Dario Amodei、Demis Hassabis、Andrej Karpathy、Satya Nadella、扎克伯格，以及 Peter Thiel、Brian Chesky、张一鸣、梁文锋，在窗口内无新增可核实重要一手发言。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "马斯克回应 AA 智能指数猜测：强化学习中的 1.8T 有望接近 49 至 55，3.6T 要到 60 以上很难但并非不可能",
+   "summary": "核心判断：针对外界对模型在 AA Intelligence Index 上可能得分的猜测，马斯克把预期拆到两个规模上——正在做强化学习的 1.8T 有望接近对方给出的大约 49、强化学习顺利时或到 55 的区间；规模约为其两倍、且数据分布显著改进的 3.6T，要到 60 以上会很难，但并非不可能。他同时承认，此前重点放在训练（含基础训练、补充训练和 SFT），强化学习栈还远未做到和训练一样好。原话：“The 1.8T, currently in RL, will hopefully be around those numbers. The 3.6T, in addition to being double size, has a significantly improved data distribution. 60+ here will be tough, but not impossible. Our focus has been on training (includes base training, supplemental training & SFT), so still much work ahead to get RL stack as good as training.”（“目前处于强化学习阶段的 1.8T，有望接近这些数字。3.6T 除了规模翻倍，数据分布也有显著改进。这里要到 60 以上会很难，但并非不可能。我们此前的重点一直在训练，包括基础训练、补充训练和 SFT，所以要让强化学习栈达到训练那样的水平，还有很多工作要做。”）上下文与条件：北京时间 2026 年 12 月 26 日 08:38，马斯克回复 @junyuan_shang。此前 @EquityDad 询问这一规模的模型在 AA Intelligence Index 上会得多少分，@junyuan_shang 猜测大约 49，若强化学习非常顺利或可到 55。马斯克所说的「those numbers」对应这一猜测。他把研发两阶段直接称为 training 和 reinforcement。事实与预测区分：1.8T 正处于强化学习阶段，是他此前已披露、本次再次提到的研发状态；「有望接近这些数字」和「60 以上很难但并非不可能」是对尚未公布成绩的预期，不是已测得分。",
+   "url": "https://x.com/elonmusk/status/2136622744225657059",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/elonmusk/status/2136622744225657059"
+    },
+    {
+     "author": "junyuan_shang (@junyuan_shang)（被回复的得分猜测）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/junyuan_shang/status/2136526188130783482"
+    },
+    {
+     "author": "EquityDad（提出 AA Intelligence Index 问题）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/EquityDad/status/2136523998116614316"
+    }
+   ],
+   "new_since": "相比 12 月 25 日只说明 1.8T 在强化学习中、3.6T 已开训，本次给出两者相对 AA Intelligence Index 猜测区间的预期，并承认强化学习栈仍落后于训练。",
+   "prior": [
+    {
+     "title": "12-25 马斯克称 1.8T 循环模型已进入强化学习，3.6T 循环模型已启动训练",
+     "url": "https://x.com/elonmusk/status/2136222634945790377"
+    }
+   ]
+  },
+  {
+   "title": "马斯克称训练的日历时间自 6 月以来改善约 50 倍，并补充当前损失水平",
+   "summary": "核心判断：马斯克把此前提出的「日历效率」落到一个数量级上：就训练而言，CE 中的 C 指日历，自 6 月以来训练时间改善了约 50 倍，但他同时限定这是从较弱的起点算起。原话：“CE, where C means calendar, improvement in training time has improved by ~50X since June, albeit from a weak base. We are also achieving loss (negative log likelihood) numbers that we could achieve with any amount of compute before.”（“CE，这里的 C 指日历。自 6 月以来，训练时间改善了约 50 倍，尽管起点较弱。我们也正在达到此前投入任意规模算力所能达到的损失（负对数似然）数值。”）上下文与条件：北京时间 2026 年 12 月 26 日 08:27，马斯克回复 @zephyr_z9。对方引用他当天稍早「SpaceX 团队在 successive training run 上显著改善了训练算力的功耗利用」的帖文，并说两个月里改进很大。损失那一句按原文译出，原文没有「无法」，因此不改写成「此前无论多少算力都达不到」。事实与预测区分：约 50 倍、起点较弱，以及损失表述，都是马斯克本人的内部进展说法，未附可独立复核的曲线或定义；它描述的是他所说的已发生改善，不是对未来的预测。",
+   "url": "https://x.com/elonmusk/status/2136619853720994249",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/elonmusk/status/2136619853720994249"
+    },
+    {
+     "author": "zephyr_z9 (@zephyr_z9)（被回复帖）",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/zephyr_z9/status/2136618124460134514"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（训练算力功耗利用）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/elonmusk/status/2136610716605878511"
+    }
+   ],
+   "new_since": "相比 12 月 26 日只提出 CE 应指日历、迭代间隔最重要，本次给出「自 6 月以来训练时间改善约 50 倍，尽管起点较弱」的数量级，并补充了当前损失水平的说法。",
+   "prior": [
+    {
+     "title": "12-26 马斯克称训练应看日历效率，同等智能下唯一重要的是迭代周期",
+     "url": "https://x.com/elonmusk/status/2136479778613903643"
+    }
+   ]
+  },
+  {
+   "title": "马斯克称下一步是动态循环，此前并说明循环在小规模上更差、在大规模上很好",
+   "summary": "核心判断：在循环架构是否随规模变化的讨论里，马斯克先给出规模条件：循环在小规模上表现更差，因为对小模型来说层数太多，但在大规模上表现很好。随后被问到 Grok 4.8 是否按 token 动态改变循环次数时，他只说下一步是动态循环，没有确认 Grok 4.8 已经按 token 动态调整循环次数。原话：“Looping performs worse at small scale (too many layers for a small model), but excellent at large scale” / “Dynamic looping is next”（“循环在小规模上表现更差，因为对小模型来说层数太多，但在大规模上表现很好。”/“下一步是动态循环。”）上下文与条件：北京时间 2026 年 12 月 26 日 12:39，马斯克回复 @h_korzeniewski 关于从小规模预训练实验观察循环 Transformer 效率的帖文。16:40，他回复 @harris_p10；对方说自己在约 26B 的更大模型上试验循环，收益似乎也随问题复杂度增加，并询问 Grok 4.8 是否按 token 动态改变循环次数。事实与预测区分：小规模更差、大规模很好，是马斯克基于其实验的架构判断，未附公开消融；「动态循环是下一步」是路线表述，不是已经上线的功能说明。",
+   "url": "https://x.com/elonmusk/status/2136743953839849542",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)（动态循环）",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/elonmusk/status/2136743953839849542"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（小规模与大规模）",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/elonmusk/status/2136683301104451955"
+    },
+    {
+     "author": "harris_p10 (@harris_p10)（询问是否按 token 动态循环）",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/harris_p10/status/2136688500246241537"
+    },
+    {
+     "author": "h_korzeniewski (@h_korzeniewski)（小规模循环实验帖）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/h_korzeniewski/status/2136590634446373331"
+    }
+   ],
+   "new_since": "相比此前「循环价值随模型规模非线性增长」，本次补充了小规模更差的原因是层数对小模型过多，并首次说下一步是动态循环。",
+   "prior": [
+    {
+     "title": "12-26 马斯克称循环架构的价值随模型规模呈非线性增长",
+     "url": "https://x.com/elonmusk/status/2136479778613903643"
+    }
+   ]
+  },
+  {
+   "title": "马斯克称不能用 MFU 判断集群利用率：持续 100% MFU 的分母高到不可能，更现实的是功耗相对可交付上限",
+   "summary": "核心判断：针对用 MFU 衡量大规模训练集群利用率的讨论，马斯克认为实际运行比 MFU 数字看起来更接近峰值，因为持续 100% MFU 的分母本身高到不可能达到。在给定比特宽度下，他认为更现实的指标是训练集群的平均功耗和峰值功耗，除以可持续交付的最大功耗，并指出 HBM 功耗可能高得惊人。他再次把训练迭代速度上真正重要的东西收回到同等智能下的日历时间。原话：“We’re running the GPUs much closer to peak utilization than “MFU” would suggest. You literally cannot hit sustained 100% MFU, as the denominator is impossibly high. Best realistic metrics for a given bit width are average and peak power to the training cluster divided by the max sustained power that can be delivered. HBM power draw can be surprisingly significant. All that actually matters for training iteration speed is calendar time (iso-intelligence).”（“我们让 GPU 运行得比「MFU」所显示的更接近峰值利用率。持续 100% 的 MFU 实际上达不到，因为分母高到不可能。在给定比特宽度下，最现实的指标是训练集群的平均功耗和峰值功耗，除以可持续交付的最大功耗。HBM 的功耗可能高得惊人。对训练迭代速度而言，真正重要的只有日历时间，也就是同等智能下的时间。”）上下文与条件：北京时间 2026 年 12 月 27 日 01:03，马斯克回复 @grok 对 13%–22% BF16 MFU 的解释。该解释把大规模下的损失归因于网络通信、流水线气泡、内存带宽和掉队 GPU。事实与预测区分：这是马斯克对利用率指标的工程判断，不是第三方测得的集群效率结论；「更接近峰值」没有在这条回复里给出新的百分比。",
+   "url": "https://x.com/elonmusk/status/2136870504304976140",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-26",
+     "url": "https://x.com/elonmusk/status/2136870504304976140"
+    },
+    {
+     "author": "Grok (@grok)（被回复的 MFU 解释）",
+     "platform": "X",
+     "published": "2026-12-25",
+     "url": "https://x.com/grok/status/2136587294677008727"
+    }
+   ],
+   "new_since": "相比 12 月 26 日已讨论 MFU 与日历效率，本次进一步说明持续 100% MFU 的分母高到不可能，并提出用平均和峰值功耗相对可交付上限来衡量利用率。",
+   "prior": [
+    {
+     "title": "12-26 马斯克称大模型训练应看日历效率而非单纯算力效率",
+     "url": "https://x.com/elonmusk/status/2136567402083074477"
+    }
+   ]
+  }
+ ]
+}
