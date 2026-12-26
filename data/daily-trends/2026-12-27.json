@@ -1,0 +1,71 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-27",
+ "status": "已检查 8 个来源，Reddit r/news 与 r/popular 各渠道均失败，其余来源正常或经备用渠道获取；微信微小榜快照已刷新至 2026-12-26",
+ "corrections": [],
+ "items": [
+  {
+   "title": "🔄 更新 据 AFP 分析（转述，未读到 AFP 原文）：美军近 24 小时将约 19 架加油机调往佛罗里达，南方司令部拒绝说明原因",
+   "summary": "法新社（AFP）12 月 26 日根据航班追踪数据称，过去 24 小时美军把近 20 架加油机从美国各地调往佛罗里达，落在坦帕麦克迪尔空军基地和杰克逊维尔塞西尔机场，机型包括 KC-135 与 KC-46A。南方司令部发言人称出于行动安全不确认或否认美军资产位置。稿件回顾特朗普 12 月 24 日对 NBC 表示将在“未来几周”决定是否有必要对古巴采取军事行动。调机目的未获军方确认。",
+   "url": "https://www.breitbart.com/news/us-military-repositions-key-aircraft-near-cuba-afp-analysis/",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "AFP",
+     "platform": "Breitbart 转载",
+     "published": "2026-12-26",
+     "url": "https://www.breitbart.com/news/us-military-repositions-key-aircraft-near-cuba-afp-analysis/"
+    }
+   ],
+   "new_since": "相比 12 月 14 日所发“已拟定针对古巴领导层的军事行动计划”：AFP 12 月 26 日根据航班追踪数据称，过去 24 小时近 20 架美军加油机被调往佛罗里达；南方司令部拒绝说明原因。",
+   "prior": [
+    {
+     "title": "据《大西洋月刊》报道：特朗普政府已拟定针对古巴领导层的军事行动计划（转述，未读到原文）",
+     "url": "https://militarnyi.com/en/news/us-prepares-plan-military-operation-in-cuba/"
+    }
+   ]
+  },
+  {
+   "title": "财新：50 多家第三方支付机构的银企直连结算账户遭黑客借助 AI 入侵，有企业被盗划数百万元",
+   "summary": "财新 12 月 26 日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口结算账户遭黑客借助 AI 工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。受害企业多数使用金蝶、用友等 ERP 并开通银企直连；攻击者进入企业侧系统后修改代码，再经银企直连接口向银行下发划款指令。两位人士称有一家企业出现资损，其中一位称被盗划金额达“大几百万元”。上述规模与金额为行业人士说法，未见监管部门公开通报。",
+   "url": "https://finance.caixin.com/m/2026-12-26/102519369.html",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "刘冉、张宇哲",
+     "platform": "财新",
+     "published": "2026-12-26",
+     "url": "https://finance.caixin.com/m/2026-12-26/102519369.html"
+    }
+   ]
+  },
+  {
+   "title": "《i Paper》：英国内阁办公室讨论国家危机时由政府接管 BBC 部分编辑安排，消息来自匿名官员",
+   "summary": "《i Paper》12 月 26 日报道，一名 Whitehall 高级消息人士称，若英国遭遇突发全国紧急状态，政府取得 BBC 部分控制权的应急预案是内阁办公室正在讨论的事项。该部门今年下半年据称举行过官员演练，BBC 未参与。报道援引 BBC 框架协议：政府可要求 BBC 不发布特定信息，部长可要求其在危机中播出公告。消息人士称第一步最可能接管 Radio 4 和 Radio 2 播出公共服务信息。核心说法来自匿名官员，未见内阁办公室或 BBC 就此发布的正式文件。",
+   "url": "https://inews.co.uk/news/revealed-secret-plans-state-takeover-bbc-national-crisis-4942778",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Molly Blackall、Caroline Wheeler",
+     "platform": "The i Paper",
+     "published": "2026-12-26",
+     "url": "https://inews.co.uk/news/revealed-secret-plans-state-takeover-bbc-national-crisis-4942778"
+    }
+   ]
+  },
+  {
+   "title": "央视财经（转述，读到宁波网转载）：两款网红“作业糖”糯米纸检出淀粉制品禁用的合成着色剂，部分配料表与实测不符",
+   "summary": "央视财经报道（宁波网 12 月 26 日 22:48 转载）称，记者网购两款销量较高的“作业糖”糯米纸，送北京市食品检验研究院检测。一款标签为淀粉制品，配料表却写有柠檬黄、亮蓝、诱惑红，并检出未标明的胭脂红和酸性红。另一款配料标注甜菜红、柑橘黄，实测检出柠檬黄、胭脂红、亮蓝和酸性红。报道称按 GB 2760-2024，淀粉及淀粉制品不得使用这些合成着色剂。另有三款无色糯米纸检出淀粉制品不得使用的安赛蜜。报道未公布涉事品牌和监管后续处理。",
+   "url": "http://news.cnnb.com.cn/system/2026/12/26/030847612.shtml",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "央视财经",
+     "platform": "宁波网转载",
+     "published": "2026-12-26",
+     "url": "http://news.cnnb.com.cn/system/2026/12/26/030847612.shtml"
+    }
+   ]
+  }
+ ]
+}
