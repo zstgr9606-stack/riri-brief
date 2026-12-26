@@ -1,0 +1,48 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-27",
+ "status": "已检查 Reddit（8 版块，官方 JSON 403、RSS 429/403、arctic-shift 500，改用网页抓取）、Hacker News、X 与 YouTube，收录 2 条；YouTube 搜索页未列出可核对的近 24 小时视频",
+ "corrections": [],
+ "items": [
+  {
+   "title": "钱包印着「genuine leather」不一定是劣质警告：全粒面皮革本身也算真皮，楼主后来改口说这只 Carhartt 钱包也许没问题",
+   "summary": "Reddit r/BuyItForLife 楼主称 Carhartt 钱包在网站和包装上写着 full grain leather（全粒面），打开后觉得不是，随后补充钱包也许没问题。115 赞评论把「genuine leather」说成较低等级；85 赞评论反驳：所有全粒面都是 genuine leather，但并非所有 genuine leather 都是全粒面。33 赞评论称从照片看像廉价 bonded leather（粘合皮）。楼主没有写清打开后看到了什么，材质未最终确认。美国 FTC 皮革指南要求粘合皮不能直接当成皮革宣传，本次读到的条文没有把 genuine leather 定义成最低等级。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1yu878d/dissapointed_at_christmas_not_for_what_i_got/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "Oak_and_EmberDSM",
+     "platform": "Reddit",
+     "published": "2026-12-27",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1yu878d/dissapointed_at_christmas_not_for_what_i_got/"
+    },
+    {
+     "author": "Federal Trade Commission",
+     "platform": "eCFR",
+     "published": "1996-10-03",
+     "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-24"
+    }
+   ]
+  },
+  {
+   "title": "Chrome 书签栏可能自己消失，书签其实还在：源码显示新标签页上的书签栏若一直保持默认设置，显示次数超过 15 次后会被改成始终隐藏",
+   "summary": "Reddit r/YouShouldKnow 楼主称，电脑版 Chrome 若用户从未改过书签栏设置，新标签页上的书签栏在第 16 天可能被隐藏，书签本身还在。Chromium 源码显示功能 kNtpSimplificationBookmarkBar 默认开启：仅当书签栏可见性仍是默认值、且正在新标签页显示时，最多每天计一次，计数大于 15 后把状态改为始终隐藏。楼主所说「点一次书签就会停止计数」在本次读到的这段源码中未见。帖子 0 赞、6 条评论，有评论称自己的书签栏一直都在。",
+   "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yu089j/ysk_chrome_counts_the_days_you_open_a_new_tab_and/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "intensityflow",
+     "platform": "Reddit",
+     "published": "2026-12-26",
+     "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yu089j/ysk_chrome_counts_the_days_you_open_a_new_tab_and/"
+    },
+    {
+     "author": "Chromium",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://raw.githubusercontent.com/chromium/chromium/main/chrome/browser/ui/bookmarks/bookmark_bar_controller.cc"
+    }
+   ]
+  }
+ ]
+}
