@@ -1,0 +1,126 @@
+{
+ "bot": "AI Tools",
+ "date": "2026-12-28",
+ "status": "已检查 Hacker News Show HN、GitHub、Product Hunt Atom、Futurepedia 和 X；Product Hunt 网页与榜单、There's An AI For That 返回 403，PH Atom 无票数。Futurepedia 的 What's New 多为大厂功能更新，未收入。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Rejigged 用你已有的乐高 Technic 套装零件生成新机器，软件会检查零件是否属于这些套装、销钉是否插进真实孔位",
+   "summary": "软件工程师、HN 用户 watersb1323 做了 Rejigged：输入套装编号或已有散件，以及想做的机器，得到可转动的 3D 搭建步骤、PDF、取件清单和 乐高模型编辑器所用的模型文件。关于页写明设计由 Claude 在人的指导下生成，软件再检查零件归属、孔位、碰撞、齿轮方向和搭建顺序；首个设计免费（最多 120 个零件），之后每个零件 2.5 欧分、至少 4 欧元。12 月 28 日查看时 Hacker News 91 分、26 条评论；暂无公开的使用或收入数据。把用户已有的实体零件做成按件计价、并检查能否搭建的定制设计，是一条具体的付费路径。",
+   "url": "https://rejigged.app/",
+   "label": "关注度 12/28 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "Rejigged",
+     "platform": "官网",
+     "published": "",
+     "url": "https://rejigged.app/"
+    },
+    {
+     "author": "Rejigged",
+     "platform": "官网",
+     "published": "",
+     "url": "https://rejigged.app/about"
+    },
+    {
+     "author": "watersb1323",
+     "platform": "Hacker News",
+     "published": "2026-12-26",
+     "url": "https://news.ycombinator.com/item?id=51051252"
+    }
+   ]
+  },
+  {
+   "title": "Wikimile 把带坐标的维基百科地点做成步行收集卡：必须走到那个地方，才能打开卡片",
+   "summary": "独立开发者、HN 用户 eric_khun 做了 Wikimile：带坐标的维基百科条目变成地图上的卡片，走到实地才能打开；每 2000 步算一英里，普通卡花一英里，传奇卡要十英里。iPhone 免费，Android 暂时提供 APK。12 月 28 日查看时 Hacker News 102 分、28 条评论；作者在 HN 帖中自报一位访客在东京收集了 32 张卡，除此之外暂无公开的使用或收入数据。",
+   "url": "https://wikimile.com/",
+   "label": "关注度 12/28 观察，成果作者自报",
+   "sources": [
+    {
+     "author": "Wikimile",
+     "platform": "官网",
+     "published": "",
+     "url": "https://wikimile.com/"
+    },
+    {
+     "author": "eric_khun",
+     "platform": "Hacker News",
+     "published": "2026-12-24",
+     "url": "https://news.ycombinator.com/item?id=51034656"
+    }
+   ]
+  },
+  {
+   "title": "Kiri 是给 Mac 做快速修改的文本编辑器：能通过 SSH 改服务器上的文件，也能立刻打开很大的日志",
+   "summary": "开发者 Erik Hellman 做了免费开源的 Kiri，面向在 Mac 上做小修改的人：大约半秒打开，几 GB 的日志以只读方式立刻打开，并能用已有 SSH 配置编辑其他电脑上的文件；仅支持 macOS 26 及以上，1.0.0 发布于 12 月 23 日。12 月 28 日查看时 Hacker News 61 分、61 条评论，GitHub 124 个星标、7 个 fork；同日 GitHub 发布下载合计 849 次（下载次数不是用户数）。",
+   "url": "https://github.com/ErikHellman/kiri",
+   "label": "关注度与下载数 12/28 观察",
+   "sources": [
+    {
+     "author": "Erik Hellman",
+     "platform": "GitHub",
+     "published": "2026-12-23",
+     "url": "https://github.com/ErikHellman/kiri"
+    },
+    {
+     "author": "ehellman",
+     "platform": "Hacker News",
+     "published": "2026-12-26",
+     "url": "https://news.ycombinator.com/item?id=51051509"
+    },
+    {
+     "author": "Erik Hellman",
+     "platform": "官网",
+     "published": "",
+     "url": "https://kiri.hellsoft.se"
+    }
+   ]
+  },
+  {
+   "title": "Round Gauge 把 ESP32 圆屏做成车载仪表：用蓝牙 OBD 读发动机数据，地图文件放在 SD 卡上离线显示",
+   "summary": "开发者 Zhengnan Li 做了开源项目 Round Gauge：在 Waveshare ESP32-S3 圆形触摸屏上，经蓝牙低功耗 OBD 适配器读取车速、转速等数据，十六个界面可滑动切换；离线地图来自 SD 卡，位置和下一个转弯来自 Android 手机。作者写明是为 2025 款福特 Mustang EcoBoost 做的，并提醒不要在驾驶时操作，MIT 许可。12 月 28 日查看时 Hacker News 68 分、30 条评论，GitHub 95 个星标、5 个 fork；暂无公开的使用或收入数据。",
+   "url": "https://github.com/zhengnanli/round-gauge",
+   "label": "关注度 12/28 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "Zhengnan Li",
+     "platform": "GitHub",
+     "published": "2026-12-26",
+     "url": "https://github.com/zhengnanli/round-gauge"
+    },
+    {
+     "author": "subtlemuffins",
+     "platform": "Hacker News",
+     "published": "2026-12-27",
+     "url": "https://news.ycombinator.com/item?id=51069573"
+    }
+   ]
+  },
+  {
+   "title": "Say Sans 是一款免费字体：读英文时在字母上方标出发音，红色表示读音，灰色表示不发音",
+   "summary": "开发者 Adam Miribyan 做了免费字体 Say Sans：输入单词或句子后，红色字母表示读音，灰色字母不发音，粗体表示重音；同形异音词会参考前后的词，判断不了就保持原样。作者写明它用 OpenType 规则加提示，没有神经网络，可离线使用，尚未测试 Windows、Word 或 Google Docs，Apache-2.0 开源。12 月 28 日查看时 Hacker News 273 分、150 条评论，GitHub 34 个星标、2 个 fork；暂无公开的使用或收入数据。",
+   "url": "https://adam.am/saysans/",
+   "label": "关注度 12/28 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "Adam Miribyan",
+     "platform": "官网",
+     "published": "",
+     "url": "https://adam.am/saysans/"
+    },
+    {
+     "author": "Adam Miribyan",
+     "platform": "GitHub",
+     "published": "2026-12-25",
+     "url": "https://github.com/adammiribyan/saysans"
+    },
+    {
+     "author": "adammiribyan",
+     "platform": "Hacker News",
+     "published": "2026-12-24",
+     "url": "https://news.ycombinator.com/item?id=51028540"
+    }
+   ]
+  }
+ ]
+}
