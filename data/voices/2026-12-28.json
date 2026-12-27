@@ -1,0 +1,72 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-28",
+ "status": "采集窗口 2026-12-27 07:00 至 2026-12-28 07:00（北京时间）。已核查追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人博客、Dwarkesh / Lex Fridman / Lenny's / All-In / No Priors / a16z / YC / Moonshots / BG2 / Joe Rogan 公开更新，以及中文原创专访公开检索。本期收录 3 条一手原声：Satya Nadella 一篇 X 长文，以及马斯克两条关于 Grok 与 Neon、芯片设计的回复。黄仁勋相关「前沿模型公司」「改出租算力」说法为 12 月 22 日 No Priors 访谈的再传播，且该访谈已在 12 月 23 日收录，不作为新增。Sam Altman 关于联邦监管的说法为上周帖文的再报道，已在 12 月 24 日收录。Sam Altman、Dario Amodei、Demis Hassabis、Andrej Karpathy、扎克伯格，以及 Peter Thiel、Brian Chesky、张一鸣、梁文锋，在窗口内无新增可核实重要一手发言。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "纳德拉谈 AI 时代如何被记住：黄金时代不应只留给后人惊叹，而应改善当下人们的生活",
+   "summary": "核心判断：纳德拉借 Ada Palmer 对文艺复兴的讨论提出，一个时代留下杰作，并不等于生活在其中的人过得像黄金时代。他对 AI 的目标因此不是只做出让后人惊叹的东西，而是改善现在活着的人的生活；并认为黄金时代之所以让人感到黄金，是因为其中的人有自主权。他列出五条选择：缩短从发明到影响的时滞，用真实结果而不是只看模型基准来衡量进步，把权威留在人手里，建设能从事故中学习的制度，以及在危机迫使之前就跨境讨论如何管理风险。原话：“Our ambition should be not simply to create things that future generations marvel at, but to improve the lives of the people who are here now.” / “Golden ages feel golden to the people who have agency in them.”（“我们的抱负不应只是创造出令后人惊叹的东西，而应改善现在活着的人的生活。” / “黄金时代之所以让人感到黄金，是因为其中的人拥有自主权。”）上下文与条件：北京时间 2026 年 12 月 27 日 23:39，纳德拉在 X 发布长文《A Golden Age for the Living》。他写到自己对这一 AI 时刻的叙述几乎每天都在变：规模定律常常像在给人超能力，但他有时也会怀疑这一切是否真的会让人过得更好。关于两条前沿，他区分了“构建智能的前沿”和“用智能去构建的前沿”，并认为后者推进得有多快，决定前者的好处能被多广泛地感受到。关于权威，他把模型和智能体视为内部风险，主张把智能的供给与对智能的权威分开，控制放在模型之外，每个智能体有自己的身份、只获得任务所需的访问权限、留下人能读懂的操作记录，并有授权者可以拉下的紧急制动。事实与预测区分：这篇长文是他本人当日公开发表的论述；“历史学家或许有一天会把现在称为 AI 的黄金时代”是一种设想，不是已经发生的历史评价。文中文艺复兴事例，他注明大量取自 Palmer 的书。",
+   "url": "https://x.com/satyanadella/status/2137211713187713495",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Satya Nadella (@satyanadella)",
+     "platform": "X",
+     "published": "2026-12-27",
+     "url": "https://x.com/satyanadella/status/2137211713187713495"
+    }
+   ]
+  },
+  {
+   "title": "马斯克比较 Grok 4.8 与 Neon：原文称在若干基准上“bearing Neon”，若 Neon 2 数字属实，追平 Neon 2 大概需要 3.6T",
+   "summary": "核心判断：回应 Tim Sweeney 所说 Gemini Neon 排名上升、下一个 Grok 模型也应很快上榜时，马斯克把两代 Neon 分开比较。他写道 Grok 4.8 在若干基准上“bearing Neon”；同时加上条件：如果 Neon 2 的数字属实，要追平 Neon 2，大概需要 3.6T。原话：“Grok 4.8 is bearing Neon on several benchmarks, but, if Neon 2 numbers are right, we probably need the 3.6T to match Neon 2”（“Grok 4.8 在若干基准上 bearing Neon；但如果 Neon 2 的数字属实，我们大概需要 3.6T 才能追平 Neon 2。”）上下文与条件：北京时间 2026 年 12 月 27 日 12:31，马斯克回复 @TimSweeneyEpic。Sweeney 引用的是更早一条关于 Gemini 4 Neon 2 泄露基准的帖子。原文动词写作 bearing，此处按原文字样保留，不改写成 beating。后半句用 match 描述与 Neon 2 的关系，说明这是基准相对位置的比较，而不是已公布的正式评测结论。同一串回复里，他随后贴出图片并说这些是上一轮 AA 基准，此后还有许多改进；又说那个小的 500B Baby Grok 相当出色、速度极快。此前他已说明 Grok 4.8 采用 1.8T 循环模型，并称 3.6T 循环模型太大、难以高效部署，但会是很好的教师模型和强化学习评估器。事实与预测区分：“bearing Neon”是他对若干基准的自述，帖中没有给出具体分数；“若 Neon 2 数字属实，大概需要 3.6T 才能追平”是带条件的预期。Neon 2 数字来自被引用讨论中的泄露基准说法，马斯克本人用了“if … are right”，并未确认这些数字。",
+   "url": "https://x.com/elonmusk/status/2137043760143814680",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-27",
+     "url": "https://x.com/elonmusk/status/2137043760143814680"
+    },
+    {
+     "author": "Tim Sweeney (@TimSweeneyEpic)（被回复的帖子）",
+     "platform": "X",
+     "published": "2026-12-27",
+     "url": "https://x.com/TimSweeneyEpic/status/2137031870064054607"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-22 马斯克称 3.6T 循环模型太大、难以高效部署，但会是很好的教师模型和强化学习评估器",
+     "url": "https://x.com/elonmusk/status/2135246488980639990"
+    },
+    {
+     "title": "12-25 马斯克称 Grok 4.8 采用 1.8T 循环模型，3.6T 循环模型已开始训练",
+     "url": "https://x.com/elonmusk/status/2136222634945790377"
+    }
+   ]
+  },
+  {
+   "title": "马斯克称今早最新结果显示，Grok 1.8T 在真实芯片设计上达到或超过所有公众可访问的前沿模型",
+   "summary": "核心判断：马斯克把 Grok 1.8T 的比较限定在真实世界的芯片设计任务上，并限定比较对象是公众能够访问的前沿模型：今早的最新结果显示，它在这一任务上达到或超过这些模型。他没有在这条回复里给出分数、题目或评测设置。原话：“Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design”（“今早的最新结果显示，Grok 1.8T 在真实世界的芯片设计上，达到或超过了所有公众可访问的前沿模型。”）上下文与条件：北京时间 2026 年 12 月 28 日 02:24，马斯克回复 @XFreeze。对方此前写道，如果了解马斯克，就应在真实用例上试用 Grok 1.8T，而不是只按基准评判，并认为实际体验可能和基准给出的印象很不一样。马斯克这条回复接的是这一“真实用例”的说法，把证据说成芯片设计上的最新结果。限定条件包括“meeting or exceeding”、“frontier models (that are accessible to the public)”和“real-world chip design”，不能外推成在所有任务上超过所有前沿模型，也不能外推到未公开的模型。事实与预测区分：这是他对内部最新结果的自述，属于尚未附上可复核细节的成绩判断，不是第三方已复现的评测。",
+   "url": "https://x.com/elonmusk/status/2137253348294434837",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/elonmusk/status/2137253348294434837"
+    },
+    {
+     "author": "XFreeze (@XFreeze)（被回复的帖子）",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/XFreeze/status/2137237455447421006"
+    }
+   ]
+  }
+ ]
+}
