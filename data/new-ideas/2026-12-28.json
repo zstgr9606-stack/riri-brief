@@ -1,0 +1,22 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-28",
+ "status": "已检查 16 位思想者和各热议来源。部分信源读取失败：mattridley.co.uk 连接失败（已改查 Rational Optimist Society 与 Spectator）；Reddit（arctic-shift 500 或重定向循环，官方接口超时，PullPush 限流）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Nassim Nicholas Taleb：双胞胎研究里的遗传率会随环境改变，跨环境平均不等于总体遗传率",
+   "summary": "Taleb 在 2026-12-27 的帖文中附上约 7 分钟视频，说明双胞胎研究里朴素提取遗传率的缺陷。视频英文字幕中，他说明常用的 Falconer 公式比较同卵与异卵双胞胎在某一性状上的相关之差并加倍，而这些相关依赖环境。他以糖尿病为例：在明尼苏达这类环境中双胞胎可能相关较高，在几乎不出现糖尿病的卡拉哈里沙漠环境中相关会很低。他还说，各环境遗传率的平均不等于样本混合后的总体遗传率，因为跨环境的总相关不是各环境相关的线性组合。这是作者用两状态简化作出的论证；视频没有给出可核对的高估幅度。论文图片中的公式本期未另核对。",
+   "url": "https://x.com/nntaleb/status/2137307331709006274",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Nassim Nicholas Taleb",
+     "platform": "X",
+     "published": "2026-12-27",
+     "url": "https://x.com/nntaleb/status/2137307331709006274"
+    }
+   ]
+  }
+ ]
+}
