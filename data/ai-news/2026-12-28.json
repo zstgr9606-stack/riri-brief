@@ -1,0 +1,96 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-28",
+ "status": "已检查 6 个平台，均读到数据。收录 5 条。近 24 小时无合格独立实测，未设产品实测条目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Perplexity 官方：付费用户选用 DeepSeek V4.1 Flash 或 Amazon Ergo 1.0 写代码，可免费至 1 月 31 日",
+   "summary": "Perplexity 于北京时间 12-28 05:56 称，Pro、Max、Enterprise 用户可在 Mac、Windows 应用和 CLI 中选用这两个模型，免费至 1 月 31 日。同线程补充：免费仅在把它们选为编排模型时适用。未写免费额度上限，也未说明到期后的价格。仅官方自报。X 原帖累计 198 赞 / 11 转 / 24 回复（2026-12-28 07:30 北京时间）。",
+   "url": "https://x.com/perplexity_ai/status/2137306673471742213",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Perplexity",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/perplexity_ai/status/2137306673471742213"
+    },
+    {
+     "author": "Perplexity",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/perplexity_ai/status/2137306685383598115"
+    }
+   ]
+  },
+  {
+   "title": "用户称让 ChatGPT 修 Steam 游戏崩溃后，12 分钟用完约 5 小时用量，重启后黑屏",
+   "summary": "Reddit r/ChatGPT 用户称，常规排查失败后把电脑交给 ChatGPT（自称 GPT-6.3 Astra Max）。作者称约 12 分钟额度耗尽，游戏仍不能启动，重启后黑屏，后来电脑已恢复；正文经过 AI 改写。没有日志或改动清单；黑屏原因是作者推测与显卡驱动设置有关。仅作者自报。Reddit 累计 1,254 分 / 1,086 评论（2026-12-28 07:28 北京时间）。",
+   "url": "https://www.reddit.com/r/ChatGPT/comments/1yuqpb1/chatgpt_absolutely_dismantled_my_pc_in_12_minutes/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Reddit r/ChatGPT 发帖用户",
+     "platform": "Reddit",
+     "published": "2026-12-27",
+     "url": "https://www.reddit.com/r/ChatGPT/comments/1yuqpb1/chatgpt_absolutely_dismantled_my_pc_in_12_minutes/"
+    }
+   ]
+  },
+  {
+   "title": "生态学博士称让 Claude 扮演最严答辩委员两周，正式答辩时对方问到其中两道原题",
+   "summary": "Reddit r/ClaudeAI 用户自称上周四完成生态学博士答辩。作者称让 Claude 扮演专挑方法的委员，连续两周每晚约 20 分钟问答；正式答辩时该委员问到其中两道原题，最终小修通过。单一自述，“两道原题”是作者自己的对照。仅作者自报。Reddit 累计 815 分 / 48 评论（2026-12-28 07:28 北京时间）。",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yumiuf/i_had_claude_play_my_harshest_thesis_committee/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Reddit r/ClaudeAI 发帖用户",
+     "platform": "Reddit",
+     "published": "2026-12-27",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1yumiuf/i_had_claude_play_my_harshest_thesis_committee/"
+    }
+   ]
+  },
+  {
+   "title": "Tablextract 开源 39 KB 表格抽取模型：作者自报 PDF 记录 F1 为 0.709，扫描件需先 OCR",
+   "summary": "开发者于北京时间 12-28 00:29 发布 Tablextract，称可把 HTML 和文本型 PDF 表格转成 JSON，可离线运行，MIT 许可。README 写 PDF 平均每表记录 F1 为 0.709，对照 Claude Haiku 5.5 为 0.689；并写明不做 OCR，临床表和时刻表更难。基准是作者自报。X 帖写“超过 Claude”，README 对照的是 Claude Haiku 5.5。X 原帖累计 413 赞 / 25 转 / 39 回复（2026-12-28 07:30 北京时间）。",
+   "url": "https://x.com/aadithyanr_/status/2137224409836560438",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "aadithyanr_",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/aadithyanr_/status/2137224409836560438"
+    },
+    {
+     "author": "Context.dev",
+     "platform": "GitHub",
+     "published": "2026-12-27",
+     "url": "https://github.com/context-dot-dev/tablextract"
+    }
+   ]
+  },
+  {
+   "title": "Google DeepMind：开始为 Gemini Carbon 和 Neon 上线密码分析防护，称防御性安全和教育用途仍可用",
+   "summary": "DeepMind 于 12-27 称，将明确禁止用其模型削弱广泛使用的密码学，并已开始在 Carbon 和 Neon 上线防护。文章称防御方仍可做后量子迁移和安全审查，教学用途仍支持，并承认可能误拒。影响范围是官方预期，没有公开误拒率。仅官方自报。HN 累计 164 分 / 186 评论（2026-12-28 07:26 北京时间）。",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Google DeepMind",
+     "platform": "官方博客",
+     "published": "2026-12-27",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+     "author": "Hacker News 社区讨论",
+     "platform": "Hacker News",
+     "published": "2026-12-27",
+     "url": "https://news.ycombinator.com/item?id=51074534"
+    }
+   ]
+  }
+ ]
+}
