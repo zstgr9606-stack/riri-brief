@@ -1,0 +1,68 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-28",
+ "status": "已检查 Reddit（8 版块，官方 JSON 403、RSS 429、arctic-shift 失败，改用网页抓取）、Hacker News、X 与 YouTube，收录 3 条；YouTube 搜索页未列出可核对的近 24 小时视频",
+ "corrections": [],
+ "items": [
+  {
+   "title": "惠灵顿出炉时中心只有约 29°C，静置后仍可能到三分熟：ATK 写明中心温度可再升约 25°C",
+   "summary": "Reddit r/Cooking 楼主称，惠灵顿在中心 120°F（约 49°C）时出炉，静置 15 分钟后升到 160°F（约 71°C）。81 赞评论称 America's Test Kitchen 的做法是中心约 85°F（约 29°C）就出炉，再升到 130°F（约 54°C）。ATK 文章写明：450°F 烤箱里等到酥皮上色时，肉的中心只有约 85°F，静置约 45 分钟后中心升约 45°F，到 130°F。楼主这次的升幅约 40°F，具体升幅不是固定值。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1yui85p/made_beef_wellington_last_night_ramsays_own/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/Cooking",
+     "platform": "Reddit",
+     "published": "2026-12-27",
+     "url": "https://www.reddit.com/r/Cooking/comments/1yui85p/made_beef_wellington_last_night_ramsays_own/"
+    },
+    {
+     "author": "America's Test Kitchen",
+     "platform": "官网文章",
+     "published": "",
+     "url": "https://www.americastestkitchen.com/articles/2618-mastering-beef-wellington"
+    }
+   ]
+  },
+  {
+   "title": "想找拍照的人留下的声音，可以翻他拍的实况照片：画面里没有他，快门前后仍可能录到他说话",
+   "summary": "Reddit r/YouShouldKnow 楼主称，开启 Live Photos（实况照片）的 iPhone 所拍照片，即使画面里没有拍照的人，也可能留下他在镜头后的声音；可在照片的精选集 → 媒体类型 → 实况照片中长按播放。30 赞评论称三星 Motion Photos 可取消静音，Google Pixel 的 Motion Photos 不录音。Apple 支持页写明实况照片记录快门前后各 1.5 秒，并给出同样的查找与长按播放步骤，但该页没有写录音；含声音这一点来自楼主和 iPhone Life。",
+   "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yuldr4/ysk_if_youre_looking_for_a_recording_of_someones/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/YouShouldKnow",
+     "platform": "Reddit",
+     "published": "2026-12-27",
+     "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yuldr4/ysk_if_youre_looking_for_a_recording_of_someones/"
+    },
+    {
+     "author": "Apple",
+     "platform": "Apple 支持",
+     "published": "2026-09-14",
+     "url": "https://support.apple.com/en-us/104966"
+    }
+   ]
+  },
+  {
+   "title": "皮具写着 YKK 拉链，也要看拉链头上的字：Buffalo Jackson 官网列了 YKK，楼主收到的约 400 美元包上是 SUN 标",
+   "summary": "Reddit r/BuyItForLife 楼主称，收到的 Buffalo Jackson Limited Edition Roosevelt 水牛皮旅行袋拉链为塑料齿，拉链头印 SUN，楼主称其为 Ansun，而不是 YKK。楼主更新称 CEO 回信说按物料和发票应是 YKK，称之为失误并已提供退货；楼主认为官网产品图上的拉链也像 SUN。官网该款规格仍写 YKK zippers。只有楼主这一只包的陈述，CEO 邮件为楼主转述，拉链品牌未经独立拆检。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1yue9vz/buffalo_jackson_false_advertising/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/BuyItForLife",
+     "platform": "Reddit",
+     "published": "2026-12-27",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1yue9vz/buffalo_jackson_false_advertising/"
+    },
+    {
+     "author": "Buffalo Jackson",
+     "platform": "官网",
+     "published": "",
+     "url": "https://buffalojackson.com/collections/leather-wallets/products/buffalo-leather-duffel-travel-bag-vintage"
+    }
+   ]
+  }
+ ]
+}
