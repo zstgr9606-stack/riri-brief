@@ -1,0 +1,92 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-29",
+ "status": "采集窗口 2026-12-28 07:00 至 2026-12-29 07:00（北京时间）。已核查追踪人物 X 公开账号、Sam Altman / Dario Amodei / Andrej Karpathy 个人站点或博客、Dwarkesh / Lex Fridman / Lenny's / All-In / No Priors / a16z / YC / Moonshots / BG2 / Joe Rogan 公开更新、OpenAI / Anthropic / Google DeepMind / NVIDIA / Meta AI / xAI 官方渠道及中文原创专访检索（Dario Amodei 站点 RSS 地址返回 404，已直查主页确认无新增）。本期收录 3 条马斯克一手原声。GeekWire 12 月 28 日对纳德拉 AI 反思的报道取材于其 12 月 27 日长文（已在 12 月 28 日期收录）；a16z 当日发布的 Sam Altman 与马斯克片段均为过往访谈旧片，不作为新增。黄仁勋、Sam Altman、Dario Amodei、Demis Hassabis、Andrej Karpathy、Satya Nadella、扎克伯格，以及 Peter Thiel、Brian Chesky、张一鸣、梁文锋，在窗口内无新增可核实重要一手发言。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "马斯克反驳 Naval 的「ASI 单例论」：光速限制决定了地球上也会出现大量超级智能，相隔数千公里便无法保持完全同步",
+   "summary": "核心判断：针对 Naval 提出“最先抵达人工超级智能（ASI）的一方会阻止对手出现，因此 ASI 必然是单一垄断体（singleton）”的观点，马斯克以物理学中的光速限制给出反驳：光速保证了宇宙乃至“本地”都会存在大量超级智能。由于光在空气或真空中每毫秒仅传播约 300 公里、在光纤中略超 200 公里，相隔数千公里的超级智能无法保持完全同步，而这些微小差异会很重要；位于地球两端的超级智能，在光信号往返一次的时间里就能完成百亿亿次级（exaflops）计算。原话：“The speed of light guarantees a vast number of super intelligences” / “Even ‘locally’ there will be many. Light only travels ~300km per millisecond in air or vacuum or just over 200km in fiber. Super intelligences separated by thousands of km will not be able to remain fully synchronized. I think those small differences will matter.” / “Super intelligences on opposite sides of Earth will do exaflops of compute in the time it takes for light to travel back and forth”（“光速保证了会有大量超级智能。” / “即便在‘本地’也会有很多。光在空气或真空中每毫秒只走约 300 公里，在光纤中略高于 200 公里。相隔数千公里的超级智能无法保持完全同步。我认为这些微小差异会很重要。” / “地球两端的超级智能，在光往返一次的时间里就能完成百亿亿次级计算。”）上下文与条件：北京时间 2026 年 12 月 28 日 10:47，Naval（@naval）发文称 ASI 就像“至尊魔戒”般的单例，无论由国家、安全实验室还是独立 ASI 掌握都会排斥同行。13:09 马斯克先回复称光速保证了大量超级智能；16:53 Beff（@beffjezos）追问 Grok 是否会成为我们本地光锥内的唯一胜者；20:35 与 21:36 马斯克连续补充了光纤与真空光速、跨数千公里同步瓶颈及地球两端往返算力的依据。事实与预测区分：光在真空与光纤中的传播速度是物理学事实；由此推导出地球本地必然并存多个无法完全同步的超级智能、微小差异将产生重要影响，以及跨地球通信延迟内将完成 exaflops 级计算，属于马斯克基于物理约束的推演与预测。",
+   "url": "https://x.com/elonmusk/status/2137527943018508718",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/elonmusk/status/2137527943018508718"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（同串首条回复）",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/elonmusk/status/2137415621617082675"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（同串补充回复）",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/elonmusk/status/2137543141351886950"
+    },
+    {
+     "author": "Naval (@naval)（被回复原帖）",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/naval/status/2137379906271252804"
+    },
+    {
+     "author": "Beff (@beffjezos)（被回复追问）",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/beffjezos/status/2137472002810069468"
+    }
+   ]
+  },
+  {
+   "title": "马斯克谈星舰对宇宙观测的意义：地面仪器受大气与文明噪声所限，月球背面大型光子探测器将带来重要发现",
+   "summary": "核心判断：马斯克认为星舰将在人类理解宇宙方面带来根本性突破。他的依据是，地球上可建造的观测仪器不仅尺度受限，还受到大气层与人类文明噪声的干扰，无法与辽阔、安静、澄澈的太空环境相比；他随后补充称，在能屏蔽地球电磁传输的月球背面部署大型光子计数器，将为我们揭示大量信息。原话：“Starship will enable radical breakthroughs in understanding the universe. The instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space.” / “Big photon counters on the backside of the Moon (shielded from Earth transmissions) would tell us a lot”（“星舰将在理解宇宙方面带来根本性突破。与在辽阔、安静、澄澈的太空所能建造的设施相比，我们在地球上能建的仪器既渺小，又受到大气层和文明噪声的干扰。” / “在月球背面（屏蔽地球信号传输）部署大型光子计数器，会告诉我们很多东西。”）上下文与条件：北京时间 2026 年 12 月 28 日 21:17，马斯克在 X 发布该帖并附上一条 Grok 对话分享链接，内容围绕物理学者 Sabine Hossenfelder 讨论的“哈勃张力”（宇宙膨胀速率早期与晚期测量值存在约 9% 差异）展开。次日 00:07，他在同一原帖下自行补充了关于月球背面大型光子计数器的设想。事实与预测区分：大气扰动与地球无线电/电磁环境对地面天文观测存在干扰是已知科学事实；星舰能带来理解宇宙的根本性突破，以及在月球背面部署大型光子计数器能带来大量新知，是马斯克对未来太空科学基础设施的前瞻判断，帖中未给出具体任务规划或时间表。",
+   "url": "https://x.com/elonmusk/status/2137538405051535698",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/elonmusk/status/2137538405051535698"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（同串自我补充）",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/elonmusk/status/2137581132069699832"
+    }
+   ]
+  },
+  {
+   "title": "马斯克给出星舰运力时间表预测：约三四年后，星舰单日入轨载荷将超过地球其余各方全年总和",
+   "summary": "核心判断：马斯克对星舰未来的轨道运输规模给出量化预测：大约三到四年后，星舰将在某一天实现单日送入轨道的有效载荷超过地球上其他所有国家与机构全年的总和。原话：“There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year”（“大约三四年后，会出现这样一个节点：星舰一天送入轨道的有效载荷，超过地球上其余各方一年送入轨道的总和。”）上下文与条件：北京时间 2026 年 12 月 29 日 00:29，马斯克引用转发了网友 @Jeb2Jeb22 于前一日发布的 70 年太空竞赛轨道质量占比短视频。被引用帖文列举的数据称，1969 年美国阿波罗时期占全球入轨质量 62%、1980 年苏联占 77.5%、2010 年 SpaceX 猎鹰 9 号占比不足 1%，到 2026 年 SpaceX 占全部入轨质量的 85.2%。马斯克的评论是在这一历史占比对比的基础上提出的远期目标。事实与预测区分：大约三四年内实现星舰“单日超全球其余各方全年”入轨载荷，属于马斯克本人的前瞻性预测，帖中未披露实现该目标所需的发射频次、复用率或监管前提；被引用帖文中的“2026 年 SpaceX 占 85.2%”系第三方帖文口径，马斯克未在帖中单独核验该数字。",
+   "url": "https://x.com/elonmusk/status/2137586762100748749",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/elonmusk/status/2137586762100748749"
+    },
+    {
+     "author": "Jeb (@Jeb2Jeb22)（被引用帖文）",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/Jeb2Jeb22/status/2137478914322886689"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-22 马斯克在星舰第 16 飞入轨后重申：同时接住星舰与助推器实现完全复用，才是人类多行星化的根本突破",
+     "url": "https://x.com/elonmusk/status/2135148038163190229"
+    }
+   ]
+  }
+ ]
+}
