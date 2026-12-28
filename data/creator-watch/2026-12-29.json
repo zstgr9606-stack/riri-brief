@@ -1,0 +1,70 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-29",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（黄白、李厂长、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、HN、Bluesky、Product Hunt @marclou。读取失败的信源：Reddit（arctic-shift，u/marclouv 与备用 u/marclouvion）帖子接口返回 HTTP 500「Technical difficulties」，评论接口一度 HTTP 301、重试后同样 HTTP 500，没有读到帖子或评论，不能视为无更新。其余信源读取成功。未收录的零散内容：Zara 在 X 的回复，包括回复作品集征集并附个人网站、再次指向自己 12-17 的个人网站制作教程视频、回复能否把品牌规范交给智能体、以及「thank you」「So cute」等短回复。Marc Lou 在 X 的原创一句「My mental health is downstream of my physical health.」，Bluesky 同文，按规则用 X 链接，内容较短未单列；另有引用 MailCheap 用户希望托管页收集名字的请求并回复「Done ✅」（附图片，未看图），以及对「Read online」在通讯发布前不可用的说明、运动受伤安慰和收入分档数据说明等回复，还有一条对自己上述观点帖的转推。李厂长、木子、黄白在 X 无新帖；李厂长、木子、Zara、Marc Lou 的 YouTube 无新视频；李厂长、木子、黄白的 B站无新作品；李厂长小红书最新仍为 12-24 的 Claude Opus 5.6，木子小红书最新仍为 12-24 的 AI 视频剪辑教程。Zara Substack 无新文章；Marc Lou 周报最新仍为 12-23 的「6 of my 50 startups made $100,000」。Zara GitHub 的 follow-builders 仍只有机器人定时提交，仓库列表未见新仓库或新 release。Marc Lou GitHub 最新仍为 12-25 对 mailcheap 的提交。HN 无新内容。Product Hunt 主页在安全验证后正常打开，最新发布仍为 2026 年 12 月的 MailCheap，可见论坛动态最新仍是约 14 天前的 MailCheap，无新发布。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Zara Zhang（X）：发布长文，讲如何克服拖延、开始做内容",
+   "summary": "12-28 13:56（北京时间）在 X 发布长文「How to overcome procrastination and start creating content」。她认为想开始做内容却迟迟不动的人，障碍通常不是设备、拍摄环境或不知道说什么，而是怕被拒绝、嘲笑或忽视。她以自己三年前买了灯、三脚架和麦克风却闲置一年为例，后来只用手机对着镜头，像跟朋友说话一样讲别人常问她的问题，发出去后发现有人喜欢。建议包括：被嘲笑的担心往往被夸大，多数内容本来就很难获得注意；把目标放在表达本身，有人看到更好，没人看到也已经表达过；从现实中已经反复回答过的三个常见问题取材；有时一张足够好看或可爱的视觉（她提到用 Pomelo 做的）会推动自己立刻分享；出现「不管了，现在就开始」的状态时不要等；目标不是爆红，而是吸引同好，哪怕只因此认识一个这样的人也值得。",
+   "url": "https://x.com/zarazhangrui/status/2137427358621786331",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/zarazhangrui/status/2137427358621786331"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：在日语账号发布用 Muse 做的仪表盘介绍视频",
+   "summary": "12-28 08:38（北京时间）在 X 引用日语账号 @zarazhangjp 的帖子，用日语说自己用 Muse 做了一个可爱又实用的仪表盘，并为此拍了日语介绍视频。被引用的日语帖说明这个仪表盘把天气和待办、订阅续费日、周末亲子活动、新开的餐厅和酒吧放在一处查看，视频会介绍内容和做法。视频未观看，内容据帖文。",
+   "url": "https://x.com/zarazhangrui/status/2137347308090184089",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/zarazhangrui/status/2137347308090184089"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/zarazhangjp/status/2137336997148872811"
+    }
+   ]
+  },
+  {
+   "title": "黄白（小红书）：发布视频「AI动画的焚决都掏出来了！2分钟看懂」",
+   "summary": "12-28 20:00（北京时间）在小红书发布一条视频笔记，标题为「AI动画的焚决都掏出来了！2分钟看懂」。封面是红色背景上的大字「AI动画」，以及一位戴眼镜、穿黑色服装、双拳向前的人物。公开主页能看到的是标题、封面、发布时间和点赞数，笔记正文和视频内容没有读到，视频未观看，因此具体讲了哪些动画做法无法从公开列表确认。同日 B站黄白AIGC 最新仍为 12-19 的动漫打戏教程，X 无新帖，这条目前只在小红书看到。",
+   "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "小红书",
+     "published": "2026-12-28",
+     "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86"
+    }
+   ]
+  },
+  {
+   "title": "黄白（GitHub）：继续更新公开仓库「向量森林项目工作台」",
+   "summary": "12-28 10:41 至 23:07（北京时间），黄白账号相关提交继续更新公开仓库 vector-forest-workbench（面向内容团队的项目协作、视频审片与封面工作台）的 main。功能类提交包括：新增超级管理员与自定义身份的模块权限配置，以及全员问题反馈模块；统一小红书与抖音 2000 赞门槛，对齐收藏夹 6 大 AI 分类，并接入 Mac mini 低频去重早停；运维监控单独展示 AI 选品策略，6 大类权重和其他灵感比例门槛改为可配置；打通封面抓取与补抓、服务端回执重传队列和客户端低清预加载；新增 YouTube、GitHub 每周星标榜与 HelloGitHub 相关精选的采集，并和运维监控、选题中台联动；新增改装版客户端分片上传与团队更新分发接口；新增选题分析总结运维规则和本周选题简报一键采纳；接入 YouTube 登录态、首页推荐刷流、点赞收藏同步与来源筛选；打通 Skill 上传与更新后同步推送 GitHub；支持超管直接控制团队电脑接单开关，并增加 Mac mini 锁屏检测；把公开渠道合并为监控平台 10 格矩阵。其余多为合并、窄屏布局和校验修复。",
+   "url": "https://github.com/huangbai-AI/vector-forest-workbench",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-28",
+     "url": "https://github.com/huangbai-AI/vector-forest-workbench"
+    }
+   ]
+  }
+ ]
+}
