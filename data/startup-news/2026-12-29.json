@@ -1,0 +1,56 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-29",
+ "status": "已检查 6 个平台，收录 3 条（X 1 条、Hacker News 2 条）；部分信源受限已走搜索补查：Reddit（官方 JSON 403、RSS 429、Arctic Shift 500）与 Indie Hackers（首页 403、jina 代理 401）；Product Hunt 当日前 5 均为纯 AI 工具未收，YouTube 未见近 24 小时达标创业/职场新片。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "37signals 联合创始人 DHH 称 AI 外联正在终结冷邮件，拟关闭邮箱筛选器仅留 X 与熟人引荐",
+   "summary": "Basecamp 与 HEY 邮箱母公司 37signals 联合创始人 David Heinemeier Hansson（@dhh）12 月 28 日在 X 自述，传统垃圾邮件未能杀死冷邮件（向陌生潜在客户主动发送的开发信），但 AI 几乎肯定会做到；其邮箱筛选器（The Screener）现几乎全是自动化请求与外联邮件，打算直接关闭，改为只接受 X 联系或熟人引荐。原帖未披露拦截数量或行业统计，属个人收件箱体验。",
+   "url": "https://x.com/dhh/status/2137558894000181671",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "@dhh",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/dhh/status/2137558894000181671"
+    }
+   ]
+  },
+  {
+   "title": "Linux man-pages 维护者宣布因赞助缩水无限期停更：赞助商由 5 家减至 3 家、续约耗时数月且 Google 奖励停发",
+   "summary": "Linux man-pages（系统核心手册页）及 shadow 项目维护者 Alejandro Colomar 在邮件列表宣布，因经济上难以为继，将「暂时且无限期」停止两个项目的维护。其自述过去 2 年的企业赞助起薪处于报价下限且未随通胀上调，赞助商从 5 家减至 3 家，年度续约耗时数月且去留不明；同时 Google 开源补丁奖励计划已将其移出资助范围，Sovereign Tech Agency 等机构未回应申请，Linux Foundation 未出资。未公开具体赞助商名单及金额降幅，相关机构未见公开回应。",
+   "url": "https://lore.kernel.org/linux-man/ay2sbs7hA4yy04_x@devuan/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Alejandro Colomar",
+     "platform": "Linux Kernel Mailing List",
+     "published": "2026-12-25",
+     "url": "https://lore.kernel.org/linux-man/ay2sbs7hA4yy04_x@devuan/"
+    },
+    {
+     "author": "LawnGnome",
+     "platform": "Hacker News",
+     "published": "2026-12-28",
+     "url": "https://news.ycombinator.com/item?id=51093501"
+    }
+   ]
+  },
+  {
+   "title": "HN 热帖《I'm Exhausted》引爆职场讨论：15 年开发者自述远程办公叠加 AI 提速后的失序感与持续倦怠",
+   "summary": "自称拥有 15 年软件从业经验的开发者 eayurt 在 Hacker News 发帖称，远程办公本就带来孤立感，AI 普及后过去与同事花数小时共同排查问题的协作被压缩成几秒钟的个人提问，同事关系随之弱化；同时「人人都在快速发布应用」的节奏让人停不下来，看电影、读书、吃饭时脑中都在冒出做竞品的念头，陷入外表高效但内心精疲力竭且无成就感的状态。作者认为根源在于人类对速度的盲目追赶而非 AI 本身；属单一网友主观体验，无量化样本支撑。",
+   "url": "https://news.ycombinator.com/item?id=51083345",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "eayurt",
+     "platform": "Hacker News",
+     "published": "2026-12-28",
+     "url": "https://news.ycombinator.com/item?id=51083345"
+    }
+   ]
+  }
+ ]
+}
