@@ -1,0 +1,68 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-29",
+ "status": "已检查 Reddit（8 版块）、Hacker News、X、YouTube；Reddit 官方 JSON（403）、RSS（429）与 arctic-shift（500/重定向循环）不可用，已通过网页抓取读取；YouTube 未发现可核对的近 24 小时实用技巧",
+ "corrections": [],
+ "items": [
+  {
+   "title": "465 人实测「招蚊子」：涂防晒霜能让蚊子降落少约一半，喝啤酒更招蚊且非酒精浓度本身所致",
+   "summary": "荷兰拉德堡德大学医学中心在 Lowlands 音乐节对 465 名参与者进行的嗅觉笼实测（PLOS NTDs，2026）显示：近 6 小时内洗过澡且前臂涂防晒霜者被蚊子降落显著减少（FC=0.52，95% CI 0.38–0.71）；近 12 小时喝过啤酒者更招蚊（FC=1.45），但实测血酒精浓度（0.00–1.82‰）无显著影响（FC=1.04，P=0.853），且前臂皮肤菌群多样性无显著差异。该研究为音乐节横断面实验、采用实验室斯氏按蚊且未记录防晒霜涂抹时间，防晒霜不能替代正规驱蚊剂。",
+   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Sara Lynn Blanken et al. (Radboud University Medical Centre)",
+     "platform": "PLOS Neglected Tropical Diseases",
+     "published": "2026-12-28",
+     "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875"
+    },
+    {
+     "author": "Hacker News 讨论",
+     "platform": "Hacker News",
+     "published": "2026-12-28",
+     "url": "https://news.ycombinator.com/item?id=51092939"
+    }
+   ]
+  },
+  {
+   "title": "家用烤箱烤披萨用传统意大利 00 面粉反而难上色：其多不含麦芽、专为 400°C+ 窑炉设计",
+   "summary": "r/Cooking 一篇讨论烘焙钢板（Pizza Steel）的高赞帖下，热评指出多数意大利 00 面粉未添加麦芽（unmalted）、酶活性低，专为 750–900°F（约 400–480°C）木火窑炉防止烤焦而设计；在 250–300°C 的普通家用烤箱里反而容易发白或烤干变脆饼，改用高筋面包粉或与 00 粉对半混合更易上色（部分专为家用烤箱调配的 00 粉除外）。另有高赞评论建议从本地钢材店定制 1/4 英寸光面钢板并像铸铁锅一样开锅，作为品牌烘焙钢板的低成本替代。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1yv8hvo/pizza_steel_is_real/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "r/Cooking",
+     "platform": "Reddit",
+     "published": "2026-12-28",
+     "url": "https://www.reddit.com/r/Cooking/comments/1yv8hvo/pizza_steel_is_real/"
+    },
+    {
+     "author": "Pizza Blab",
+     "platform": "Pizza Blab",
+     "published": "2024-09-15",
+     "url": "https://www.pizzablab.com/learning-and-resources/flour/00-flour/"
+    }
+   ]
+  },
+  {
+   "title": "Smartwool 美丽诺羊毛打底衫被多名用户吐槽质量滑坡，评论区盘点 Ridge Merino、Point6 等替代品牌",
+   "summary": "r/BuyItForLife 楼主对比称，10 年前买的 Smartwool 美丽诺打底衫至今完好，5 年前的尚可，近期新买的洗一次就起球并出现破洞（Icebreaker 与优衣库美利奴亦被提及）。202 条评论中，用户较多推荐 Ridge Merino、Dilling（同时提醒 100% 纯羊毛天生不如混纺耐磨）、Minus33 与 Point6；官网资料显示 Point6 由原户外美丽诺品牌创始人 Peter 和 Patty Duke 创立，主打直营并提供袜类终身质保。各品牌近年耐穿度对比仍属网友经验。",
+   "url": "https://www.reddit.com/r/BuyItForLife/comments/1yvrz03/merino_wool_base_layers/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/BuyItForLife",
+     "platform": "Reddit",
+     "published": "2026-12-28",
+     "url": "https://www.reddit.com/r/BuyItForLife/comments/1yvrz03/merino_wool_base_layers/"
+    },
+    {
+     "author": "Point6",
+     "platform": "官方网站",
+     "published": "2024-02-11",
+     "url": "https://point6.com/blogs/news/thirty-years-of-merino-wool"
+    }
+   ]
+  }
+ ]
+}
