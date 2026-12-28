@@ -1,0 +1,103 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-29",
+ "status": "已检查 8 个来源，7 源正常；部分信源读取失败：Reddit（官方 JSON/RSS 及镜像均被拒或超时）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "🔄 更新 美国 12 月 28 日凌晨空袭古巴哈瓦那海军造船厂，古巴宣布与美断交并驱逐美外交人员",
+   "summary": "美军于美东时间 12 月 28 日凌晨 2 时（北京时间 28 日 15 时）出动 F-35 战机对古巴哈瓦那港海军造船厂及军事设施实施空袭；特朗普称行动针对“进攻性无人机和导弹项目”，共投掷 32 枚炸弹并击中目标，但未公开所发照片的来源与拍摄时间，美方说法尚无独立第三方核实。古巴总统迪亚斯-卡内尔称空袭致 1 人受伤、属于“毫无正当理由的袭击”，古巴随后宣布断绝与美国剩余外交关系并要求美外交人员撤离哈瓦那。",
+   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Associated Press",
+     "platform": "AP News",
+     "published": "2026-12-28",
+     "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
+    },
+    {
+     "author": "BBC News",
+     "platform": "BBC",
+     "published": "2026-12-28",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+    }
+   ],
+   "new_since": "相比 12-28 上期新增：美军 12 月 28 日凌晨实际对哈瓦那港海军造船厂发动空袭（特朗普称投弹 32 枚，古巴称 1 人受伤）；古巴宣布断绝与美剩余外交关系并要求美外交人员撤离。",
+   "prior": [
+    {
+     "title": "2026-12-28 特朗普对 Fox 称美国“有机会解放古巴”，加勒比共同体表示愿斡旋",
+     "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 工程师证实 Claude Desktop 曾测试反滥用检测模块（网称 Umber Finch），称未读取聊天记录且已关闭",
+   "summary": "开发者在 X 披露 Claude Desktop Windows 版离线测试中内置名为“Umber Finch”的设备检测模块，执行 153 次系统查询、生成 136 项字段（含硬件标识、代理特征与 5 秒键鼠计数等）。Anthropic 工程师 Addy Osmani 于北京时间 12 月 28 日 03:55 在 X 回复证实，该模块是针对部分账号的反滥用测试，用于识别账号农场和违规转售，称未读取聊天记录且测试已关闭。153 项查询细节系披露者离线测试自报，Anthropic 尚未发布完整技术说明。",
+   "url": "https://x.com/addyosmani/status/2137276318526148657",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Addy Osmani",
+     "platform": "X",
+     "published": "2026-12-27",
+     "url": "https://x.com/addyosmani/status/2137276318526148657"
+    },
+    {
+     "author": "@WildVariable01",
+     "platform": "X",
+     "published": "2026-12-27",
+     "url": "https://x.com/WildVariable01/status/2137028909870858703"
+    }
+   ]
+  },
+  {
+   "title": "安全团队 Lava 披露 Ansible 官方仓库 Galaxy 遭零日漏洞入侵，Ansible 社区确认安全事件并维持站点下线",
+   "summary": "安全研究团队 Lava 于 12 月 28 日披露，其于 12 月 26 日发现攻击者利用零日漏洞（尚未公开修补的漏洞）入侵开源自动化工具 Ansible 官方仓库 Ansible Galaxy 生产环境，存在通过受信任集合分发恶意更新的风险，建议自 12 月 7 日起下载过集合的机构核查完整性。Ansible 社区于 12 月 28 日 14:20 UTC 在官方论坛更新确认安全事件，已采取站点下线、轮换凭据和注销全部会话等遏制措施，恢复时间未定。漏洞技术细节暂未公开，官方尚未确认是否有恶意包流出。",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Lava Research Team",
+     "platform": "Lava Blog",
+     "published": "2026-12-28",
+     "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    },
+    {
+     "author": "Ansible Community",
+     "platform": "Ansible Forum",
+     "published": "2026-12-28",
+     "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+    }
+   ]
+  },
+  {
+   "title": "美国怀俄明州州长因 12 月四起网络攻击宣布进入紧急状态，国民警卫队待命",
+   "summary": "据 Cowboy State Daily 12 月 28 日报道，怀俄明州州长 Mark Gordon 周一签署行政令宣布全州进入紧急状态，应对 12 月以来针对州政府系统与供应商的四起网络攻击（分别发生于 12 月 8 日薪资财务系统供应商 CGI、9 日 CrowdStrike 预警的大规模漏洞利用，以及 20 日和 25 日针对网页服务器与应用漏洞的攻击）。行政令要求州国土安全部门协调联邦与州资源处置，并授权州副官长在必要时征召怀俄明州国民警卫队协助网络安全应对（已读媒体报道原文，州长行政令原件未直接读取）。",
+   "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Cowboy State Daily",
+     "platform": "Cowboy State Daily",
+     "published": "2026-12-28",
+     "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/"
+    }
+   ]
+  },
+  {
+   "title": "国家税务总局回应“个人所得税”App 更名为“个人税费”：仅更新名称与 12366 标识，办税功能不变",
+   "summary": "针对官方办税 App 推送 2.3.8 版本更新后由“个人所得税”更名为“个人税费”，澎湃新闻 12 月 28 日刊发国家税务总局问答回应称，“个人税费”并非新 App，本次仅更新名称与纳入 12366 品牌的视觉图标，办税缴费功能、办理流程、登录方式及全部历史申报记录均保持不变，12366 热线号码不变；同时提醒 2027 年度个人所得税专项附加扣除信息确认将于 2026 年 12 月 31 日截止。",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34801273",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "国家税务总局（澎湃新闻转载）",
+     "platform": "澎湃新闻",
+     "published": "2026-12-28",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34801273"
+    }
+   ]
+  }
+ ]
+}
