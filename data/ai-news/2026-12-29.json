@@ -1,0 +1,88 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-29",
+ "status": "已检查 6 个平台，5 个读到数据；Reddit 读取失败（官方 JSON 403、RSS 429、arctic-shift 500），GitHub Trending 日榜页未渲染榜单节点（已用 Search API 兜底）。收录 4 条。近 24 小时无合格独立实测，未设产品实测条目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "OpenAI Codex Cloud 上线 iPhone / iPad 应用浏览器实时预览，免配 Xcode 即可边聊边试",
+   "summary": "OpenAI Developers 于北京时间 12-29 02:38 宣布，Codex Cloud 支持在桌面或手机端用自然语言描述 iOS/iPadOS 应用，并在对话框旁直接打开浏览器实时预览与迭代，无需配置 Xcode。OpenAI 帮助文档写明，面向拥有 Codex Cloud 权限的 ChatGPT Plus、Pro 与 Business 用户，手机端需登录云环境所属账号打开私密链接；不支持 Android 和 Apple Watch，打开链接不会安装到手机，编译、签名和安装原生应用仍需带 Xcode 的 Mac。仅官方自报。X 原帖累计 14,881 赞 / 1,069 转 / 574 回复（北京时间 2026-12-29 07:15）。",
+   "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "OpenAI Developers",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+    },
+    {
+     "author": "OpenAI Help Center",
+     "platform": "官方文档",
+     "published": "",
+     "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 工程师证实 Claude Desktop 曾测试「Umber Finch」设备检查模块，20.3155.2 版已移除",
+   "summary": "开源项目 LiteLoaderCC 拆解 Claude Desktop 安装包后披露其中内置名为 umber-finch 的加密设备检查模块（称 Windows 离线测试执行 153 次系统查询、生成 136 个字段）。Anthropic 工程师 Addy Osmani 于北京时间 12-28 03:55 在 X 回复确认，该模块是面向部分账号的反滥用测试，用于识别账号农场和转售者，称其未读取聊天内容且已关闭测试。LiteLoaderCC 于 12-28 复核官方 macOS arm64 与 Windows x64 稳定版 20.3155.2，称该模块及调用代码已移除（20.3155.1 仍在），社区亦发布只读本地日志自查脚本 umber-finch-check。Anthropic 尚未发布正式官方说明或完整采集字段清单，「未读取聊天内容」为工程师单方陈述。HN 原帖累计 2,806 分 / 746 评，Addy Osmani 回复累计 4,408 赞 / 626 转 / 2,951 回复（北京时间 2026-12-29 07:15）。",
+   "url": "https://x.com/addyosmani/status/2137276318526148657",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Addy Osmani",
+     "platform": "X",
+     "published": "2026-12-27",
+     "url": "https://x.com/addyosmani/status/2137276318526148657"
+    },
+    {
+     "author": "LiteLoaderCC",
+     "platform": "GitHub",
+     "published": "2026-12-28",
+     "url": "https://github.com/LiteLoaderCC/claude-risk-control-report"
+    },
+    {
+     "author": "LayoutXML",
+     "platform": "GitHub",
+     "published": "2026-12-28",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    }
+   ]
+  },
+  {
+   "title": "Perplexity 推出免费教学站 Perplexity Academy，覆盖 Perplexity Computer 自动化与技能配置",
+   "summary": "Perplexity 官方于北京时间 12-29 02:29 宣布，Perplexity Academy 提供面向 Perplexity Computer 的免费操作视频、图文指南和示例，涵盖配置 Teammates、编写 Skills、自动化重复任务与连接外部工具，并称会定期新增课程。课程页面抓取超时未直接核对课程数量与账号门槛。仅官方自报。X 原帖累计 216 赞 / 22 转 / 32 回复（北京时间 2026-12-29 07:15）。",
+   "url": "https://x.com/perplexity_ai/status/2137616924444078101",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Perplexity",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/perplexity_ai/status/2137616924444078101"
+    }
+   ]
+  },
+  {
+   "title": "（转述，未读到 ABC News 原文）Geoffrey Hinton 在电视访谈中呼吁禁止开放权重模型，并称 2027 年可能出现「AI 切尔诺贝利」",
+   "summary": "据 TheNextWeb 12-28 转述，诺奖得主 Geoffrey Hinton 在 12-27 播出的 ABC News《This Week》节目中称，若立即采取两项措施，他会要求大公司发布前充分测试模型并禁止开放权重模型；他还称 2027 年可能发生切尔诺贝利级别的 AI 事故（但同时表示没人能确定），并指 2026 年 AI 已能让缺乏技术背景的人发起有效网络攻击。仅读到 TheNextWeb 二手转述，未读到 ABC News 原采访，属个人政策主张与风险预测。HN 讨论贴累计 251 分 / 336 评（北京时间 2026-12-29 07:15）。",
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "TheNextWeb",
+     "platform": "媒体转述",
+     "published": "2026-12-28",
+     "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2026-12-28",
+     "url": "https://news.ycombinator.com/item?id=51090253"
+    }
+   ]
+  }
+ ]
+}
