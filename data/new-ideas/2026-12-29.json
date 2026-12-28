@@ -1,0 +1,50 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-29",
+ "status": "已检查 16 位思想者和各热议来源。部分信源读取失败：mattridley.co.uk TLS 握手失败（已改查 Rational Optimist Society 与 Spectator）；Reddit（arctic-shift 500 或重定向循环，官方接口 403，PullPush 403）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Cal Newport：认知摩擦不是该被消除的低效，而是学会一件难事的过程",
+   "summary": "Cal Newport 在 2026-12-28 的博文中转述听众 Steve 的经历：Steve 曾因莎士比亚难懂而放弃，后来定下六个月每月一部戏的目标，把读不懂稠密文本当成学习的一部分，并依次使用带注释的版本、相关播客和演出录像。他描述的循环是读完先困惑，播客帮助澄清，看完表演才明白人们为何喜欢。Cal 据此认为，思考时的费力感不应被当成低效；他把把决定、计划和文字都交给聊天机器人，比作刻意避开一切体力活动。这是一位听众的自述加作者评论，不是对照实验。博文页显示 10 条评论。",
+   "url": "https://calnewport.com/thinking-is-wondrously-human/",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Cal Newport",
+     "platform": "个人博客",
+     "published": "2026-12-28",
+     "url": "https://calnewport.com/thinking-is-wondrously-human/"
+    }
+   ]
+  },
+  {
+   "title": "Cedric Chin：把“只有一种正当做法”看成社会化脚本，而不是事实",
+   "summary": "Cedric Chin 在 2026-12-28 发布的 Commoncog 年终随笔中说，重点不是用另一套商业信条替换风投创业叙事，而是先决定自己想从事业和生活里得到什么，再找真正能运转、且匹配这些目标的配置。他把这一点接到 Sasha Chapin 对 Kegan 成人发展理论的介绍：多数成年人处于以他人感受和既有脚本判断好坏的社会化阶段，不到一半进入能把脚本看成可选项的自我主导阶段。他限定所选配置必须真的能作为生意成立。这是作者的类比，不是对读者发展阶段的测量；“不到一半”来自其所引转述，本期未核对该比例的原始研究。",
+   "url": "https://commoncog.com/many-configurations-of-business-life-that-work/",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Cedric Chin",
+     "platform": "Commoncog",
+     "published": "2026-12-28",
+     "url": "https://commoncog.com/many-configurations-of-business-life-that-work/"
+    }
+   ]
+  },
+  {
+   "title": "Naval Ravikant：宇宙是正和的猎鹿博弈，不是零和的囚徒困境",
+   "summary": "Naval Ravikant 在 2026-12-28 的帖文中写道，宇宙是正和的猎鹿博弈，不是零和的囚徒困境。他引用的帖子认为黑暗森林并不真实，合作关系可以存在。猎鹿博弈指双方合作才能得到更大收获，但若对方不合作，自己合作会吃亏；囚徒困境指各自背叛往往对个人更有利。这是一句没有展开论证的判断。有回复反问核竞赛和人工智能竞赛是否仍是囚徒困境，但没有给出可核对的证据。采集时约 1,194 赞。",
+   "url": "https://x.com/naval/status/2137620718204641288",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Naval Ravikant",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/naval/status/2137620718204641288"
+    }
+   ]
+  }
+ ]
+}
