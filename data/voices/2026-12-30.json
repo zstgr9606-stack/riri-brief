@@ -1,0 +1,99 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-30",
+ "status": "采集窗口 2026-12-29 07:00 至 2026-12-30 07:00（北京时间）。已核查追踪人物 X 公开账号（马斯克窗口内全部 40 条原创发言与回复逐条筛查）、Sam Altman 博客、主要播客（Dwarkesh / Lex Fridman / All-In 等）与中文原创专访检索。本期收录 3 条马斯克一手原声。12 月 29 日美国众议院宣布 2 月 9 日召集马斯克、Sam Altman、扎克伯格、Dario Amodei 等出席听证，属新闻报道而非本人发言，不收录；Meta 首席 AI 官 Alexandr Wang 的私下讲话不在追踪名单内；纳德拉 AI 反思的相关报道取材于其 12 月 27 日长文（已在 12 月 28 日期收录）。黄仁勋、Sam Altman、Dario Amodei、Demis Hassabis、Andrej Karpathy、Satya Nadella、扎克伯格，以及 Peter Thiel、Brian Chesky、张一鸣、梁文锋，在窗口内无新增可核实重要一手发言。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "马斯克回应英伟达「红地毯」报道：SpaceX 与所有客户付同样价格，并确认正与英伟达联合开发 Starmind 版 Vera Rubin",
+   "summary": "核心判断：针对“英伟达为 SpaceX 铺红地毯”、提供特殊折扣的说法，马斯克称据他所知 SpaceX 支付的价格与其他客户相同，英伟达在定价一致性上非常严格；同时确认 SpaceX 正与英伟达联合开发 Starmind 版本的 VR（即 Vera Rubin 平台）。原话：“As far as I know, we’re paying the same price as everyone else. Nvidia is rigorous about consistent pricing.” / “We are developing the Starmind version of the VR with Nvidia, but that’s public knowledge.”（“据我所知，我们付的价格和其他所有人一样。英伟达在价格一致性上非常严格。” / “我们正在和英伟达一起开发 Starmind 版本的 VR，不过这已是公开信息。”）上下文与条件：Yahoo Finance 在 X 上转发其记者对“英伟达为 SpaceX 铺红地毯”的解读，相关报道援引匿名消息称 SpaceX 2027 年或采购约 2500 亿美元英伟达硬件并享有批量折扣与优先供货；马斯克于北京时间 12 月 29 日 13:33 直接回复。英伟达已于 12 月 1 日宣布与 SpaceX 合作推出 Vera Rubin NVL72 太空计算平台。事实与预测区分：“支付相同价格”为马斯克以“据我所知”为限定的本人陈述，未披露具体价格；2500 亿美元采购额为媒体援引的未证实预测，非马斯克确认。",
+   "url": "https://x.com/elonmusk/status/2137784052581339511",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/elonmusk/status/2137784052581339511"
+    },
+    {
+     "author": "Yahoo Finance (@YahooFinance)（被回复原帖）",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/YahooFinance/status/2137577349843489043"
+    },
+    {
+     "author": "NVIDIA 投资者关系（背景：Vera Rubin NVL72 太空计算平台发布）",
+     "platform": "NVIDIA 官网",
+     "published": "2026-12-01",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Vera-Rubin-NVL72-Space-Computing-Platform-in-Partnership-With-SpaceX/"
+    }
+   ]
+  },
+  {
+   "title": "马斯克更新 Grok 4.8 进度：目前仅在 SpaceX、特斯拉与可信合作方内部 beta 测试，并称 Codebench v4 已对其「太简单」",
+   "summary": "核心判断：在预测市场押注“下一款 Grok 模型次日发布”之际，马斯克说明 Grok 4.8 目前只在 SpaceX、特斯拉和可信合作伙伴内部做 beta 测试；他还表示团队不得不新建 Codebench v5，因为 Grok 4.8 觉得 v4 太容易。原话：“Just beta testing within SpaceX, Tesla and trusted partners” / “We had to create Codebench v5, as Grok 4.8 found v4 too easy”（“目前只是在 SpaceX、特斯拉和可信合作伙伴内部做 beta 测试。” / “我们不得不打造 Codebench v5，因为 Grok 4.8 觉得 v4 太简单了。”）上下文与条件：北京时间 12 月 29 日 07:52，Polymarket 发帖称“下一款 Grok 模型预计明天发布，概率 90%”，马斯克于 08:39 回复上述测试状态；此前 08:25 他回复一则转发 Grok 4.8 在 CursorBench 上“传闻成绩”的帖子，提到 Codebench v5。事实与预测区分：内部 beta 测试范围为马斯克本人陈述；“v4 太简单”是其对模型能力的自述，未公布 Codebench 具体分数，所回复帖中的 CursorBench 数字为未经证实的传闻，未获其确认；公开发布时间未给出。",
+   "url": "https://x.com/elonmusk/status/2137710054447194571",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/elonmusk/status/2137710054447194571"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（Codebench v5 回复）",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/elonmusk/status/2137706627075809637"
+    },
+    {
+     "author": "Polymarket (@Polymarket)（被回复原帖）",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/Polymarket/status/2137698108465111404"
+    },
+    {
+     "author": "被回复的 CursorBench 传闻帖",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/i/status/2137541325549383786"
+    }
+   ],
+   "new_since": "相比 12 月 25 日称“圣诞后推出测试版”，本次明确测试目前仅限 SpaceX、特斯拉与可信合作方内部，并首次提到为 Grok 4.8 新建 Codebench v5。",
+   "prior": [
+    {
+     "title": "12-25 马斯克敲定 Grok 4.8 采用 1.8T 循环模型并称圣诞后推出测试版",
+     "url": "https://x.com/elonmusk/status/2136222634945790377"
+    }
+   ]
+  },
+  {
+   "title": "马斯克谈 AI 辅助医疗决策：所有检查结果与诊断结论都应拿最好的几款 AI 反复交叉核对，「医生经常出错」",
+   "summary": "核心判断：马斯克主张患者应把医疗检查结果和结论交给多款顶尖 AI 进行“三重核对”，并建议追问 AI 现有或在研药物是否存在超适应症（off-label）疗效。原话：“Important to triple-check all medical results and conclusions with all the best AIs. Doctors are often wrong.” / “Also worth asking about drugs currently available or in testing that may have off-label benefits.”（“重要的是，用所有最好的 AI 把全部医疗结果和结论三重核对一遍。医生经常出错。” / “也值得问问那些已上市或在试验中的药物，是否可能有超适应症的疗效。”）上下文与条件：一位 X 用户公开分享自己的癌症确诊经历，马斯克于北京时间 12 月 29 日 13:38 回复上述第一句；该用户回应称自己在活检前就用多款 AI 分析过扫描结果。马斯克于 19:58 追问“各家 AI 对最佳治疗步骤是否一致”，并以朋友母亲为例：医生均认为晚期癌症无望，后试用一款原用于另一种癌症的药物（Welireg）后见效。事实与预测区分：朋友母亲的案例为马斯克转述的个人轶事，未经独立核实，不构成医学证据；“医生经常出错”属其个人观点。本条仅记录其观点，不构成医疗建议，任何治疗决策应遵医嘱。",
+   "url": "https://x.com/elonmusk/status/2137785198687506879",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/elonmusk/status/2137785198687506879"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（同串补充回复）",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/elonmusk/status/2137880994271350801"
+    },
+    {
+     "author": "被回复原帖（用户公开分享）",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/i/status/2137774227587764331"
+    }
+   ]
+  }
+ ]
+}
