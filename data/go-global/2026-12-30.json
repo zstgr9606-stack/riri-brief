@@ -1,0 +1,70 @@
+{
+ "bot": "Go Global",
+ "date": "2026-12-30",
+ "status": "已检查 Reddit、Indie Hackers、Starter Story、Hacker News、Lenny、X 及独立媒体，收录 4 条；部分来源读取失败：Reddit 官方接口 403、部分 RSS 403/404、Arctic Shift 301/500、Reddit 站内搜索超时，Pullpush 数据滞后（已改用其他读取方式补抓），Starter Story /stories 及订阅源 404（已改用站点地图）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Taskip 创始人称从孟加拉国向美英德销售 SaaS：按当地市场定价每月 $12–$89，约 90% 付费用户来自西方市场",
+   "summary": "市场：孟加拉国团队面向美国、英国、德国代理商销售 B2B SaaS（企业软件订阅服务）。差异：作者称西方代理商常把过低价格视为低质量；达卡比英国和德国快 5–6 小时、比美国快 10–12 小时。做法：按买方市场定价为每月 $12–$89；邀请 10 位满意客户在 G2（软件评价平台）留评，9 位留下评论，G2 评分为 4.6；内置 AI 助手支持英语、德语等语言；客户可免登录确认报价并支付账单；隔夜工单在次日清晨给出完整答复。结果与口径：作者称目前约 90% 的付费用户来自西方市场，主要是美国、英国和德国，且这些市场的转化高于尝试过的其他地区；未披露付费用户总数、具体转化率或统计周期。",
+   "url": "https://www.indiehackers.com/post/90-of-our-paid-users-are-in-the-us-uk-and-germany-heres-what-i-learned-building-for-them-from-bangladesh-XeZtgzRYnmWtsdkCSy9w",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Sharifur Rahman（Taskip）",
+     "platform": "Indie Hackers",
+     "published": "2026-12-25",
+     "url": "https://www.indiehackers.com/post/90-of-our-paid-users-are-in-the-us-uk-and-germany-heres-what-i-learned-building-for-them-from-bangladesh-XeZtgzRYnmWtsdkCSy9w"
+    }
+   ]
+  },
+  {
+   "title": "Muse 进入日本时即接入当地记账和二手交易应用：ITmedia 报道称连接记账应用的用户中 84.1% 在一个月内使用过该数据",
+   "summary": "市场：Meta 个人 AI 代理（可替用户执行任务）Muse，2026-09-08 在美国上线，2026-10-23 进入日本，日本是北美以外的首个市场。差异：日本用户有自己常用的记账和交易服务；当地二手交易平台 Mercari 称，平台上有大量没有型号的二手孤品，买卖双方常为搜索关键词和商品描述发愁。做法：Muse 日本上线时即连接 Money Forward ME（日本记账应用，合作方称用户超 1,800 万）和 Mercari；12-22 起用户可在对话中为 Mercari 起草、发布和管理商品；12-23 新增 freee、HIS、TimeTree 等 7 家日本合作方，并举办东京线下活动。结果与口径：据 ITmedia 报道的发布会，已连接 Money Forward ME 的 Muse 用户中，84.1% 在 2026-11-21 至 12-20 至少使用过一次该数据；Meta 日本负责人称，除一天外，Muse 自日本上线至 12-23 一直保持日本 App Store 免费榜第一，且称日本周持续使用率和日活跃用户比例与其他国家相比非常高。未披露日本用户总数或该比例的分母。",
+   "url": "https://www.itmedia.co.jp/mobile/articles/2612/23/news074.html",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "金子麟太郎",
+     "platform": "ITmedia Mobile",
+     "published": "2026-12-23",
+     "url": "https://www.itmedia.co.jp/mobile/articles/2612/23/news074.html"
+    },
+    {
+     "author": "金子麟太郎",
+     "platform": "ITmedia Mobile",
+     "published": "2026-12-23",
+     "url": "https://www.itmedia.co.jp/mobile/articles/2612/23/news074_2.html"
+    }
+   ]
+  },
+  {
+   "title": "X 作者 @goose09101 称在中文账号直接发英文帖只有 6–26 次阅读，同账号中文帖阅读中位数为 44",
+   "summary": "市场：X 平台中文用户与英文用户。差异：作者称自己的粉丝主要来自中文圈，并认为算法也把账号标记为中文账号；后者为作者个人解释。做法：作者在原有中文账号上直接发布英文帖。结果与口径：作者称英文帖阅读量为 6–26 次，中文帖阅读中位数为 44 次，互关帖可到 1,475 次；作者还称同一天连发几篇会互相分流。未披露各类帖子数量，也未说明在发布渠道上做过进一步调整后的结果。",
+   "url": "https://x.com/goose09101/status/2137874826580951330",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "@goose09101",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/goose09101/status/2137874826580951330"
+    }
+   ]
+  },
+  {
+   "title": "时空跳动 V5Pay 称引入 AI 处理多地区支付的运营与对账，财务对账效率提升约 70%–80%",
+   "summary": "市场：跨境聚合支付服务商时空跳动 V5Pay，业务覆盖 50 多个国家和地区，支持 200 多种支付方式，重点涉及东南亚和拉丁美洲。差异：评估东南亚、拉美广告渠道时需结合当地节假日、活动和政策；消费者增加支付选择后，后台交易规则随之增加，拉美支付可能出现商户付款通知、银行结算和企业流水不一致，以及汇率差异和对账时间差。做法：公司引入 Amazon Quick，运营日报改为每天自动生成，并把高频对账步骤固化为 AI 工作流程，自动匹配交易、标出差异，再交人工复核。结果与口径：公司称以往生成一份分析报告需 3 小时；非技术人员两周内跑通对账任务，财务对账效率提升约 70%–80%。未披露效率提升的计算口径、样本量或统计周期；报道侧重介绍 Amazon Quick 的应用。",
+   "url": "https://news.qq.com/rain/a/20261229A0BNQJ00",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "王玮（InfoQ）",
+     "platform": "腾讯新闻",
+     "published": "2026-12-29",
+     "url": "https://news.qq.com/rain/a/20261229A0BNQJ00"
+    }
+   ]
+  }
+ ]
+}
