@@ -1,0 +1,28 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-30",
+ "status": "已检查 Reddit（8 版块）、Hacker News、X；Reddit 官方 JSON（403）、RSS（429）、arctic-shift（500/重定向循环）不可用，已通过网页抓取读取；YouTube 本期未检查；今天只有 1 条过门槛",
+ "corrections": [],
+ "items": [
+  {
+   "title": "除湿机接的水看着像蒸馏水，其实不干净：热评吵「拿来擦窗、加熨斗」，特福熨斗说明书却写明别用空调、烘干机冷凝水",
+   "summary": "r/Frugal 一帖问除湿机每天倒掉的几升水怎么用（193 赞、306 评）。高赞热评分成两派：一派说水没有矿物质，适合擦窗、加扫拖机器人和蒸汽熨斗；另一派指出除湿机滤网粗，水里有灰尘，冷凝器上会长霉，不是蒸馏水，不能喝，最稳妥的是冲马桶。特福 FV4093Z0 熨斗说明书写明不要用烘干机、空调冷凝水和纯蒸馏水，因为含有机杂质，会让熨斗喷水、留黄渍；说明书没有直接点名除湿机。饮用和军团菌风险为网友说法，未核实。",
+   "url": "https://www.reddit.com/r/Frugal/comments/1ywbj2m/ways_of_using_the_water_collected_by_the/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "r/Frugal",
+     "platform": "Reddit",
+     "published": "2026-12-29",
+     "url": "https://www.reddit.com/r/Frugal/comments/1ywbj2m/ways_of_using_the_water_collected_by_the/"
+    },
+    {
+     "author": "Tefal",
+     "platform": "ManualsLib（产品说明书）",
+     "published": "",
+     "url": "https://www.manualslib.com/manual/3320175/Tefal-Fv4093z0.html?page=11"
+    }
+   ]
+  }
+ ]
+}
