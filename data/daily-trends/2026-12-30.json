@@ -1,0 +1,64 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-30",
+ "status": "已检查 8 个来源：Reddit 官方 JSON/RSS 及各镜像均读取失败，其余 7 个来源正常（微博官方接口经重试后正常）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "谷歌披露 Gemini 测试环境遭入侵：攻击者借员工凭据相关漏洞拷走两款 Gemini 4 模型代码（谷歌自述）",
+   "summary": "谷歌安全副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 12 月 29 日发文称，12 月 24–25 日一个托管 Gemini 模型的独立云测试环境遭入侵，攻击者利用涉及员工凭据的漏洞，拿到 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款已公开模型的代码副本。谷歌称已阻断访问，未发现模型被篡改、内部人员参与或客户/用户/训练数据被访问，未见其他模型（含未发布模型）被触及，并已联系执法部门。攻击者身份及“代码”是否含权重未说明，以上均为谷歌自述。",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Heather Adkins, Chris Betz",
+     "platform": "Google 官方博客",
+     "published": "2026-12-29",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    }
+   ]
+  },
+  {
+   "title": "发改委解读 2027 年「两新」政策：消费品以旧换新只保留 3 类，手机、电脑等数码产品不在其中",
+   "summary": "新华社 12 月 29 日刊发发改委负责人答问：发改委、财政部已印发 2027 年大规模设备更新和消费品以旧换新通知。2027 年消费品以旧换新支持 3 类：新能源乘用车和新能源皮卡；家庭安全节能适老改造及家庭清洁机器人购置；北方“煤改气”壁挂炉换新。截至 2026 年 11 月底补贴累计惠及约 7.8 亿人次（官方数据）。答问未逐项写“退出”，数码产品和燃油车不在补贴范围是按 3 类清单得出的结论；通知全文与各地细则未读。",
+   "url": "https://www.gov.cn/zhengce/202612/content_7089970.htm",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "新华社",
+     "platform": "中国政府网",
+     "published": "2026-12-29",
+     "url": "https://www.gov.cn/zhengce/202612/content_7089970.htm"
+    }
+   ]
+  },
+  {
+   "title": "安全公司 Wakefield 披露 glibc 26 年老漏洞：普通用户可经 su 在输入密码前拿到 root（作者自报）",
+   "summary": "Wakefield 12 月 29 日发文称，glibc（Linux 基础 C 库）1999 年引入的 OUTPUT_CHARSET 环境变量处理存在格式化字符串漏洞（CVE-2026-136270），本地普通用户对 su 传入特制字符集即可在输入密码前获得 root；已在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux、Arch 上复现，已协助 glibc 修复，但称多数系统仍未修补。各发行版补丁状态未逐一核对。",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Wakefield",
+     "platform": "Wakefield 官网",
+     "published": "2026-12-29",
+     "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    }
+   ]
+  },
+  {
+   "title": "「鸿茅药酒事件」当事人谭秦东去世，终年 47 岁，妻子向澎湃新闻确认",
+   "summary": "谭秦东认证视频号 12 月 29 日发布讣告：他 12 月上旬因心衰引发多器官衰竭入 ICU，12 月 28 日 9 时离世。妻子刘璇当日向澎湃新闻确认。2018 年他因发文称鸿茅药酒为“毒药”被内蒙古凉城警方跨省抓捕，羁押近百天后取保候审，后致歉，药酒方撤回报案和诉讼。",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34808509",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "蒋子文、张依琳",
+     "platform": "澎湃新闻",
+     "published": "2026-12-29",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34808509"
+    }
+   ]
+  }
+ ]
+}
