@@ -1,0 +1,49 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-30",
+ "status": "已检查 16 位思想者（含 13 个 X 账号）和 5 项热议来源，热议来源本期无另收条目。部分信源读取失败：mattridley.co.uk TLS 握手失败（已改查 Rational Optimist Society 与 Spectator 作者页，无新专栏）；Reddit（arctic-shift 重定向循环或 500，官方接口与 RSS 403，PullPush 429）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "🔄 更新 Taleb 与 Zalloua 预印本：在单一环境测出的遗传率不能外推，环境间均值差越大，总体遗传率越低",
+   "summary": "Nassim Nicholas Taleb 与 Pierre Zalloua 在 arXiv 发布预印本（2026-12-28，Taleb 于 12-29 发帖宣布），修正用双胞胎相关系数估计遗传率的 Falconer 公式。论文认为该公式得到的遗传率只属于测量时的那种环境；在同一环境内双胞胎可交换等假设下，总体遗传率等于 W/(W+B) 乘以按方差加权的各环境遗传率（W 为各环境内部方差的期望，B 为各环境性状均值之间的方差），因此即使每个环境内部遗传率都很高，B 相对 W 越大，总体遗传率就越低，被削掉的部分会显示为共享环境。这是数学推导，没有代入真实性状数据，也未经同行评审；论文承认遗传率依赖环境并非新观点，已有调节型双胞胎模型。窗口内未见有实质论证的反驳。采集时原帖约 224 赞。",
+   "url": "https://arxiv.org/abs/2612.44786",
+   "label": "预印本，未经同行评审",
+   "sources": [
+    {
+     "author": "Nassim Nicholas Taleb, Pierre Zalloua",
+     "platform": "arXiv",
+     "published": "2026-12-28",
+     "url": "https://arxiv.org/abs/2612.44786"
+    },
+    {
+     "author": "Nassim Nicholas Taleb",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/nntaleb/status/2137938979567645040"
+    }
+   ],
+   "new_since": "此前 Taleb 只发了解释双胞胎研究缺陷的视频帖；本次为正式预印本，给出修正式和总体遗传率的上下界。",
+   "prior": [
+    {
+     "title": "Taleb：双胞胎研究里的遗传率会随环境改变，跨环境平均不等于总体遗传率",
+     "url": "https://x.com/nntaleb/status/2137307331709006274"
+    }
+   ]
+  },
+  {
+   "title": "Paul Graham：人类医生的一个确定角色，是告诉人们何时可以不理会 AI 过度谨慎的医疗建议",
+   "summary": "Paul Graham 在 2026-12-29 的帖文中写道，人类医生的一个确定角色，将是告诉人们什么时候可以不理会 AI 作为大公司产品而被迫给出的过度谨慎的医疗建议。这是一句没有展开论证的预测，不是说 AI 的医疗建议普遍错误。回复中有真实反方：有人指出人类医生同样会做“以防万一”的检查来自保；也有人说这个角色只有在医生愿意承担 AI 免责声明所回避的责任时才成立。所引回复点赞很少。采集时原帖约 1,330 赞、266 条回复。",
+   "url": "https://x.com/paulg/status/2137955056808870074",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Paul Graham",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/paulg/status/2137955056808870074"
+    }
+   ]
+  }
+ ]
+}
