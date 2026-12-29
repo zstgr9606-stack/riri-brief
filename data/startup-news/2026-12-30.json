@@ -1,0 +1,48 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-30",
+ "status": "已检查 6 个平台，收录 2 条；部分信源读取失败已走搜索补查：Reddit（官方 JSON 403、old.reddit 429、Arctic Shift 500）、Indie Hackers（首页 403、jina 代理 401）；Hacker News 前列多为纯 AI 话题、Product Hunt 当日前 5 均为 AI 工具，未收。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Google 新《Workspace AI 工具附加条款》：AI 代理读取 Gmail/Drive 等须走 Google MCP，派生数据最多存 30 天",
+   "summary": "Google 官方《Workspace AI Tools Addendum》（页面标注 2026-12-21 修改）规定：由 AI 代理、AI 编排层或 AI 模型驱动、或为 AI 检索/嵌入而批量读取用户数据的工具，访问 Workspace API 时须使用 Google MCP（Model Context Protocol）；由此产生的「Google 技术信息」（如向量嵌入、记忆索引、组织关系图）存储不得超过 30 天，断开授权后不得保留，用户数据不得用于模型训练；违规时 Google 可限制或终止访问。X 用户 @scotchmcclure 称条款 2 月 1 日起执行，但官方条款页面未写明生效日期；个人 Gmail 是否适用、确定性代码取数后交 AI 处理是否触发 MCP 要求，Google 尚未公开答复。",
+   "url": "https://workspace.google.com/terms/ai-tools/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Google",
+     "platform": "Google Workspace 官网",
+     "published": "2026-12-21",
+     "url": "https://workspace.google.com/terms/ai-tools/"
+    },
+    {
+     "author": "@scotchmcclure",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/scotchmcclure/status/2137628557429874725"
+    }
+   ]
+  },
+  {
+   "title": "英国招聘公司 Reed CEO 称 AI 正在「吞噬」岗位：自家网站毕业生职位 4 年从 18 万降至 4 万（据 Guardian 报道，未听 BBC 原访谈）",
+   "summary": "据 Guardian 12 月 29 日报道，Reed 董事长兼 CEO James Reed 在 BBC《Today》节目称，AI 正在吞噬英国劳动力市场「相当大片」岗位，编程、数据录入等入门岗位首当其冲；Reed 网站发布的毕业生职位从四年前约 18 万个降至 4 万个（降近 80%），他认为调整「更可能加速」，并称高税负是另一推手。该数字为 Reed 网站招聘广告口径，不等于实际招聘；TNW 指出 2025 年 9 月该数字已降至 5.5 万，英国雇主协会 ISE 10 月调查显示今年毕业生招聘上升 4%。",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Julia Kollewe",
+     "platform": "The Guardian",
+     "published": "2026-12-29",
+     "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+    },
+    {
+     "author": "TNW",
+     "platform": "The Next Web",
+     "published": "2026-12-29",
+     "url": "https://thenextweb.com/news/ai-uk-jobs-reed-graduate-ads-fall-40000"
+    }
+   ]
+  }
+ ]
+}
