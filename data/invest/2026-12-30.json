@@ -1,0 +1,36 @@
+{
+ "bot": "Invest",
+ "date": "2026-12-30",
+ "status": "已检查 5 位创作者公开源及雪球、小红书主页，收录 2 条；硅谷居士 X、Substack、小红书窗口内无新内容，文学城无新文；段永平雪球窗口内仅有简短表态（表情与「无聊！」），未收录；脑总雪球无新动态；Patreon 直连 403；伯克希尔与 H&H 无新申报",
+ "corrections": [],
+ "items": [
+  {
+   "title": "老雷：感觉 AI 生成内容正在大幅降低互联网内容的平均文化水平和质量",
+   "summary": "老雷在 X 发帖：「我有一種感覺，AI 生成的內容正在大幅降低互聯網內容的平均文化水平和質量。」他引述的依据：MIT 两名研究生的论文发现 AI 让写履历变容易，申请量上升 30%、质量却下降；LinkedIn 上约 40% 的个人简介至少部分由 AI 生成；企业招聘改回依赖猎头、内部推荐等老渠道；Glassdoor 面试数据显示通过线上申请录取的比例从 2023 年的 72% 降到 2026 年约 59%。以上数字为他引述，论文与 Glassdoor 原始数据未读。",
+   "url": "https://x.com/TheMarketMemo/status/2138013962864070668",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/TheMarketMemo/status/2138013962864070668"
+    }
+   ]
+  },
+  {
+   "title": "脑总MrBrain：人类算不了生命却发展了医学，面对不可计算的 AI 同理，不能只靠计算主义",
+   "summary": "脑总在 YouTube 社区帖写道：「在很多码农眼里，计算主义就是一切……但是科技的大部分，恐怕都不是基于计算主义，人类计算不了生命，但发展了医学，人类计算不了自然，但发展了生态学，人类计算不了社会，但发展了社会科学。现在遇到了不可计算的AI，同理。」计算主义（computationalism）指认为一切可归结为计算的观点。",
+   "url": "https://www.youtube.com/post/UgkxX8pRpF6cATBewceXEhSSaj9AZbWmitVC",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "脑总MrBrain",
+     "platform": "YouTube",
+     "published": "2026-12-29",
+     "url": "https://www.youtube.com/post/UgkxX8pRpF6cATBewceXEhSSaj9AZbWmitVC"
+    }
+   ]
+  }
+ ]
+}
