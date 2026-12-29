@@ -1,0 +1,63 @@
+{
+ "bot": "AI News",
+ "date": "2026-12-30",
+ "status": "已检查 6 个平台，5 个读到数据；Reddit 读取失败（官方 JSON 403、RSS 429、arctic-shift 500 及重定向循环）。收录 3 条（含 1 条补看）。近 24 小时无合格独立实测，未设产品实测条目。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "🔄 更新 Anthropic 官方帮助文档说明 Claude Desktop 欺诈防护测试：12-15 至 12-27 覆盖不到 10% 个人账号，数据将删除，手机端也有类似测试",
+   "summary": "Anthropic 帮助中心文章称，该测试于 12 月 15 日至 27 日在 Claude Desktop 上运行，覆盖不到 10% 的 Free/Pro/Max/Ultra 账号，Team、Enterprise、API 账号和终端版 Claude Code 未参与；收集内容包括设备标识（在本地哈希后上报）、硬件、系统与安全设置、是否使用 VPN/代理、时区与语言等，称未读取聊天、文档或输入内容。文章承认相关代码「比测试所需更宽」，表示测试已全部关闭、正在删除所收集数据，stable 通道 20.3155.2 版起移除代码；并称 iOS 和 Android 应用也包含类似测试代码，已关闭，后续更新移除。「未读聊天」「数据删除」均为官方自述。另有 Reddit 用户称发现另一设备检查项 cai_glistening_summit 调用同一端点，属个人分析，未见官方回应。HN 帮助文档帖累计 1,084 分 / 755 评（北京时间 2026-12-30 07:25）。",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Anthropic",
+     "platform": "Claude Help Center",
+     "published": "",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    }
+   ],
+   "new_since": "Anthropic 发布官方书面说明：给出测试时间范围、覆盖比例、收集字段与删除承诺，并首次说明 iOS/Android 应用也含类似测试代码。",
+   "prior": [
+    {
+     "title": "Anthropic 工程师证实 Claude Desktop 曾测试「Umber Finch」设备检查模块，20.3155.2 版已移除",
+     "url": "https://x.com/addyosmani/status/2137276318526148657"
+    }
+   ]
+  },
+  {
+   "title": "Kanti TTS 开源 254 KB 英文语音合成：纯 CPU、可跑在 ESP32 单片机和浏览器里",
+   "summary": "Kanti 团队在 Show HN 发布 Kanti Tiny（254 KB，含引擎、词典与规则，Apache-2.0）和 Kanti Small（5.4 MB，仍在训练，称近日开放权重）；纯 C99、24 kHz 单声道，目前仅英文单一音色。官网称在 ESP32-C3 上生成「Hello, I am Kanti.」需 9.96 秒，约 6 秒算力生成 1 秒语音；网页试用在本地运行、不上传文本。音质和内存对比（称峰值 1.6 MB）为作者自测，未见第三方复现。HN 累计 207 分 / 77 评（北京时间 2026-12-30 07:25）。",
+   "url": "https://kantiai.com/",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Kanti AI",
+     "platform": "Hacker News",
+     "published": "2026-12-29",
+     "url": "https://news.ycombinator.com/item?id=51104266"
+    },
+    {
+     "author": "Kanti AI",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/kantiai/kanti-tts"
+    }
+   ]
+  },
+  {
+   "title": "（补看）开发者 Dennis Ivy 称 Claude 拒绝下载其本人 YouTube 视频做字幕分析，并拒用他自行获取的字幕",
+   "summary": "Dennis Ivy 于北京时间 12-29 02:35 在 X 发帖称，他想下载自己的 YouTube 视频研究字幕结构，Claude 以版权为由拒绝；说明自己是频道主后，Claude 仍称「无法核实所有权」；他表示将另行获取字幕后，Claude 称知道来源后也不会在 Artifact 中处理。仅作者自述，未见完整对话或官方回应。该帖超过 24 小时，因 12-29 晚登上 HN（874 分 / 391 评）收入补看；X 累计 31,189 赞 / 1,911 转（北京时间 2026-12-30 07:25）。",
+   "url": "https://x.com/dennisivy11/status/2137618379943084101",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Dennis Ivy",
+     "platform": "X",
+     "published": "2026-12-28",
+     "url": "https://x.com/dennisivy11/status/2137618379943084101"
+    }
+   ]
+  }
+ ]
+}
