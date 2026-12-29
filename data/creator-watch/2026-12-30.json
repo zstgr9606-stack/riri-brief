@@ -1,0 +1,152 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-30",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（黄白、李厂长、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、HN、Bluesky、Product Hunt @marclou。读取失败的信源：Reddit（arctic-shift，u/marclouv 与备用 u/marclouvion）帖子和评论接口均返回 HTTP 301，Location 指向同一地址，跟随跳转后陷入重定向循环，没有读到帖子或评论，不能视为无更新。其余信源读取成功。未收录的零散内容：Zara 在 X 的一句「Never underestimate the power of cute」，以及多条「So cute」「super cute」「Nice, very cute!」「Really cute!」「Beautiful!」等短回复，另转推了 AI Omakase 播客第二期和他人用 Pomelo 做的作品。Marc Lou 在 X 的回复包括鼓励上架 TrustMRR 的用户、说明 82K impressions 是日数据而 Redux 上线以来为 509K 并建议卡片用灰色背景，以及回复「sticking with it」相关讨论称对方及其生态是例子；另有一条对自己 llms.txt 帖的转推。李厂长、木子、黄白在 X 无新帖；李厂长、木子、Zara、Marc Lou 的 YouTube 无新视频；李厂长、黄白的 B站无新作品；李厂长小红书最新仍为 12-24 的 Claude Opus 5.6，黄白小红书最新仍为 12-28 的「AI动画的焚决都掏出来了！2分钟看懂」。Zara Substack 无新文章；Marc Lou 周报最新仍为 12-23 的「6 of my 50 startups made $100,000」。Zara GitHub 的 follow-builders 仍只有机器人定时提交，仓库列表未见新仓库或新 release。HN 无新内容。Bluesky 新帖与 X 的 llms.txt 帖同文，已并入该条。Product Hunt 主页在安全验证后正常打开，最新发布仍为 2026 年 12 月的 MailCheap，可见论坛动态最新仍是约 15 天前的 MailCheap，无新发布。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Zara Zhang（X）：发布中式 2027 羊年理财日历，可打印",
+   "summary": "12-30 05:21（北京时间）在 X 发布视频帖，介绍一个中式风格的 2027 日历，用来帮助赚钱和存钱，并说明可以打印。她在随后的回复里给出链接 https://zara.pomelo.app/makemoney/ 。该页面标题为「Golden Goat 2027 Planner」，说明是一个可爱的羊年计划本，主题是在 2027 年积攒财富。视频未观看，内容据帖文和该页面。",
+   "url": "https://x.com/zarazhangrui/status/2138022547883241856",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/zarazhangrui/status/2138022547883241856"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/zarazhangrui/status/2138022680481968609"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：让 Muse 定期发现附近还没点过的 DoorDash 餐厅",
+   "summary": "12-30 03:58（北京时间）在 X 发帖说，DoorDash 不太会把她可以点的新餐厅推出来，所以她让自己的 Muse 定期查找所在区域里还没点过的餐厅，并把新点子发到一个 Discovery 标签页。她说这个做法一直很好用。帖子附图片，未查看图片内容。",
+   "url": "https://x.com/zarazhangrui/status/2138001628666167740",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/zarazhangrui/status/2138001628666167740"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：介绍 @catherineee_md 用 Pomelo 做的 2026 Wrapped 小票网站",
+   "summary": "12-29 13:27（北京时间）在 X 发帖介绍 @catherineee_md 做的网站，可以把个人的 2026 Wrapped 打印成一张小票。她说这个网站在 Instagram 上获得 18 万次观看，并注明是用 Pomelo 做的，链接放在自己的回复里：https://catherineemd.pomelo.app/wrapped2026/ 。该页面标题为「Yearly Receipt 2026」，说明可以把 2026 变成一张小票，并用贴纸装饰。视频未观看，内容据帖文和该页面。",
+   "url": "https://x.com/zarazhangrui/status/2137782433961726059",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/zarazhangrui/status/2137782433961726059"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/zarazhangrui/status/2137782499719963108"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：回复称已用 Pomelo 很快重做了一版",
+   "summary": "12-29 10:11（北京时间）在 X 引用 @FanShifu 的帖子并回复「Yes! Quickly redesigned it with Pomelo :)」。被引用的帖子问「还有机会吗？」，并附链接 https://peekship.com/ 。帖子附有视频，视频未观看，因此重做的具体页面和改动无法从帖文确认。",
+   "url": "https://x.com/zarazhangrui/status/2137733242610708827",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/zarazhangrui/status/2137733242610708827"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：统计 702 个网站上机器人请求 llms.txt 与 robots.txt 的次数",
+   "summary": "12-29 19:41（北京时间）在 X 发帖问大家是否在意 llms.txt。他想知道机器人请求 llms.txt 和 robots.txt 的频率，于是查看了 DataFast 上同时被请求过这两个文件的 702 个网站：robots.txt 为 2,447,021 次请求，llms.txt 为 28,899 次。帖子附图片，未查看图片。Bluesky 同一时间发布了同文，按规则使用 X 链接。",
+   "url": "https://x.com/marclou/status/2137876546035806692",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-29",
+     "url": "https://x.com/marclou/status/2137876546035806692"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（GitHub）：同步 MailCheap 更新，包括测试邮件的 Read online 页面和网站订阅时询问名字",
+   "summary": "12-29 17:54（北京时间）Marc Lou 向公开仓库 mailcheap 的 main 提交「Sync from mailcheap-cloud 2f28236」，作者为 Marc Lou。提交说明列出三项：测试邮件里的 Read online 链接会打开一个确实存在的页面；通讯网站可以询问订阅者的名字，默认关闭；账户发送被暂停时，会写明是哪些活动和自动化导致的。这次提交改动 26 个文件。",
+   "url": "https://github.com/marclou/mailcheap/commit/6c7514be5410d49241343cd6dbc2cdf3e12db1d2",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "GitHub",
+     "published": "2026-12-29",
+     "url": "https://github.com/marclou/mailcheap/commit/6c7514be5410d49241343cd6dbc2cdf3e12db1d2"
+    }
+   ]
+  },
+  {
+   "title": "木子不写代码（B站）：发布视频「现在老师备课已经进化到这种程度了？！」",
+   "summary": "12-29 18:38（北京时间）在 B站发布视频「现在老师备课已经进化到这种程度了？！」。公开列表没有视频简介。封面文字是「我用豆包工作，把飞机起飞原理搭出来了」，画面是一个飞机剖面模型和播放进度条。视频未观看，具体演示步骤无法从公开列表确认。同日 18:51 小红书出现同标题视频笔记；YouTube 最新仍为 12-21 的 AI 视频剪辑教程，这条目前只在 B站和小红书看到。",
+   "url": "https://www.bilibili.com/video/BV1dg2uzJEbw",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "木子不写代码",
+     "platform": "B站",
+     "published": "2026-12-29",
+     "url": "https://www.bilibili.com/video/BV1dg2uzJEbw"
+    },
+    {
+     "author": "木子不写代码",
+     "platform": "小红书",
+     "published": "2026-12-29",
+     "url": "https://www.xiaohongshu.com/user/profile/62972c5f00000000210299fd"
+    }
+   ]
+  },
+  {
+   "title": "黄白（GitHub）：公开仓库「黄白的 2026 · 六款微信互动年报」",
+   "summary": "12-29 12:03（北京时间）黄白把仓库 wechat-yearbook-2026 设为公开，仓库说明为「黄白的 2026 · 六款微信互动年报」。同日提交「收录六款互动年报与统一导航」。说明书写明下载压缩包后完整解压，双击根目录 index.html，从封面进入，浏览器返回可重新选款。六款分别是：人生小票，打印十页微信年报；第 362 夜，拉下灯绳在暗房里冲洗照片；年度人生特刊，翻阅复古杂志和票根；黑胶唱片店，放下唱针听年度唱片；新中式老黄历，翻开日历回看这一年；像素冒险岛，探索四季并集齐冒险纪念品。说明还要求保留各目录相对位置和字体授权文件，并写明网页使用整理后的统计数据，不含原始聊天数据库。",
+   "url": "https://github.com/huangbai-AI/wechat-yearbook-2026",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-29",
+     "url": "https://github.com/huangbai-AI/wechat-yearbook-2026"
+    }
+   ]
+  },
+  {
+   "title": "黄白（GitHub）：公开短视频封面生成 Skill，并同步工作台的「短视频独立创意封面」更新",
+   "summary": "12-30 02:01（北京时间）黄白在公开仓库 short-video-cover-generator-skill 提交「chore(skill): 同步工作台更新「短视频独立创意封面」（黄白）」；此前 02:00 该仓库出现创建 main 分支的记录。仓库说明为面向短视频封面生成的便携 Codex Agent Skill。说明书写明：根据脚本、选题和参考图设计封面，标题保留高字型，人物和画面不再套用固定模板，可以使用真实人物、动作场景、第一人称视角、尺度反差，也可以让文字成为场景的一部分；每个方案围绕一个可见创意，多方案比较各自的画面事件；只要文字方案时不生图；首次生成默认 5 张可选封面，之后每轮修改或重新生成默认 3 张；新流程取消了固定头身比、头部面积、正面坐姿、上半身裁切和顶部标题等要求。",
+   "url": "https://github.com/huangbai-AI/short-video-cover-generator-skill",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-30",
+     "url": "https://github.com/huangbai-AI/short-video-cover-generator-skill"
+    }
+   ]
+  }
+ ]
+}
