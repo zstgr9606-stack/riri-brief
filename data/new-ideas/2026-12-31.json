@@ -1,0 +1,62 @@
+{
+ "bot": "New Ideas",
+ "date": "2026-12-31",
+ "status": "部分信源读取失败：mattridley.co.uk TLS 握手失败（已改查 The Spectator 与 Rational Optimist Society）；Reddit 读取失败（arctic-shift 返回 500，官方接口 403，PullPush 无有效数据）。其余思想者渠道及热议来源已检查。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Gurwinder Bhogal：他认识的大多数聪明人是悲观者，但他认识的最聪明的人都是乐观者，因为后者还能看到解决问题的各种可能",
+   "summary": "Gurwinder 说，他认识的大多数聪明人是悲观者，但他认识的最聪明的人都是乐观者；他认为聪明人能看到潜在问题，而非常聪明的人还能看到解决问题的各种可能。他补充说因果可能是双向的，乐观也会促使人主动找解决办法。这仅是他对自己认识的人的观察，没有数据。有回复称，单次创新尝试多半失败，可以逐次看悲观、整体看乐观，应按概率和成本收益判断。",
+   "url": "https://x.com/G_S_Bhogal/status/2138328624755532062",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Gurwinder Bhogal",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/G_S_Bhogal/status/2138328624755532062"
+    },
+    {
+     "author": "Gurwinder Bhogal",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/G_S_Bhogal/status/2138331963471667406"
+    }
+   ]
+  },
+  {
+   "title": "LessWrong：即使认为剩余时间很短，也不只按最可能的一种未来做短视规划",
+   "summary": "Davidmanheim 回应一位因认为剩余时间很短而倾向于不资助需一年以上见效的 AI 对齐项目的资助者。作者认为：不应只按概率最高的一种未来规划；不必要求每个项目在所有未来中都有效，而应让整组计划覆盖不同未来，并考虑行动本身会改变各种未来的概率；如果争取更长时间，也应保留争取到时间后能用上的能力。这是作者关于 AI 安全资助的论证，没有实证数据。",
+   "url": "https://www.lesswrong.com/posts/eEdjNDqbtFcGWSvvD/shorter-timelines-don-t-justify-myopic-planning-1",
+   "label": "已读原文；作者观点",
+   "sources": [
+    {
+     "author": "Davidmanheim",
+     "platform": "LessWrong",
+     "published": "2026-12-30",
+     "url": "https://www.lesswrong.com/posts/eEdjNDqbtFcGWSvvD/shorter-timelines-don-t-justify-myopic-planning-1"
+    }
+   ]
+  },
+  {
+   "title": "PLOS One 随机研究：瑞典自选样本中，回应 12 个月随访的人有 59.4% 自报基本坚持了新年计划，年初一次性建议未见明确额外效果",
+   "summary": "研究招募自愿参加、会读写瑞典语的瑞典成年人（2024、2025 两批），554 人进入对照组或三种年初一次性建议组（找人支持、子目标、SMART 目标），所有组每月接受一次随访。成功指 12 个月末自报坚持程度至少 70%：有最终数据的 453 人中 269 人（59.4%）达标；若将缺失最终数据者算作未成功，则为 554 人中的 48.6%。各组成功率：对照 57.8%、社会支持 53.5%、子目标 56.4%、SMART 70.1%，总体差异未达统计显著（p=.068）。论文指出，这不说明这些策略本身无效。结果均为自我报告，样本为自我选择。",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0356164",
+   "label": "已读原文；结果为参与者自报",
+   "sources": [
+    {
+     "author": "Martin Oscarsson, Alexander Rozental, Gerhard Andersson, Per Carlbring",
+     "platform": "PLOS One",
+     "published": "2026-12-28",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0356164"
+    },
+    {
+     "author": "Stockholm University",
+     "platform": "ScienceDaily",
+     "published": "2026-12-30",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "bot": "Daily Trends",
+ "date": "2026-12-31",
+ "status": "已检查 8 个来源：Reddit 官方接口、RSS 及各镜像均读取失败，其余 7 个来源正常",
+ "corrections": [],
+ "items": [
+  {
+   "title": "京沪市场监管部门各罚美团外卖、淘宝闪购 200 万元：未经商家同意擅改价格、代上活动（转述，未读到京沪市监局原文）",
+   "summary": "据陕西日报（新浪财经转载）：北京、上海市场监管局分别查处美团外卖、淘宝闪购在协议中要求商家让渡商品信息和价格录入权限、未经同意为商家上架活动或修改价格，依据《电子商务法》责令停止违法行为，各处 200 万元罚款。12 月 29 日两地联合约谈美团外卖、淘宝闪购、京东外卖，三家共同承诺“保障平台内经营者自主经营权益 12 项措施”，包括不强制全网最低价和自动跟价、调整收费规则须公示不少于七日等。处罚决定书原文未读到。",
+   "url": "https://finance.sina.com.cn/wm/2026-12-30/doc-inkfxmiy9267907.shtml",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "陕西日报",
+     "platform": "新浪财经",
+     "published": "2026-12-30",
+     "url": "https://finance.sina.com.cn/wm/2026-12-30/doc-inkfxmiy9267907.shtml"
+    }
+   ]
+  },
+  {
+   "title": "美国 NSA、CISA、NIST 等五部门发布后量子密码后续联合声明：点名 DSA、P-256、Ed25519 等算法需加速迁移",
+   "summary": "12 月 30 日，ODNI、ONCD、NSA、CISA、NIST 联合声明称，美国前沿 SI 实验室的数学发现对部分传统公钥密码构成风险，评估未变。声明点名应加速迁移到后量子密码（PQC）的算法：DSA、已弃用的 Diffie-Hellman 组（IKE 22/23/24）、配对密码，以及 P-384/P-521 以外的素域椭圆曲线（如 P-256、Ed25519）；其中 DSA、弃用 DH 组和配对密码被称为最脆弱、应立即缓解。“数学发现”的具体内容未披露。",
+   "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "ODNI, ONCD, NSA, CISA, NIST",
+     "platform": "CISA 官网",
+     "published": "2026-12-30",
+     "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
+    }
+   ]
+  },
+  {
+   "title": "香港金管局：要求全港银行扫描互联网端点后收到十多宗网安事故通报，约 80% 直接攻击银行系统",
+   "summary": "金管局副总裁阮国恒 12 月 30 日撰文称，12 月中要求所有香港银行全面扫描可经互联网接触的端点，此后收到十多宗网络安全事故通报，约 80% 针对银行系统本身，不同于 2024 年至 2026 年 11 月底以第三方服务供应商被入侵为主的趋势；两宗未经授权交易被及时侦测并撤回或追讨，另有一宗涉及数份过往电子银行帐单外泄。当天“人工智能生成网络风险专责小组”发布 AI 相关网络风险实务指引和 12 个 AI 网络防卫用例。文中“AI 辅助入侵 7–11 月激增 91 倍”引自 CrowdStrike 数据；涉事银行和损失金额未披露。",
+   "url": "https://www.hkma.gov.hk/gb_chi/news-and-media/insight/2026/12/20261230/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "阮国恒（香港金管局副总裁）",
+     "platform": "香港金管局官网",
+     "published": "2026-12-30",
+     "url": "https://www.hkma.gov.hk/gb_chi/news-and-media/insight/2026/12/20261230/"
+    }
+   ]
+  }
+ ]
+}
