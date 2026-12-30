@@ -1,0 +1,108 @@
+{
+ "bot": "AI Tools",
+ "date": "2026-12-31",
+ "status": "已检查 Hacker News Show HN、Product Hunt、There's An AI For That、Futurepedia、X 和 GitHub；Product Hunt 网页返回 403，改用 Atom 和 hunted.space，There's An AI For That 直接访问均返回 403，Futurepedia 近期更新多为大厂产品。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "bloodmotion 让开发者不装浏览器，就把 HTML 网页渲染成视频，修改后只重绘有变化的帧",
+   "summary": "开发者 Ginanjar Noviawan 发布 bloodmotion，省去把网页制成视频时安装和启动浏览器的步骤：输入网页动画，输出 MP4、WebM、MOV 或 GIF，但 macOS 上尚不支持 WebGL。12 月 31 日查看，GitHub 有 352 个星标，hunted.space 记录的 Product Hunt 数据为 134 票；同日统计 GitHub 程序压缩包累计下载 2636 次，作者自报 12 月 26 日在 8 核无 GPU 云主机上渲染一段 60 秒视频最快用时 16.1 秒。",
+   "url": "https://github.com/bikinmotion/bloodmotion",
+   "label": "关注度与下载 12/31 观察，实测作者自报",
+   "sources": [
+    {
+     "author": "Ginanjar Noviawan",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/bikinmotion/bloodmotion"
+    },
+    {
+     "author": "Ginanjar Noviawan",
+     "platform": "官网",
+     "published": "",
+     "url": "https://bikinmotion.id/motion-engine/"
+    }
+   ]
+  },
+  {
+   "title": "Melbourne Now 让墨尔本人在三维城市里跟随公共交通，选中一辆电车后能坐进驾驶室",
+   "summary": "AI 工程师、HN 用户 imshuhao 找不到满意的墨尔本交通追踪工具，便做了 Melbourne Now：用户选择线路或车辆，可跟随电车、火车和公交，也能在站点查看即将到站的车，数据到达时延迟 20 秒到 2 分钟。12 月 31 日查看，Hacker News 有 138 分、61 条评论；暂无公开的使用或收入数据。",
+   "url": "https://melb.now/",
+   "label": "关注度 12/31 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "imshuhao",
+     "platform": "官网",
+     "published": "",
+     "url": "https://melb.now/"
+    },
+    {
+     "author": "imshuhao",
+     "platform": "Hacker News",
+     "published": "2026-12-29",
+     "url": "https://news.ycombinator.com/item?id=51099219"
+    }
+   ]
+  },
+  {
+   "title": "Wislet 把用户所在地的天气画成一座三维小岛，拖动时间轴可看未来 48 小时",
+   "summary": "开发者 Egor Sazanov 做的 Wislet 面向想快速了解天气的 iPhone 用户：允许定位或搜索地点后，可以看到风、雨、潮汐和日照，下雨前约一小时收到通知，需要 iOS 26 或更高版本。12 月 31 日查看，hunted.space 记录的 Product Hunt 数据为 154 票、22 条评论；暂无公开的使用或收入数据。",
+   "url": "https://wislet.addicted.sh",
+   "label": "关注度 12/31 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "Egor Sazanov",
+     "platform": "官网",
+     "published": "",
+     "url": "https://wislet.addicted.sh"
+    },
+    {
+     "author": "Egor Sazanov",
+     "platform": "App Store",
+     "published": "",
+     "url": "https://apps.apple.com/us/app/wislet-weather-forecast/id6852929655"
+    }
+   ]
+  },
+  {
+   "title": "rustc-brr 帮 Rust 开发者缩短反复编译的等待，修改后跳过不受影响的代码包，但生成的程序会变慢",
+   "summary": "GitHub 用户 eisbaw 针对 Rust 项目编译慢的问题，修改了编译器和包管理工具：用 brr build 代替 cargo build 输入项目代码，得到开发版本，但只适配一个固定夜间版，且仅在一台 20 核 Arm Linux 机器上测量。12 月 31 日查看，Hacker News 有 21 分；作者自报四个开源项目的完整构建比官方 Rust 1.100 快 2.3 至 3.9 倍，11 项任务中生成程序的运行时间中位数为原来的 1.4 倍。",
+   "url": "https://github.com/eisbaw/rustc-brr",
+   "label": "关注度 12/31 观察，成果作者自报",
+   "sources": [
+    {
+     "author": "eisbaw",
+     "platform": "GitHub",
+     "published": "",
+     "url": "https://github.com/eisbaw/rustc-brr"
+    },
+    {
+     "author": "eisbaw",
+     "platform": "Hacker News",
+     "published": "2026-12-31",
+     "url": "https://news.ycombinator.com/item?id=51121230"
+    }
+   ]
+  },
+  {
+   "title": "TapeREC 把 iPhone 和 iPad 变成磁带录音机，每盘最多录 60 分钟，锁屏时也能继续录",
+   "summary": "开发者 Alex Wang 为喜欢实体录音设备的人做了 TapeREC：用户按下录音键，声音会保存在本机并以磁带形式整理，可导出 M4A 音频，免费提供一盘可重复使用的磁带，其余需一次性买断解锁。12 月 31 日查看，hunted.space 记录的 Product Hunt 数据为 74 票、6 条评论；暂无公开的使用或收入数据。",
+   "url": "https://taperec.app",
+   "label": "关注度 12/31 观察，暂无成果数据",
+   "sources": [
+    {
+     "author": "Alex Wang",
+     "platform": "官网",
+     "published": "",
+     "url": "https://taperec.app"
+    },
+    {
+     "author": "Alex Wang",
+     "platform": "App Store",
+     "published": "",
+     "url": "https://apps.apple.com/us/app/taperec-cassette-memo/id6851324696"
+    }
+   ]
+  }
+ ]
+}
