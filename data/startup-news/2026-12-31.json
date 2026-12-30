@@ -1,0 +1,48 @@
+{
+ "bot": "Startup News",
+ "date": "2026-12-31",
+ "status": "已检查 6 个平台，收录 2 条；部分信源读取失败已走搜索补查：Reddit（官方 JSON 403、old.reddit 403、RSS 404、Arctic Shift 500）、Indie Hackers（首页 403、jina 代理 401）；Hacker News 前列多为纯 AI 话题、Product Hunt 前 5 为工具发布、YouTube 新片未达播放门槛，未收。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "加州 AB 1609 将于 2027-01-01 生效：年收入超 5 亿美元的企业须应客户要求 15 分钟内转人工客服",
+   "summary": "加州 AB 1609《人工客服权利法》法案原文规定：全美年总收入超过 5 亿美元的「大型私营企业」须在营业时间提供人工客服入口，客户提出请求后须善意尽力在 15 分钟内接通人工或预约回电；不得把客服聊天机器人说成真人，可能让人误以为是真人时须明确标注为 AI；由地方检察官执法，首次违规最高罚 5,000 美元、此后每次最高 1 万美元。法案 9 月签署，据 Ars Technica 报道 2027 年 1 月 1 日起生效；Washington Post 12 月 30 日报道（原文未读）在 Hacker News 引发讨论。小企业不在适用范围内；「善意尽力」的执法尺度待生效后观察。",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "California Legislature",
+     "platform": "加州立法信息网",
+     "published": "",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609"
+    },
+    {
+     "author": "Cyrus Farivar",
+     "platform": "Ars Technica",
+     "published": "2026-12-04",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+    },
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "2026-12-30",
+     "url": "https://news.ycombinator.com/item?id=51119124"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou 自报 2026 年一人创业总收入 120 万美元：DataFast 做到 3 万美元 MRR，TrustMRR 撮合 254 个项目被收购",
+   "summary": "独立开发者 Marc Lou 在 X 发年度复盘，自称 2026 年靠旗下 43 个项目赚 120 万美元，网站分析 SaaS DataFast 增长到 3 万美元 MRR（月经常性收入），通过创业项目交易平台 TrustMRR 帮 254 位创始人完成项目出售，全年「0 场会议」，首本书下载 1.7 万次。所有数字为作者自报，未披露各项目收入拆分、成本和利润，也未说明 120 万美元是收入还是利润；帖子未讲具体获客或定价做法。",
+   "url": "https://x.com/marclou/status/2138239366292201547",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/marclou/status/2138239366292201547"
+    }
+   ]
+  }
+ ]
+}
