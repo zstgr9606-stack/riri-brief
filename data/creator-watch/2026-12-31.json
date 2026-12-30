@@ -1,0 +1,186 @@
+{
+ "bot": "Creator Watch",
+ "date": "2026-12-31",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（黄白、李厂长、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、HN、Bluesky、Product Hunt @marclou。读取失败的信源：Reddit（arctic-shift，u/marclouv 与备用 u/marclouvion）帖子和评论接口均返回 HTTP 500，内容为 Technical difficulties，没有读到帖子或评论，不能视为无更新。其余信源读取成功。未收录的零散内容：木子不写代码在 X 只转推了 @duange6099 的学习清单，清单里提到她的《Claude Code 零基础终极教程》，不是她本人的新作品。Zara 在 X 的其余动态包括回复晒作品集时给出自己的网站、在设计参考讨论下补充 Pomelo、回复「Cool!」、说明会把在 Pomelo 找到的参考发给 Muse，以及引用「obsession is the moat」并写「Insane rabbit hole」。Marc Lou 在 X 的其余动态多为对 2026 回顾的短回复、祝贺黑客松获奖者、一条对自己年度回顾的转推，以及转推 TrustMRR 和 jackfriks 的黑客松结果；另回复询问 X 收入时写「$51,000」，与收入拆解图中的 X payouts $51,469 接近。李厂长、黄白在 X 无新帖；李厂长、木子、Zara、Marc Lou 的 YouTube 无新视频；李厂长、木子、黄白的 B站无新作品；李厂长小红书最新仍为 12-24 的 Claude Opus 5.6，木子小红书最新仍为 12-29 的「现在老师备课已经进化到这种程度了？！」。Zara Substack 无新文章。Zara GitHub 的 follow-builders 仍只有机器人定时提交，仓库列表未见新仓库。Marc Lou GitHub 无新提交。HN 无新内容。Bluesky 新帖是 2026 年度回顾，与 X 同文，已并入该条。Product Hunt 主页在安全验证后正常打开，且处于已登录状态，最新发布仍为 2026 年 12 月的 MailCheap，可见论坛动态最新仍是约 16 天前的 MailCheap，无新发布。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Zara Zhang（X）：发布可打印的 2027 手作风格日历",
+   "summary": "12-31 06:26（北京时间）在 X 发帖「Made some cute printable calendars for 2027!」，附多张图片，并在回复里给出链接 https://zara.pomelo.app/2027calendar/ 。该页面标题为「Handmade 2027 Calendar」，预览图是布艺拼贴风格的 2027 字样和一月日历，页面提供「PRINT ALL AS PDF」和「DOWNLOAD ALL AS IMAGES」。这与她 12-30 发布的中式羊年理财日历不是同一页。",
+   "url": "https://x.com/zarazhangrui/status/2138401350375633297",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/zarazhangrui/status/2138401350375633297"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/zarazhangrui/status/2138401420961546547"
+    },
+    {
+     "author": "Zara Zhang",
+     "platform": "个人作品页",
+     "published": "2026-12-31",
+     "url": "https://zara.pomelo.app/2027calendar/"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：认为科技圈之外并不存在「非技术背景的人」这种说法",
+   "summary": "12-31 00:50（北京时间）在 X 发帖写道：The concept of “a non-technical person” doesn’t exist outside the tech circle/silicon valley. It’s just “a person”。",
+   "url": "https://x.com/zarazhangrui/status/2138316885766897962",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/zarazhangrui/status/2138316885766897962"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：发布 2026 年独立创业者年度回顾",
+   "summary": "12-30 19:42（北京时间）在 X 发布「2026 as a solo entrepreneur」。他列出：用 43 个创业项目赚了 120 万美元；股市赚了 10.2 万美元；把 SaaS DataFast 做到 3 万美元月经常性收入；在 TrustMRR 帮助 254 位创始人完成收购；X 粉丝达到 43.5 万；全年 0 次会议；写了第一本书，下载 1.7 万次；去了 10 个国家，并在塞浦路斯安家；运动 337 天共 426 小时；平均每晚睡 8 小时 09 分；最大摄氧量从 57.4 提升到 61.9；在身上卖广告赚了 11.2 万美元；完成 5 场 HYROX；深蹲 125 公斤 5 次，卧推 105 公斤 5 次；和妻子庆祝结婚 10 年。他说去年希望获得内心平静、纪律和更多创业项目，三样都得到了，并希望 2027 年同样如此。Bluesky 同一时间发布了同文，按规则使用 X 链接。",
+   "url": "https://x.com/marclou/status/2138239366292201547",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/marclou/status/2138239366292201547"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：担心 2027 年，称自己赖以走到今天的能力正在被 AI 实时替代",
+   "summary": "12-30 23:33（北京时间）在 X 回复自己的 2026 回顾，写道他担心 2027 年：把他带到今天的东西正在被 AI 实时替代，当任何数字内容都只差一个提示词时，他的技能和纪律价值越来越小。他说自己没有答案。他准备做两件事：一是继续做自己的创业项目交易平台，他认为这是自己拥有、且无法被提示词生成的数字资产；二是像 2021 年那样重新开始，扩大范围，凭好奇心尝试全新的事情。他说这既吓人，也令人兴奋。",
+   "url": "https://x.com/marclou/status/2138297523798155658",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/marclou/status/2138297523798155658"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：公布 15 万美元黑客松的 12 位获奖者及他们的做法",
+   "summary": "12-31 03:36（北京时间）在 X 发帖宣布 15 万美元黑客松结果。他说 12 位获奖者在 30 天里合计获得 394,238 美元利润，且这是奖金之前的数字。他归纳了赚钱最多的项目：前 30 名里有 4 个销售个性化圣诞礼物；冠军 @joshiii999 用 Meta 广告销售圣诞电影，利润 19 万美元，从点击广告到付款的中位时间是 14 分钟。帮助企业获得更多客户的项目中，@indexsy 帮助代理机构找到没有网站的本地商家并推销网站，赚了 2.3 万美元；@neil_kvsocial 帮助代理机构找到 Google 评价比竞争对手差的商家，赚了 4,900 美元。销售数字资产的项目中，@ErnestoSOFTWARE 卖反应视频赚了 4.4 万美元；@adrianabelarde 卖动画图标赚了 6,000 美元，11 天里只靠在 X 发布作品就获得 95 位客户。他说所有参与者 30 天合计产生接近 100 万美元收入，并感谢 @jackfriks 共同主办、@higgsfield_ai 提供 15 万美元。随后他补充了排行榜链接 https://www.ship-or-die.com/100k-hackathon/leaderboard ，并写「PS. Valentine's Day is in 46 days」。",
+   "url": "https://x.com/marclou/status/2138358663077060847",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/marclou/status/2138358663077060847"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/marclou/status/2138359001322827782"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：拆解自己 2026 年的 18 个收入来源，合计约 130.6 万美元",
+   "summary": "12-31 00:34（北京时间）在 X 引用自己的年度回顾，写道「Breakdown of my 18 income sources.（19 if I count the $1.5k I earned on YouTube）」。附图是一张环形图，中心写 $1,305,830、「18 sources in 2026」，底部注明统计截至 12 月 28 日，总额包含未实现收益。图中列出：TrustMRR $455,034，DataFast $287,545，Sponsor My Body $115,572，Investment gains $102,493，Ship or Die $101,988，CodeFast $93,832，ShipFast $63,510，X payouts $51,469，MailCheap $10,663，Indie Page $7,850，SuperShrimp $7,571，ByeDispute $2,016，Zenvoice $1,921，LaunchViral $1,548，Habits Garden $1,342，Stalkr $899，WorkbookPDF $430，BioAge $147。",
+   "url": "https://x.com/marclou/status/2138312691089547435",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/marclou/status/2138312691089547435"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou 周报 Just Ship It：I built an RTS game with ants in 31 minutes",
+   "summary": "周报日期为 2026-12-30，页面更新时间为 12-31 04:47（北京时间）。本期汇总了他近期在 X 发过的内容：零成本健康习惯，包括每天同一时间睡觉、每天运动 1 小时、不吃加工食品、不喝酒、对着镜子微笑，以及通过自省建立健康关系；让 GPT 6.3 Astra 用 31 分钟做出以蚂蚁为主角的即时战略游戏，链接 ants-of-empire.vercel.app；查看 TrustMRR 上 9,700 多家创业公司后认为 SaaS 流失率仍然稳定，同一批 352 家的月流失率从 2025 年 12 月的 10.6% 变为 2026 年 12 月的 10.5%；在 DataFast 上同时被请求过 robots.txt 和 llms.txt 的 702 个网站里，robots.txt 被请求 2,447,021 次，llms.txt 被请求 28,899 次；以及给 DataFast 加上基于 rrweb 的会话回放，可在 Growth 和 grandfathered 套餐使用。其中蚂蚁游戏、流失率和 llms.txt、会话回放此前已分别在 X 上出现过。",
+   "url": "https://marclou.com/p/i-built-an-rts-game-with-ants-in-31-minutes",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "周报 Just Ship It",
+     "published": "2026-12-30",
+     "url": "https://marclou.com/p/i-built-an-rts-game-with-ants-in-31-minutes"
+    }
+   ]
+  },
+  {
+   "title": "黄白（小红书）：发布视频「聊天记录做成年度报告! 说得最多的词是？」",
+   "summary": "12-30 22:14（北京时间）黄白在小红书发布视频笔记「聊天记录做成年度报告! 说得最多的词是？」。封面是像素风画面，标题为「年度报告」，人物从一台小打印机里拉出一张带爱心和柱状图的长条纸。视频未观看，具体做法无法从公开列表确认。公开页面没有给出单条笔记链接，这里使用她的主页。她此前在 12-29 公开过「黄白的 2026 · 六款微信互动年报」仓库，这条是否就是该系列，无法从标题和封面确认。",
+   "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "小红书",
+     "published": "2026-12-30",
+     "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86"
+    }
+   ]
+  },
+  {
+   "title": "黄白（GitHub）：发布 VoxCPM2 个人配音技能 v1.0.0，面向 Antigravity 和 Colab",
+   "summary": "12-30 15:38（北京时间）黄白在公开仓库 huangbai-dubbing 发布 voxcpm2-v1.0.0，标题为「VoxCPM2 个人配音技能 · Antigravity + Colab 通用版 v1.0.0」。发布说明要求下载 voxcpm-dubbing.zip，并写明 GitHub 自动生成的 Source code 是仓库原版。用法是把压缩包和本人录制的 10 到 20 秒无配乐人声放进项目文件夹，录音命名为「参考.wav」，再让 Antigravity 解压到 .agents/skills/ 并读取 SKILL.md，用参考音频在自己的 Colab 上做两版免训练试音；开机前先说明要上传的文件和预计费用，同意后再运行，完成后下载音频并关闭机器。说明还写到可用约 30 分钟干净录音做个人音色微调，也可直接试音、生成整篇旁白和分段重录；仅使用本人或已获授权的录音；安装包不含私人音频、音色权重或账号信息。",
+   "url": "https://github.com/huangbai-AI/huangbai-dubbing/releases/tag/voxcpm2-v1.0.0",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-30",
+     "url": "https://github.com/huangbai-AI/huangbai-dubbing/releases/tag/voxcpm2-v1.0.0"
+    }
+   ]
+  },
+  {
+   "title": "黄白（GitHub）：同步写稿技能，补充禁止典型 AI 口播腔的规则",
+   "summary": "12-31 01:41（北京时间）黄白在公开仓库 huangbai-script 提交「chore(skill): 同步工作台更新「写稿」（黄白）」，作者为 HuangBai，改动 SKILL.md 和 references/style-guide.md，共新增 5 行。新增规则禁止典型 AI 口播腔，点名不要写「还是得走 X 步」「还是得看……」「成片会稳很多／稳很多」「还可以看一看／看一看 XX」「刷的一下」「接得住」「不会串」这类她本人不会说的句式和词；用户已有口述底稿时，优先沿用其自然说法，直接讲清具体动作和看得见的效果。风格说明还要求不要用笼统的 AI 评价收尾，改说「效果会更好」「不容易错位」「剪辑起来更方便」这类具体效果；已有口述草稿时只修语病、去磕绊，不把人话改写回 AI 腔。",
+   "url": "https://github.com/huangbai-AI/huangbai-script/commit/23283feabc072bcb9d63a1d12e0da0fbd42d25c7",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-31",
+     "url": "https://github.com/huangbai-AI/huangbai-script/commit/23283feabc072bcb9d63a1d12e0da0fbd42d25c7"
+    }
+   ]
+  },
+  {
+   "title": "黄白（GitHub）：继续更新公开仓库「向量森林项目工作台」，加入热点榜单、数据看板和分阶段审片",
+   "summary": "12-30 02:47 至 12-31 03:29（北京时间），公开仓库 vector-forest-workbench 继续有提交。较早一次是 12-30 02:47 的「feat(analytics): 吸收同龄复盘与低风控采集精华，新增运营小结、发片带粉标记、火花走势线与四平台只读同步器」。12-30 18:19 起的提交包括：支持审片批注附件、原片下载与全员报销凭证导出；单独下载发票和交易截图时在文件名前加上报销人姓名；仅运营和超级管理员管理报销和考勤记录；黄白账号合并 PR #2，内容为审片附件与原片下载，以及报销和考勤仅运营及超级管理员可管理。12-31 凌晨的提交包括：收紧团队管理与记录可见范围，手机隐藏助手，审片分为两轮自审、全员审和黄白终审；新增独立热点榜单、三平台每周作品与话题观察及授权粉丝数据导入，随后合并并上线热点榜单；把全工作台界面层级、交互与验收规则写入开发助手共用的项目入口；以及合并验收通过的工作台全局界面、团队权限与分阶段审片，和数据看板模块（双通道表格导入与本机只读同步、弹性统计口径、同天数复盘里程碑与项目四平台对比）。其余多为布局、合并和校验修复。提交作者账号包括 huangshaoshuai123、HuangBai 和 CCCIRCCCLE715。",
+   "url": "https://github.com/huangbai-AI/vector-forest-workbench",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-31",
+     "url": "https://github.com/huangbai-AI/vector-forest-workbench"
+    },
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-31",
+     "url": "https://github.com/huangbai-AI/vector-forest-workbench/commit/420ae27b0d73e4e084f92d385249b773e5a7b598"
+    }
+   ]
+  }
+ ]
+}
