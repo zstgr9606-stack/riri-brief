@@ -1,0 +1,132 @@
+{
+ "bot": "Voices",
+ "date": "2026-12-31",
+ "status": "采集窗口 2026-12-30 07:00 至 2026-12-31 07:00（北京时间）。已核查追踪人物 X 公开账号（马斯克窗口内全部 41 条原创发言与回复逐条筛查；Sam Altman、Dario Amodei、Demis Hassabis、Andrej Karpathy、Satya Nadella、扎克伯格、黄仁勋、Brian Chesky、Peter Thiel 窗口内无原创发帖）、主要播客与中文原创专访检索。本期收录 5 条马斯克一手原声。黄仁勋 No Priors 访谈发布于窗口之前；网传梁文锋投资者电话会内容为二手转述、时间早于窗口且无法核实原始出处，不收录；Meta 首席 AI 官的道歉不在追踪名单内。其余追踪人物在窗口内无新增可核实重要一手发言。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "马斯克回应《纽约时报》Claude 蒸馏报道：Grok 训练约 130 万亿 token，少量 Anthropic 代码样本无关紧要；是他本人切断了 Anthropic 的使用",
+   "summary": "核心判断：马斯克称 Grok 训练使用约 130 万亿 token，报道中“极少量”的 Anthropic 代码样本无关紧要；并称不能因为 SpaceX/特斯拉的数据经过 Anthropic、OpenAI 或谷歌的 AI 处理，就认为这些公司拥有了数据。原话：“Regarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant.” / “I was the one who briefly cut Anthropic usage off at SpaceX and Tesla recently over a dispute regarding what I would call ‘tainted data’.”（“关于 Grok，我们用约 130 万亿 token 训练，那点微不足道的 Anthropic 代码样本无关紧要。” / “是我在最近一次关于我所说的‘污染数据’的争议中，短暂切断了 SpaceX 和特斯拉对 Anthropic 的使用。”）他还说，按这种逻辑，最终所有数据都会被多个 AI 程序“污染”，谁都无法使用，是“显而易见的荒谬”；争议已按常识迅速解决，几天内恢复访问，特斯拉上周与 Anthropic 签了长期使用协议，关系“非常积极”。上下文与条件：12 月 30 日《纽约时报》报道称，SpaceX 工程师一年多来使用 Anthropic 模型改进 Grok（即蒸馏，违反 Anthropic 服务条款），Anthropic 投诉后 SpaceX 与特斯拉员工的 Claude 访问一度被关闭；马斯克于北京时间 12 月 31 日 02:14 回复一条讨论该报道的帖子作出回应。事实与预测区分：130 万亿 token、由他本人切断访问、特斯拉签署长期协议均为马斯克单方陈述；报道中的蒸馏细节来自《纽约时报》援引的现任及前员工，Anthropic 拒绝置评，双方说法未经独立核实。",
+   "url": "https://x.com/elonmusk/status/2138338069463912780",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/elonmusk/status/2138338069463912780"
+    },
+    {
+     "author": "@SERobinsonJr（被回复原帖）",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/i/status/2138331090654032101"
+    },
+    {
+     "author": "Electrek（转述《纽约时报》报道）",
+     "platform": "新闻",
+     "published": "2026-12-30",
+     "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
+    },
+    {
+     "author": "Reuters",
+     "platform": "新闻",
+     "published": "2026-12-30",
+     "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+    }
+   ]
+  },
+  {
+   "title": "马斯克在与杨立昆的争论中谈“研究员 vs 工程师”：反对把公司分成“领主与农民”，应该去做当下的限制因素",
+   "summary": "核心判断：马斯克称 SpaceX 和特斯拉做了大量研究，他反对的不是研究或博士，而是把公司划分为“研究员”和“工程师”的等级结构；人应该去解决当下的限制因素，有时是发散式探索新想法，更多时候是收敛式“让它真正跑起来”。原话：“What I do object to is any system that establishes a lords and peasants class structure, such as dividing companies into researchers and engineers.”（“我真正反对的，是任何建立‘领主与农民’阶层结构的制度，比如把公司分成研究员和工程师。”）他还称，把全球所有航天学术实验室的研究加起来，对未来的意义也不如 SpaceX 的研究；当晚他又回复称，所谓“lab”其实是营利公司，许多人自称研究员/科学家只是为了与“普通工程师”区分，有时其“研究”不过是复制竞争对手的算法，“极其自命不凡”（原话：“They are not labs, they are literally for-profit corporations.” / “它们不是实验室，它们就是营利公司。”）。上下文与条件：起因是杨立昆（Yann LeCun）就“招聘是否看论文发表”与马斯克在 X 上争论；第一条发于北京时间 12 月 30 日 16:01，回复一位自称曾在马斯克公司工作的博士；第二条于 21:58 回复 @beffjezos 关于“各实验室都用 Member of Technical Staff 头衔”的帖子。事实与预测区分：“学术实验室研究不如 SpaceX 重要”为马斯克的主观判断；第二条中“复制竞争对手算法”未点名具体公司。",
+   "url": "https://x.com/elonmusk/status/2138183686206173687",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/elonmusk/status/2138183686206173687"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（“不是实验室”回复）",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/elonmusk/status/2138273497876992208"
+    },
+    {
+     "author": "@beffjezos（被回复原帖）",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/i/status/2138192034477285879"
+    }
+   ]
+  },
+  {
+   "title": "马斯克披露算力规模：已有超过 120 万张 Blackwell 投入运行，其中 100 万张为 GB300",
+   "summary": "核心判断：针对“Colossus 2 算力全球第一”的说法，马斯克补充称其目前已运行的 Blackwell GPU 超过 120 万张，其中 100 万张为 GB300。原话：“No, we now have over 1.2M Blackwells, of which 1M are GB300s, operational.”（“不，我们现在已有超过 120 万张 Blackwell 在运行，其中 100 万张是 GB300。”）上下文与条件：@cb_doge 发帖称，Epoch AI 12 月 30 日更新估计 Colossus 2 单一设施算力约相当于 147.5 万张 H100，比 OpenAI Stargate 高近 45%；马斯克于北京时间 12 月 31 日 00:03 以“No”开头回复，意在说明实际部署规模更大。12 月 26 日他曾披露 3.6T 模型训练使用约 22 万张 GB300。事实与预测区分：GPU 数量为马斯克自报，未说明分布在哪些数据中心，也未经第三方核实；Epoch AI 数据为外部估算。",
+   "url": "https://x.com/elonmusk/status/2138304895585329153",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/elonmusk/status/2138304895585329153"
+    },
+    {
+     "author": "@cb_doge（被回复原帖）",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/i/status/2138283907904876721"
+    }
+   ]
+  },
+  {
+   "title": "马斯克预告 Starmind 太空算力卫星功率上调：每颗太阳能功率可能提至约 300kW 甚至 400kW，“原因几周后就会明朗”",
+   "summary": "核心判断：马斯克称 SpaceX 可能把每颗 Starmind 卫星的太阳能功率提高到约 300kW，甚至 400kW。原话：“We will probably move that up to ~300kW of solar per satellite, maybe 400kW, for reasons that will become obvious in a few weeks.”（“我们可能会把每颗卫星的太阳能功率提到约 300kW，也许 400kW，原因几周后就会显而易见。”）上下文与条件：@XFreeze 发帖称第一代 Starmind 卫星设计为平均 175kW 计算功率、峰值 250kW，并据此推算百万颗卫星的总功率；马斯克于北京时间 12 月 30 日 22:14 回复。前一期（12 月 30 日）他刚确认正与英伟达联合开发 Starmind 版 Vera Rubin。事实与预测区分：“可能”上调属计划与预测，未给出时间表，上调原因未披露；175kW 等参数来自被回复帖，非马斯克本人陈述。",
+   "url": "https://x.com/elonmusk/status/2138277535976931511",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/elonmusk/status/2138277535976931511"
+    },
+    {
+     "author": "@XFreeze（被回复原帖）",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/i/status/2138274187517313440"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-30 马斯克确认正与英伟达联合开发 Starmind 版 Vera Rubin",
+     "url": "https://x.com/elonmusk/status/2137784052581339511"
+    }
+   ]
+  },
+  {
+   "title": "马斯克预测 SpaceX 长期将承载全球多数互联网流量：超级智能带来的通信需求极其巨大",
+   "summary": "核心判断：马斯克认为，即便其他网络继续大幅增长，SpaceX 长期也将承载全球大部分互联网流量，驱动力是超级智能带来的通信需求。原话：“SpaceX is trending to carry a majority of the Internet traffic long-term…” / “The demand for communication driven by super intelligence is enormous.”（“SpaceX 正朝着长期承载大部分互联网流量的方向发展……” / “超级智能驱动的通信需求是巨大的。”）上下文与条件：被回复帖称一次星舰发射的 Starlink V3 卫星带宽将达其他所有星座现有总和的 1.5 倍；马斯克于北京时间 12 月 31 日 00:55 回复。事实与预测区分：整句为长期预测，未给出时间点或流量数据；被回复帖中的带宽倍数为该账号的说法，非马斯克本人确认。",
+   "url": "https://x.com/elonmusk/status/2138318062994497991",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/elonmusk/status/2138318062994497991"
+    },
+    {
+     "author": "@Big_Picture_89（被回复原帖）",
+     "platform": "X",
+     "published": "2026-12-30",
+     "url": "https://x.com/i/status/2137971818170335730"
+    }
+   ]
+  }
+ ]
+}
