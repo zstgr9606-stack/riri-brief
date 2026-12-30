@@ -1,0 +1,48 @@
+{
+ "bot": "Life Hacks",
+ "date": "2026-12-31",
+ "status": "已检查 Reddit 8 个版块、HN、X；Reddit 官方 JSON/RSS/arctic-shift 读取失败，改用网页抓取；YouTube 本期未检查",
+ "corrections": [],
+ "items": [
+  {
+   "title": "盘子上一道道灰黑「划痕」多半不是划伤，而是金属餐具蹭上去的金属痕，能擦掉",
+   "summary": "r/CleaningTips 热评指出，浅色瓷盘上的灰线多半是金属餐具留下的金属痕，用含草酸的去污粉轻擦即可去除。Bar Keepers Friend 官网（厂商自述）也写明这类痕迹不伤盘子、不是永久的。无釉或描金瓷器先在不显眼处试。",
+   "url": "https://www.reddit.com/r/CleaningTips/comments/1yx4wd6/what_causes_these_lines_in_my_crockery_and_how/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/CleaningTips",
+     "published": "2026-12-30",
+     "url": "https://www.reddit.com/r/CleaningTips/comments/1yx4wd6/what_causes_these_lines_in_my_crockery_and_how/"
+    },
+    {
+     "author": "Bar Keepers Friend",
+     "platform": "官网",
+     "published": "",
+     "url": "https://barkeepersfriend.com/remove-marks-from-dishes-and-servingware/"
+    }
+   ]
+  },
+  {
+   "title": "没开封的真空包装帕玛森奶酪在室温放了 19 天还能吃吗？热评说能，官方只说「短时间」可常温",
+   "summary": "r/Cooking 楼主把 22 个月以上熟成的真空包装帕玛森误放室温 19 天，热评认为正宗帕玛森通常不必为食品安全冷藏，冷藏主要保风味。帕玛森奶酪协会官网只写明短时间常温不会损坏、买回后建议 4–8°C 冷藏，没说常温多久仍安全。",
+   "url": "https://www.reddit.com/r/Cooking/comments/1ywyfka/does_unopened_vacuumpacked_parmigiano_reggiano/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/Cooking",
+     "published": "2026-12-30",
+     "url": "https://www.reddit.com/r/Cooking/comments/1ywyfka/does_unopened_vacuumpacked_parmigiano_reggiano/"
+    },
+    {
+     "author": "Consorzio del Formaggio Parmigiano Reggiano",
+     "platform": "官网",
+     "published": "",
+     "url": "https://parmigianoreggiano.com/product-guide-cutting-and-storage"
+    }
+   ]
+  }
+ ]
+}
