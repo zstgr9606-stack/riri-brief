@@ -1,0 +1,42 @@
+{
+ "bot": "Life Hacks",
+ "date": "2027-01-01",
+ "status": "已检查 Reddit 8 个版块、HN、X；Reddit 官方 JSON/RSS/arctic-shift 读取失败，改用网页抓取；YouTube 搜索页未返回视频列表",
+ "corrections": [],
+ "items": [
+  {
+   "title": "钛砧板看着耐用好洗，评测里却最伤刀：同样切法下，钛板让刀锋钝化 444，胡桃木立纹只钝 15",
+   "summary": "Prudent Reviews 作者自测：各做 300 次摇摆切和 300 次直切后，钛板钝化 444，不锈钢 184，竹 55，聚丙烯塑料 65，胡桃木立纹 15，橡胶 10。HN 有人反驳钛板更好清洗，刀钝了可以再磨。数字仅作者自报，文章页标注更新于 2026-09-29，讨论发生在 2026-12-31。",
+   "url": "https://news.ycombinator.com/item?id=51133761",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Hacker News",
+     "published": "2026-12-31",
+     "url": "https://news.ycombinator.com/item?id=51133761"
+    },
+    {
+     "author": "Andrew Palermo",
+     "platform": "Prudent Reviews",
+     "published": "2026-09-29",
+     "url": "https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/"
+    }
+   ]
+  },
+  {
+   "title": "浴帘底部总先发霉？有人剪掉底下约 2 厘米的双层折边，说积水更容易流走",
+   "summary": "r/CleaningTips 一位评论者说自家浴帘总是底部先霉，剪掉底部双层缝合约 2 厘米后，水更容易排出，之后没再发霉。这是单一网友经验。另有热评主张洗完把帘拉平晾干，楼主说自己拉平了仍发霉；也有人反问是否该展开晾。",
+   "url": "https://www.reddit.com/r/CleaningTips/comments/1yy1g1c/how_do_you_clean_a_mouldy_shower_curtain_but_most/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "",
+     "platform": "Reddit r/CleaningTips",
+     "published": "2026-12-31",
+     "url": "https://www.reddit.com/r/CleaningTips/comments/1yy1g1c/how_do_you_clean_a_mouldy_shower_curtain_but_most/"
+    }
+   ]
+  }
+ ]
+}
