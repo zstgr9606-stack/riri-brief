@@ -1,0 +1,144 @@
+{
+ "bot": "Creator Watch",
+ "date": "2027-01-01",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（黄白、李厂长、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、HN、Bluesky、Product Hunt @marclou。读取失败的信源：Reddit（arctic-shift，u/marclouv 与备用 u/marclouvion）帖子和评论接口均返回 HTTP 500，内容为 Technical difficulties，没有读到帖子或评论，不能视为无更新。其余信源读取成功。未单独成条的内容：木子不写代码在 X 只有三条回复，分别是新年问候、鼓掌和表情，不是新作品。李厂长、黄白在 X 无新帖。李厂长、木子、Zara 的 YouTube 无新视频。李厂长、木子的 B站无新作品。李厂长小红书最新仍为 12-24 的 Claude Opus 5.6，木子小红书最新仍为 12-29 的「现在老师备课已经进化到这种程度了？！」。Zara Substack 无新文章。Zara GitHub 的 follow-builders 在窗口内只有 github-actions 机器人提交，仓库列表未见新仓库。Marc Lou 周报最新仍是 12-30 的蚂蚁即时战略游戏一文。HN 无新内容。Bluesky 上 12 月收入的同文已并入 X 条目。Product Hunt 主页在安全验证后打开，且处于已登录状态，最新发布仍为 2026 年 12 月的 MailCheap，可见论坛动态最新仍是约 17 天前的 MailCheap，无新发布。Marc Lou 再次发出与 12-30 几乎相同的「担心 2027」文字，并引用年度回顾，未再单列。他另发了和妻子拍摄圣诞短片的经历、深蹲新纪录，以及多条短回复和转推，这些不是新的作品、教程或项目。Zara 的其余动态包括回复中推荐 Pomelo 可自动录演示视频、回复索要作品集时给出自己的网站、称赞一份书与设计清单，以及回复用户反馈称正在修复。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "黄白（B站）：发布「我用AI做了一个 3A游戏 质感的大闹天宫」，并开源《天阙Ⅱ》可玩版",
+   "summary": "12-31 18:12（北京时间）黄白在 B站发布视频「我用AI做了一个 3A游戏 质感的大闹天宫」。简介说，她用 AI 做了一个 3A 游戏质感的《大闹天宫》，覆盖人物建模、天宫场景、金箍棒变大、吹毛分身，以及和十万天兵、二郎神、四大天王的战斗。制作分三步：用 LAP 生成人物和场景设定图；生成角色和建筑模型，搭配 Agent 完成骨骼绑定，再接入虚幻引擎；她在房间里挥舞棍子，让 AI 识别动作，设计悟空的轻击、重击和大招。她写明整个游戏项目已经开源。小红书同日 18:00 发布同题视频「我用AI做了一个3A游戏质感的大闹天宫」。GitHub 仓库 huangbai-AI/tianque-ii 于 12-31 18:15 创建，说明为《天阙Ⅱ》（大闹天宫）UE 5.9 实机游戏，含十万天兵五阵、南天门对战杨戬、雷殿四王压境。同日 18:51 发布 v1.0.0 macOS 独立可玩版：无需安装 Unreal Engine，面向 macOS 14+ 的 Apple Silicon，建议 16GB 以上内存，下载约 6.30 GB、共 4 个分卷。README 写明仓库将同步补充最终版 UE 5.9 C++ 源码、配置与工程资产。视频未观看。",
+   "url": "https://www.bilibili.com/video/BV1j92szKEyf",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "B站",
+     "published": "2026-12-31",
+     "url": "https://www.bilibili.com/video/BV1j92szKEyf"
+    },
+    {
+     "author": "黄白",
+     "platform": "小红书",
+     "published": "2026-12-31",
+     "url": "https://www.xiaohongshu.com/user/profile/5b85033f6e68470001debc86"
+    },
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2026-12-31",
+     "url": "https://github.com/huangbai-AI/tianque-ii/releases/tag/v1.0.0"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：公布 2026 年 12 月收入 78,422 美元，TrustMRR 超过其余 13 个来源之和",
+   "summary": "12-31 22:31（北京时间）Marc Lou 在 X 发布「I made $78,422 in December 2026」。他列出 14 个来源：TrustMRR 43,125 美元，DataFast 23,288 美元，MailCheap 5,305 美元，X 3,573 美元，Ship or Die 1,123 美元，ShipFast 598 美元，CodeFast 468 美元，Indie Page 425 美元，ByeDispute 152 美元，Stalkr 116 美元，YouTube 87 美元，SuperShrimp 63 美元，HabitsGarden 50 美元，BioAge 49 美元。他说 TrustMRR 的收入超过其余 13 个来源之和；MailCheap 几乎是 ShipFast 与 CodeFast 合计的 5 倍，并写「I used to be the ShipFast guy」。他还写到 4 天内在巴黎完成 3 场 HYROX，首次跑进 1 小时，成绩 59:16；三天后的 Pro 场成绩是 1:00:01，差 1 秒。文末祝 2027 新年快乐。Bluesky 同一时间发布了同文，按规则使用 X 链接。",
+   "url": "https://x.com/marclou/status/2138644244227322270",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/marclou/status/2138644244227322270"
+    },
+    {
+     "author": "Marc Lou",
+     "platform": "Bluesky",
+     "published": "2026-12-31",
+     "url": "https://bsky.app/profile/marclou.bsky.social"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（YouTube）：上传视频「I made $1,305,830 in 2026 (solo)」",
+   "summary": "12-31 20:30（北京时间）Marc Lou 的 YouTube 频道发布视频「I made $1,305,830 in 2026 (solo)」。公开简介只有频道固定介绍和项目链接，没有展开视频内容。标题中的 1,305,830 美元，与他 12-31 00:34 在 X 拆解的 2026 年 18 个收入来源合计一致，该拆解注明统计截至 12 月 28 日，总额包含未实现收益。视频未观看、未转录，不能确认片中是否还有 X 拆解之外的内容。",
+   "url": "https://www.youtube.com/watch?v=hRAxPjo0TR0",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "YouTube",
+     "published": "2026-12-31",
+     "url": "https://www.youtube.com/watch?v=hRAxPjo0TR0"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-31 X 拆解 2026 年 18 个收入来源，合计约 130.6 万美元",
+     "url": "https://x.com/marclou/status/2138312691089547435"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（GitHub）：发布 MailCheap plugin，可在 Grok Bot 或 Cursor 里运营通讯",
+   "summary": "12-31 18:41（北京时间）Marc Lou 新建公开仓库 marclou/mailcheap-plugin，唯一提交为「MailCheap plugin for Grok Bot and Cursor」。README 写明，这个插件用于在 Grok Bot 或 Cursor 里运营 MailCheap 通讯：撰写、测试、定时和发送邮件，管理订阅者、分组和自动化，并查看报告。插件连接 MailCheap 的 MCP 服务器 https://mailcheap.ai/mcp，首次使用时登录 MailCheap 并授权，不需要复制 API key。示例指令包括列出通讯、起草一期并发送测试、查看上一期效果。插件免费，但需要有套餐的 MailCheap 账号。README 还写明，已连接的应用对账号有完整访问权限，可随时在 MailCheap 后台断开。插件采用 MIT 许可，MailCheap 本身是另一个项目。",
+   "url": "https://github.com/marclou/mailcheap-plugin",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "GitHub",
+     "published": "2026-12-31",
+     "url": "https://github.com/marclou/mailcheap-plugin"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（GitHub）：更新 mailcheap，让签名请求通过注册和通讯网站上的浏览器检查",
+   "summary": "12-31 17:46（北京时间）Marc Lou 向公开仓库 marclou/mailcheap 提交「Sync from mailcheap-cloud a1809c3: Grok Bot signs people up: its signed requests pass the browser check at sign-in and on newsletters' websites」。提交改动 9 个文件，包括 SECURITY.md、登录与归档相关代码、lib/bot-check.js、lib/signed-agents.js、lib/signups.js，以及 tests/signed-agents.test.mjs，合计新增 439 行、删除 21 行。从提交说明看，这次同步让签名代理的请求能够通过注册环节和通讯网站上的浏览器检查。",
+   "url": "https://github.com/marclou/mailcheap/commit/a0a96403039fe7e1eec24f9beebebf000978a0b2",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "GitHub",
+     "published": "2026-12-31",
+     "url": "https://github.com/marclou/mailcheap/commit/a0a96403039fe7e1eec24f9beebebf000978a0b2"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：称与 Pomelo 一起在 48 小时内为 20 多人重做了网站，作为圣诞礼物",
+   "summary": "12-31 09:59（北京时间）Zara Zhang 在 X 引用 @pomeloapp 的帖子，写道「We redesigned 20+ people's website as a Christmas gift! All were done in just 48 hours」。被引用的帖子写的是「I completely redesigned 23 websites for Christmas!」，并邀请查看前后对比。她用的是 20+，对方写的是 23。",
+   "url": "https://x.com/zarazhangrui/status/2138455042109985173",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/zarazhangrui/status/2138455042109985173"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：认为品味是可以通过练习培养的技能",
+   "summary": "1-1 02:07（北京时间）Zara Zhang 在 X 发帖：「Taste is a skill that can be cultivated through practice」。帖子没有附图或补充说明。",
+   "url": "https://x.com/zarazhangrui/status/2138698515694109179",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/zarazhangrui/status/2138698515694109179"
+    }
+   ]
+  },
+  {
+   "title": "Zara Zhang（X）：展示 Muse 把菜单照片做成图文菜单",
+   "summary": "1-1 05:39（北京时间）Zara Zhang 在 X 发帖「One of the best use cases for Muse」。附图是一段对话截图：上方是一张文字菜单照片，用户发送「Turn into visual menu」，回复「Here you go.」，下方生成一张题为「TAPAS CALIENTES / HOT TAPAS」的图文菜单，配有菜品插图、名称、简介和价格。",
+   "url": "https://x.com/zarazhangrui/status/2138751899969245523",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Zara Zhang",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/zarazhangrui/status/2138751899969245523"
+    }
+   ]
+  }
+ ]
+}

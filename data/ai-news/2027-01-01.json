@@ -1,0 +1,82 @@
+{
+ "bot": "AI News",
+ "date": "2027-01-01",
+ "status": "已检查 6 个平台，5 个读到可用热度数据；Reddit 未读到热度数据（官方 JSON 超时或 403、RSS 超时或连接错误、arctic-shift 500，网页仅见部分帖子）。收录 4 条（含 1 条独立产品实测）。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Unsloth 测试版更新称本地创作可合并视频，并保留图片、视频和音频页面的工作内容",
+   "summary": "Unsloth（本地运行和训练模型的工具）12 月 31 日发布测试版 v0.1.945-beta，称卸载模型或切换视频模型时不再丢失创作页的上传内容和设置，并新增视频片段合并功能。官方还称，搭配至少 48 GB 内存的 12 GB NVIDIA 显卡，Qwen4 上下文（模型一次可读取的内容量）可从 32K 提高到最多 131K。来源/原话：已核实｜结论/数字：仅官方自报。GitHub Python 日榜第 14，当日新增 334 星（北京时间 2027-01-01 07:15）。",
+   "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Unsloth",
+     "platform": "GitHub",
+     "published": "2026-12-31",
+     "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta"
+    }
+   ]
+  },
+  {
+   "title": "SpaceX Super Intelligence 开放 Grok 5 Beta 申请：面向编程、工程和知识工作",
+   "summary": "SpaceX Super Intelligence 于 12 月 31 日宣布推出 Grok 5 Beta（测试版），面向编程、工程和知识工作，需申请加入。官方称测试期间 API（应用程序编程接口）价格打五折，并提供更高的使用限额；官方展示的性能表现尚未独立验证。来源/原话：已核实｜结论/数字：仅官方自报。HN 累计 492 分 / 348 评（北京时间 2027-01-01 07:20）。",
+   "url": "https://spacexsi.com/news/grok-5",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "SpaceX Super Intelligence",
+     "platform": "官方博客",
+     "published": "2026-12-31",
+     "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+     "author": "jdoliner",
+     "platform": "Hacker News",
+     "published": "2027-01-01",
+     "url": "https://news.ycombinator.com/item?id=51138528"
+    }
+   ]
+  },
+  {
+   "title": "David Bellamy 称 Claude 桌面版曾把明文对话标题发送给第三方反欺诈公司 Sift",
+   "summary": "David Bellamy 12 月 31 日公开 macOS 版 Claude Desktop 的缓存文件，称其中一条 2026 年 9 月 11 日的记录显示，第三方反欺诈公司 Sift Science 收到了明文对话标题、账号标识和约 75 项硬件或浏览器特征；他称该条记录不含消息正文。样本来自作者本人的旧缓存，不能据此判断当前版本是否仍会发送，也无法确定影响范围。来源/原话：已核实｜结论/数字：未核实。HN 较早一帖累计 1,334 分 / 2 评，另一帖累计 551 分 / 520 评（北京时间 2027-01-01 07:20）。",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "David Bellamy",
+     "platform": "GitHub",
+     "published": "2026-12-31",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+     "author": "saaaaaam",
+     "platform": "Hacker News",
+     "published": "2027-01-01",
+     "url": "https://news.ycombinator.com/item?id=51134890"
+    }
+   ]
+  },
+  {
+   "title": "Splash——给想在普通 Mac 上离线运行 AI 辅助编程的人提供本地模型",
+   "summary": "技术咨询公司 Nightwatch Cybersecurity 12 月 31 日发文称，用 Splash 搭配 Pi（编程智能体工具）运行 Q2 量化（压缩模型精度以减少占用）的 Qwen3.6-35B-A3B，用于编写函数和简单重构；24 GB 内存的 M4 Mac 平均每秒生成 70–80 token（模型处理文本的单位），16 GB M4 MacBook Air 约 25。作者称 Air 运行时略显迟缓，24 GB 机器每天平均写入硬盘 10–20 GB，本地模型仍不能替代前沿模型订阅；文章未给出编程任务成功率。来源/原话：已核实｜结论/数字：仅作者自报（第三方第一手实测）。HN 累计 235 分 / 143 评（北京时间 2027-01-01 07:20）。",
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "label": "AI 产品实测 · 独立实测",
+   "sources": [
+    {
+     "author": "Nightwatch Cybersecurity",
+     "platform": "Nightwatch Cybersecurity 博客",
+     "published": "2026-12-31",
+     "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+    },
+    {
+     "author": "nwcs",
+     "platform": "Hacker News",
+     "published": "2026-12-31",
+     "url": "https://news.ycombinator.com/item?id=51132881"
+    }
+   ]
+  }
+ ]
+}
