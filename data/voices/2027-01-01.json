@@ -1,0 +1,118 @@
+{
+ "bot": "Voices",
+ "date": "2027-01-01",
+ "status": "采集窗口 2026-12-31 07:00 至 2027-01-01 07:00（北京时间）。已核查追踪人物 X 公开账号（马斯克窗口内 43 条非转推发言与回复逐条筛查）、Sam Altman 与 Andrej Karpathy 博客、Dwarkesh / Lex Fridman / No Priors / All-In / a16z / YC / Lenny's / Moonshots / BG2 / Joe Rogan 公开更新，以及中文原创专访检索。本期收录 5 条一手原声：Dario Amodei 1 条、马斯克 3 条、Satya Nadella 1 条。Sam Altman 博客在窗口内无新文章。Dwarkesh 窗口内更新为 Terence Tao 对谈，非追踪人物。All-In 年终奖项节目发布于窗口开始前。Joe Rogan 12 月 31 日节目嘉宾不在追踪名单。Moonshots 窗口内为短视频，未见追踪人物新访谈。BG2 窗口内帖文未出现追踪人物新访谈。上期未能核实的梁文锋投资者交流会材料，复核仍指向 2026 年 5 月的旧交流会文字稿，且非本人当期公开发言，不收录。Sam Altman、Demis Hassabis、Andrej Karpathy、扎克伯格、黄仁勋，以及 Peter Thiel、Brian Chesky、张一鸣、梁文锋，在窗口内无新增可核实重要一手发言。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Dario Amodei 称 Anthropic 新年把安全列为最高优先级：若模型和知识产权可被直接窃取，领先就没有意义，即便放慢研发也要加大安全投入",
+   "summary": "核心判断：Dario Amodei 表示 Anthropic 将安全作为新年最高优先级，过去几个月已把部分最强的能力研发人员调往安全岗位，并计划在 1 月进一步提高这一优先级。他仍认为民主国家必须在 AI 发展上领先专制国家，但同意批评者的看法：如果知识产权和模型可以被直接偷走，这种领先就没有意义。他认为正确回应是大幅增加安全投入，即便这会放慢模型研发；整个行业需要同步行动，形成安全上的「向上竞赛」。他还表示，Anthropic 总体上支持把可用的 AI 研发算力与明确的安全里程碑或标准挂钩的立法，以此激励全行业加强安全。原话：“I continue to believe that democracies must stay ahead of autocracies in AI development, but I agree with critics who say that having a lead is pointless if IP and models can simply be stolen. I believe the right response is to greatly ramp up our investment in security, even if it slows down model development.” / “The entire industry needs to do this in tandem: we must have a Race to the Top on security.”（“我仍然认为，民主国家必须在 AI 发展上领先于专制国家，但我同意批评者的看法：如果知识产权和模型可以被轻易窃取，拥有领先优势就毫无意义。我认为正确的回应是大幅增加我们在安全上的投入，即便这会放慢模型研发。” / “整个行业需要同步这样做：我们必须开展一场安全上的向上竞赛。”）上下文与条件：北京时间 2026 年 12 月 31 日 07:32，Dario Amodei 在 X 引用 @KelseyTuoc 的帖子并作出上述说明。被引用帖称，在当前 AI 公司的安全水平下，开发更强大的 AI 几乎没有地缘政治优势。他还写道，Anthropic 躲过了本周的攻击，但谁能抵御攻击、谁会失守可能包含很多运气成分，并表示公司的安全在近期还需要变得强得多。他提到此前文章《We Must Pace the Frontier》第二部分。事实与预测区分：人员调配、躲过本周攻击、支持相关立法，均为其本人陈述，未见独立核验；「即便放慢研发也要加大安全投入」和「向上竞赛」是其政策与经营判断。",
+   "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Dario Amodei (@DarioAmodei)",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/DarioAmodei/status/2138418069097906601"
+    },
+    {
+     "author": "@KelseyTuoc（被引用原帖）",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/KelseyTuoc/status/2138362044403650810"
+    }
+   ]
+  },
+  {
+   "title": "马斯克将新 Grok 模型称为 Grok 5：称其在部分特斯拉与 SpaceX 真实工程基准上超过所有已公开发布的前沿模型，并向少量用户开放测试版",
+   "summary": "核心判断：马斯克称新的 Grok 模型在部分真实世界的特斯拉与 SpaceX 工程基准上，已经超过所有公开发布的前沿模型，并且还在继续变好，因此「称为 Grok 5 是合理的」。他同时表示，已向少量用户开放 Grok 5 测试版，以便收集仍需处理的粗糙之处的反馈。原话：“The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. Makes sense to call it Grok 5. We have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.”（“新的 Grok 模型目前在部分真实世界的特斯拉/SpaceX 工程基准上，已经超过所有公开发布的前沿模型，并且还在持续变好。把它称为 Grok 5 是合理的。我们已经向少量用户开放 Grok 5 测试版，以收集关于仍需解决的粗糙之处的反馈。”）上下文与条件：北京时间 2026 年 12 月 31 日 09:01，马斯克在 X 主动发帖。限定条件是「部分」真实工程基准，以及比较对象是「已公开发布」的前沿模型，并非宣称在所有公开基准上全面领先。对照 12 月 30 日期收录的说法，当时他称 Grok 4.8 仅在 SpaceX、特斯拉与可信合作方内部做 beta 测试；本次他把新模型称为 Grok 5，并称测试版已向少量用户开放。他没有在这条帖子里说明 Grok 5 与此前 Grok 4.8 是否为同一模型的更名。事实与预测区分：基准领先是马斯克的自我陈述，帖中未附具体分数；「还在继续变好」是进展描述。",
+   "url": "https://x.com/elonmusk/status/2138440381725319215",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2026-12-31",
+     "url": "https://x.com/elonmusk/status/2138440381725319215"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-30 马斯克更新 Grok 4.8 进度：目前仅在 SpaceX、特斯拉与可信合作方内部 beta 测试",
+     "url": "https://x.com/elonmusk/status/2137710054447194571"
+    }
+   ]
+  },
+  {
+   "title": "马斯克称 Grok 5 基于 1.8T 循环基座、仍有提升空间：3.6T 循环模型训练完成 35%，预训练全程只需 18 天，并称已有清晰的登顶路径",
+   "summary": "核心判断：马斯克称当前 Grok 5 的表现都建立在 1.8T 循环基座模型之上，继续做补充训练和强化学习后还会显著提升；更大的 3.6T 循环模型「在各方面都超过」1.8T，训练已完成 35%，该模型的全部训练（即预训练）时间只需 18 天。他此前发帖称，Grok 5 几乎每天都会快速改进，并且「现在有一条清晰的路径通向第一」。原话：“Grok 5 will continue to improve rapidly almost every day. There is now a clear path to #1.” / “This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL. Our 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model will be only 18 days!”（“Grok 5 几乎每天都会继续快速改进。现在已经有一条清晰的路径通向第一。” / “这一切都基于 1.8T 循环基座模型，随着持续的补充训练和强化学习，它还会显著提升。我们的 3.6T 循环模型在各方面都超过 1.8T，目前训练已完成 35%。这个模型的全部训练（也就是预训练）时间将只有 18 天！”）上下文与条件：北京时间 2027 年 1 月 1 日 04:56，马斯克引用 SpaceXSI 的帖子。该帖称 Grok 5 在真实的 SpaceX 与特斯拉工程基准上超过其他前沿模型，Artificial Analysis 得分为 60，并使 SpaceX 进入超级智能公司前三。05:23，他在同一串回复中补充上述训练进度。对照 12 月 25 日、26 日他所说 3.6T 循环模型「约 20 天完成」，本次把预训练时间说成只有 18 天，并给出 35% 的完成进度。事实与预测区分：35% 完成度为他披露的训练状态；「18 天」和「几乎每天快速改进」「清晰的登顶路径」属于预期或判断；「在各方面都超过」是其评价，帖中未附对照数据。",
+   "url": "https://x.com/elonmusk/status/2138747821062861268",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)（同串补充）",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/elonmusk/status/2138747821062861268"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/elonmusk/status/2138741044728733747"
+    },
+    {
+     "author": "SpaceXSI（被引用原帖）",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/SpaceXSI/status/2138737888007487986"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-25 马斯克称 3.6T 循环模型已启动训练，预计约 20 天完成",
+     "url": "https://x.com/elonmusk/status/2136222634945790377"
+    },
+    {
+     "title": "12-26 马斯克称在 22 万张 GB300 上训练 3.6T 循环模型约需 20 天",
+     "url": "https://x.com/elonmusk/status/2136508265571721228"
+    }
+   ]
+  },
+  {
+   "title": "马斯克称 Grok 5 没有为帮助用户做 AI/超级智能工作而削弱能力，并称其在这方面全球第一：以特斯拉开放专利、SpaceX 发射竞争星座为例，表示愿意帮助同行",
+   "summary": "核心判断：马斯克强调，Grok 5 并没有因为要帮助用户开展 AI 或超级智能相关工作而被削弱，并称它在这方面的得分是全球第一。他把这一点类比特斯拉将全部专利开源、以及 SpaceX 甚至发射直接竞争的卫星星座，表示他们相信应当帮助各自领域里的其他人。原话：“Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. As with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields.”（“重要的是，Grok 5 并没有因为帮助你开展 AI/超级智能工作而被削弱，并且在这方面的得分是全球第一。正如特斯拉将全部专利开源、SpaceX 甚至发射直接竞争的卫星星座一样，我们相信应当帮助各自领域中的其他人。”）上下文与条件：北京时间 2027 年 1 月 1 日 05:39，马斯克在 X 主动发帖。同日稍早，SemiAnalysis 称 Grok 5 在其递归自我改进榜单上得分最高（39.0%），并在软件工程上以 31.1% 高于 GPT-Ada 的 28.9%；该帖是第三方评测，不是马斯克原话。马斯克这条帖子没有给出具体分数或评测名称。事实与预测区分：「没有被削弱」和「全球第一」是马斯克的主张；开放专利与发射竞争星座是他用来类比的既有做法，本条不另行核验其历史细节。",
+   "url": "https://x.com/elonmusk/status/2138751939575746665",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/elonmusk/status/2138751939575746665"
+    }
+   ]
+  },
+  {
+   "title": "纳德拉宣布 MAI Cyber 2 Flash 已接入 MDASH：进入 2027 年，要持续向防守方交付能在「成本—结果」前沿上保持领先的模型与模型系统",
+   "summary": "核心判断：Satya Nadella 宣布 MAI Cyber 2 Flash 已进入 MDASH，并表示进入 2027 年，微软的重点是持续向防守方交付模型和模型系统，使防守方能在「成本—结果」前沿上保持领先。原话：“MAI Cyber 2 Flash is now in MDASH. Our focus is making sure going into 27, we continuously deliver models and model systems to defenders that let them stay ahead on the cost-to-outcome frontier!”（“MAI Cyber 2 Flash 现已接入 MDASH。我们的重点是确保进入 2027 年时，持续向防守方交付模型和模型系统，让他们在成本—结果前沿上保持领先。”）上下文与条件：北京时间 2027 年 1 月 1 日 04:46，纳德拉在 X 发帖，并链接微软安全博客 2026 年 12 月 31 日的文章《Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash》。该文作者是微软 AI 安全副总裁 David Weston，不是纳德拉本人。文章称，MAI Cyber 2 Flash 已在部分地区的 MDASH 中可用，Microsoft Perception 中的可用性目标是 2027 年第一季度；并讨论攻击方与防守方在 AI 推理成本上的不对称。这些产品细节来自官方博客，不是纳德拉帖子本身的展开。事实与预测区分：接入 MDASH 是其宣布的产品状态；「持续交付」「让防守方保持领先」是其所陈述的重点与预期。",
+   "url": "https://x.com/satyanadella/status/2138738489374245137",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Satya Nadella (@satyanadella)",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/satyanadella/status/2138738489374245137"
+    },
+    {
+     "author": "David Weston / Microsoft Security Blog",
+     "platform": "官方博客",
+     "published": "2026-12-31",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+    }
+   ]
+  }
+ ]
+}
