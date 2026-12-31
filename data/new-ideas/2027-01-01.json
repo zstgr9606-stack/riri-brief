@@ -1,0 +1,56 @@
+{
+ "bot": "New Ideas",
+ "date": "2027-01-01",
+ "status": "部分信源读取失败：mattridley.co.uk TLS 握手失败（已改查 The Spectator 与 Rational Optimist Society）；Reddit 读取失败（arctic-shift 返回 500，官方接口连接失败，PullPush 无有效数据）。其余思想者渠道及热议来源已检查。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Scott Alexander：多数人的意见比随机猜测更常正确，但不宜当成可靠裁判",
+   "summary": "Scott Alexander 请 AI 收集五十多年前的盖洛普民调。在预测类和事实类问题上，当时的多数后来被证明正确的比例是 68%；在如今已有至少三分之二共识的价值问题上，1950 年代的多数与后来共识一致的比例是 63%。多数越大，正确率总体越高；90%–100% 这一档略有下降，但样本不足以排除噪声。样本是五十多年前的美国民调，由作者借助 AI 收集和分类；价值题的“正确”是用后来的社会共识判定。评论质疑价值问题里的“对”指什么，并建议比较同一时期的多数意见与专家意见。",
+   "url": "https://www.astralcodexten.com/p/vox-populi-68-vox-dei",
+   "label": "已读原文；数字仅作者自报",
+   "sources": [
+    {
+     "author": "Scott Alexander",
+     "platform": "Astral Codex Ten",
+     "published": "2026-12-31",
+     "url": "https://www.astralcodexten.com/p/vox-populi-68-vox-dei"
+    }
+   ]
+  },
+  {
+   "title": "Paul Graham：人类至少还能做一件 AI 永远做不到的事，即如实写出自己作为人的经历",
+   "summary": "Paul Graham 写道，人类至少能做一件 AI 永远做不到的事：如实写出自己作为人的经历。他随后补充，因此 AI 写不了当下许多乃至大多数随笔，因为随笔必须真实，而许多随笔涉及作者作为人的经历；AI 可以写出逼真的记述，但那些永远是虚构。这是个人判断，含有“永远”这样的预测。有回复指出，很多人也并不如实书写自己的经历，稀缺的是诚实而不是这种能力。",
+   "url": "https://x.com/paulg/status/2138730097662202209",
+   "label": "作者观点",
+   "sources": [
+    {
+     "author": "Paul Graham",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/paulg/status/2138730097662202209"
+    }
+   ]
+  },
+  {
+   "title": "jenn：一个正确的看法如果不再被认真反对，就容易变成只会背诵的死教条",
+   "summary": "jenn 转述穆勒《论自由》：即使主流看法完全正确，若不再有认真的反对，它也可能被当作死教条，而不是活的真理。理由包括：许多人相信正确的事只是因为权威这样说；知道一件事为什么对，主要是知道替代说法为什么错；必须听到真正相信相反意见的人。穆勒建议教师模拟一个真心想说服你的对手。这是对穆勒论证的转述和作者延伸，不是实证研究。有评论指出，为言论自由辩护常常只保护自己同意的言论。原文发布于 2026-12-30。",
+   "url": "https://www.jenn.site/free-speech-dead-dogma/",
+   "label": "已读原文；作者观点",
+   "sources": [
+    {
+     "author": "jenn",
+     "platform": "jenn.site",
+     "published": "2026-12-30",
+     "url": "https://www.jenn.site/free-speech-dead-dogma/"
+    },
+    {
+     "author": "jenn",
+     "platform": "LessWrong",
+     "published": "2026-12-30",
+     "url": "https://www.lesswrong.com/posts/ojpD9Fu2cGvkywqdG/free-speech-dead-dogma"
+    }
+   ]
+  }
+ ]
+}
