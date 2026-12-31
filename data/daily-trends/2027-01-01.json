@@ -1,0 +1,56 @@
+{
+ "bot": "Daily Trends",
+ "date": "2027-01-01",
+ "status": "已检查 8 个来源；Reddit 读取失败（官方接口 403 或 TLS 失败，备用渠道亦失败）。收录 3 条。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "全国人大常委会据报于 12 月 31 日公布《人工智能法（草案）》，公开征求意见至 2027 年 1 月 29 日（转述，未读到人大官网征求意见通知）",
+   "summary": "草案共 6 章 81 条。第 55–57 条按重要程度、决策自主程度和危害程度认定「关键人工智能」，分为通用性和行业性；其提供者须设安全管理机构和负责人、建立人类监督和干预机制，上线或重大升级前做安全测试和影响评估并报告，停止服务须提前 30 日公告。第 47 条要求智能体提供者清晰告知授权范围和风险；第 52 条要求防控自主逃逸、管制物项扩散和高度自主网络攻击等极端风险。施行日期条文留空。征求意见起止日期来自 NPC Observer 与维基文库，人大官网征求意见页本次显示暂无数据。",
+   "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "NPC Observer",
+     "platform": "NPC Observer",
+     "published": "2026-12-31",
+     "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+    },
+    {
+     "author": "新华社",
+     "platform": "中国人大网",
+     "published": "2026-12-28",
+     "url": "http://www.npc.gov.cn/c2/c30834/202612/t20261228_459499.html"
+    }
+   ]
+  },
+  {
+   "title": "安全研究者称：关闭训练和本地分析后，ChatGPT 桌面版仍会上传本地代码差异（作者自报）",
+   "summary": "Mooth 的 Clark Holton 12 月 31 日发文称，在 macOS 上的 ChatGPT Desktop 26.1218.102019 中，关闭账户训练选项并在配置里关闭本地分析后，只发送「hi」，应用仍通过 codex_turn_diff_event 把最多 1 MiB 未提交改动和未被 .gitignore 忽略的本地文件明文发到分析接口，服务器返回 HTTP 200。作者称范围是未启用企业零数据保留的 Free、Plus、Pro 和非 ZDR Team，独立 codex 命令行和桌面端 API key 模式不受影响；客户端抓包不能证明服务器保存多久或是否用于训练。未找到 OpenAI 回应。",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Clark Holton",
+     "platform": "Mooth",
+     "published": "2026-12-31",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    }
+   ]
+  },
+  {
+   "title": "国家主席习近平发表二〇二七年新年贺词：称国内生产总值预计约 148 万亿元",
+   "summary": "新华社 12 月 31 日电，习近平当晚通过中央广播电视总台和互联网发表新年贺词。贺词称 2026 年「十五五」开局良好，国内生产总值预计约 148 万亿元；提到国产智算集群、大模型迭代，以及世界人工智能大会和发起成立世界人工智能合作组织；并提到广西横州、重庆彭水、西藏吉隆等地洪水泥石流和甘肃会宁地震，要求做好善后安置。148 万亿元为贺词中的预计数。",
+   "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090249.htm",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "新华社",
+     "platform": "中国政府网",
+     "published": "2026-12-31",
+     "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090249.htm"
+    }
+   ]
+  }
+ ]
+}
