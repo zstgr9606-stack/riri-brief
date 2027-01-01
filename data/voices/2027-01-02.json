@@ -1,0 +1,139 @@
+{
+ "bot": "Voices",
+ "date": "2027-01-02",
+ "status": "采集窗口 2027-01-01 07:00 至 2027-01-02 07:00（北京时间）。已核查追踪人物 X 公开账号（马斯克窗口内 42 条非转推发言与回复逐条筛查）、Sam Altman / Dario Amodei / Andrej Karpathy 个人站点或博客、Dwarkesh / Lex Fridman / No Priors / All-In / a16z / YC / Lenny's / Moonshots / BG2 / Joe Rogan 公开更新、OpenAI / Anthropic / Google DeepMind / NVIDIA 官方渠道及中文原创专访检索。本期收录 5 条一手原声：马斯克 4 条、Brian Chesky 1 条。a16z 窗口内发布的 Sam Altman 片段出自 2026 年 12 月 6 日的访谈，属于旧内容再传播，不收录。Lex Fridman 与 Joe Rogan 窗口内新节目的嘉宾不在追踪名单。黄仁勋、Sam Altman、Dario Amodei、Demis Hassabis、Andrej Karpathy、Satya Nadella、扎克伯格，以及 Peter Thiel、张一鸣、梁文锋，在窗口内无新增可核实重要一手发言。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "马斯克详解机器人实时控制架构：以卷积和高智能密度的小型 Transformer 压缩视频，多数智能集中在编码端",
+   "summary": "核心判断：马斯克认为，没有大型模型能以足够低的功耗和延迟实时控制机器人；真正困难的是对大量视频上下文做语义压缩，并约每 50 毫秒处理一次，生成足以应对人形（通用）机器人高自由度的输出。他描述的架构是先用卷积模块做初步语义视频压缩，再用一系列智能密度极高的小型 Transformer，绝大多数智能位于编码端，解码只用一个非常小的自回归 Transformer。原话：“The vast majority of the intelligence is on the encoder side, with a shockingly small autoregressive transformer for decode.”（“绝大多数智能位于编码端，解码使用的是一个小得惊人的自回归 Transformer。”）上下文与条件：北京时间 2027 年 1 月 2 日 00:16 至 03:46，马斯克在与杨立昆关于机器人和世界模型的讨论中作出回应。杨立昆询问 Optimus 演示采用何种 AI 架构，并称若 2030 年机器人以世界模型或 JEPA 为基础，就说明自己是对的。马斯克随后补充，Optimus 虽然约每 55 毫秒执行一次动作，但视觉处理延迟约为 110 毫秒，因为神经网络处理从 AI4 的 SoCA 流水线传递到 SoCB；这是在纠正另一位用户把视觉处理时间理解为 50 毫秒的说法。他还表示，“LLM”（大语言模型）这个缩写应该退休，因为如今所有大型模型都是多模态的。事实与预测区分：架构描述和约 50、55、110 毫秒的数值均为马斯克自述或估算，未公布网络细节或独立测量；「没有任何大型模型能实时控制机器人」以及「LLM 应退休」是他的判断，并非对未来所有大型模型的已验证结论。",
+   "url": "https://x.com/elonmusk/status/2139054172116840614",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2027-01-02",
+     "url": "https://x.com/elonmusk/status/2139054172116840614"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（同串较早回复）",
+     "platform": "X",
+     "published": "2027-01-02",
+     "url": "https://x.com/elonmusk/status/2139032942047318245"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（Optimus 延迟补充）",
+     "platform": "X",
+     "published": "2027-01-02",
+     "url": "https://x.com/elonmusk/status/2139085798461042874"
+    },
+    {
+     "author": "Yann LeCun (@ylecun)（被回复帖）",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/ylecun/status/2139020542518735317"
+    }
+   ]
+  },
+  {
+   "title": "马斯克澄清 3.6T 模型进度：负对数似然尚未优于 1.8T，预计最终会显著更好",
+   "summary": "核心判断：马斯克澄清，3.6T 模型目前的负对数似然（NLL）还没有优于 1.8T，但正明确朝这个方向发展，最终会显著更好。原话：“The NLL is not yet better than the 1.8T, but it’s absolutely trending there and will end up significantly better”（“负对数似然尚未优于 1.8T，但绝对正朝着这个方向发展，最终会显著更好。”）上下文与条件：北京时间 2027 年 1 月 1 日 14:35，马斯克回复 @XFreeze。该账号称马斯克刚刚透露，3.6 万亿参数模型在训练仅完成 35% 时已经优于 Grok 5 的基础模型。上期收录的马斯克原话是，3.6T 循环模型「在各方面都超过」1.8T。此次他只就 NLL 这一指标作出澄清，没有解释两次表述之间的差异，也没有明确撤回此前「在各方面都超过」的说法。事实与预测区分：当前 NLL 尚未优于 1.8T 是他披露的训练状态；「最终会显著更好」是预测。帖中未附具体损失数值或训练曲线。",
+   "url": "https://x.com/elonmusk/status/2138886923020054718",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/elonmusk/status/2138886923020054718"
+    },
+    {
+     "author": "X Freeze (@XFreeze)（被回复帖）",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/XFreeze/status/2138844363782570321"
+    }
+   ],
+   "new_since": "相比 1 月 1 日期收录的「3.6T 在各方面都超过 1.8T」，本次新增了 NLL 当前仍未优于 1.8T 的澄清。",
+   "prior": [
+    {
+     "title": "01-01 马斯克称 3.6T 循环模型在各方面都超过 1.8T，训练完成 35%",
+     "url": "https://x.com/elonmusk/status/2138747821062861268"
+    }
+   ]
+  },
+  {
+   "title": "马斯克披露 Grok 5 精度：以 BF16 训练、MXFP8 推理，下一次大规模训练计划主要改用 MXFP8",
+   "summary": "核心判断：马斯克表示，Grok 5 使用 BF16 训练，推理时运行 MXFP8；下一次大规模训练将主要使用 MXFP8，并希望推理主要转向 NVFP4。原话：“Next big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4.”（“下一次大规模训练将主要使用 MXFP8，并希望推理主要使用 NVFP4。”）上下文与条件：北京时间 2027 年 1 月 1 日 14:52，马斯克回复 @_jainyash 关于 Grok 5 是否以 FP8 或更低精度训练、是否存在死亡神经元的提问。他只回答了精度问题，没有谈死亡神经元。被提问用户引用的是马斯克当天 07:07 的帖子，其中称 Grok 5 直到 12 月 12 日才开始训练。马斯克此前曾提到，若在可行处量化至 NVFP4 将显著提速。事实与预测区分：BF16 训练和 MXFP8 推理是他对 Grok 5 的陈述；下一次训练和推理的精度安排是未来计划，其中 NVFP4 还用了「希望」作限定。他没有说明下一次大规模训练具体指哪个模型，也未给出开始时间。",
+   "url": "https://x.com/elonmusk/status/2138891172365865168",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/elonmusk/status/2138891172365865168"
+    },
+    {
+     "author": "Yash Jain (@_jainyash)（被回复帖）",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/_jainyash/status/2138791053079502997"
+    },
+    {
+     "author": "Elon Musk (@elonmusk)（Grok 5 开始训练时间）",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/elonmusk/status/2138774005779755413"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-26 马斯克称 3.6T 训练使用 BF16，若能在可行处量化至 NVFP4 将显著提速",
+     "url": "https://x.com/elonmusk/status/2136508265571721228"
+    }
+   ]
+  },
+  {
+   "title": "马斯克自评预测记录：本想取中间值，但因过于乐观，约三分之一提前、三分之二延迟",
+   "summary": "核心判断：马斯克称自己试图把预测定在第 50 百分位，即一半提前、一半延迟；但由于自己天性极度乐观，实际记录更接近三分之一提前、三分之二延迟。原话：“I am (obviously) pathologically optimistic by nature, so my track record is more like 1/3 early and 2/3 late.”（“我（显然）天性极度乐观，所以我的记录更像是三分之一提前、三分之二延迟。”）上下文与条件：北京时间 2027 年 1 月 2 日 02:42，有用户问，既然马斯克此前对 Grok 5 时间线的估计过于保守，外界常说的「马斯克时间」是否应该重新评估。马斯克回应称，传统媒体总是在他延迟时报道，却几乎从不报道他提前完成的情况。事实与预测区分：三分之一和三分之二是马斯克对自己过往记录的粗略自评，没有给出统计范围或具体样本；对传统媒体报道倾向的说法是他的个人看法。这条帖子不涉及新的产品时间预测。",
+   "url": "https://x.com/elonmusk/status/2139069662910439508",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Elon Musk (@elonmusk)",
+     "platform": "X",
+     "published": "2027-01-02",
+     "url": "https://x.com/elonmusk/status/2139069662910439508"
+    }
+   ]
+  },
+  {
+   "title": "Brian Chesky 称电脑仍是更强的创造工具：我们用电脑设计手机，而不是用手机设计电脑",
+   "summary": "核心判断：Brian Chesky 认为，智能手机是非凡的工具，但在创造方面比笔记本电脑和台式机更有限；他判断，人们是用电脑设计手机，而不是用手机设计电脑。原话：“The smartphone is an extraordinary tool, but it’s a more limited one for creation.”（“智能手机是一种非凡的工具，但作为创造工具，它更为有限。”）上下文与条件：北京时间 2027 年 1 月 1 日 08:30，Chesky 引用一条介绍 Palmer Luckey 批评 iPhone 的帖子，谈到乔布斯相信人类是工具制造者，并认为制造更好的工具是推动人类进步的最佳方式之一。他说自己不知道乔布斯会如何看待今天的世界，但怀疑乔布斯本意并非让人们把大量时间花在盯着手机上。有网友称已经可以用手机让智能体开发应用，Chesky 回复称手机在这类场景下仍然有限得多，无法提供同样的注意力跨度或深度工作能力。1 月 2 日 06:02，他在另一个引用其帖子的讨论下暗示，手机之后还会出现下一代设备，而且不会是一块更小的屏幕，但没有进一步说明。事实与预测区分：「用电脑设计手机、不用手机设计电脑」是他用来支撑观点的概括；他对乔布斯想法的描述属于推测。",
+   "url": "https://x.com/bchesky/status/2138794864636502323",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Brian Chesky (@bchesky)",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/bchesky/status/2138794864636502323"
+    },
+    {
+     "author": "Brian Chesky (@bchesky)（关于用手机指令智能体开发应用的回复）",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/bchesky/status/2138796798923903381"
+    },
+    {
+     "author": "Brian Chesky (@bchesky)（手机之后的设备）",
+     "platform": "X",
+     "published": "2027-01-02",
+     "url": "https://x.com/bchesky/status/2139120179338440924"
+    }
+   ]
+  }
+ ]
+}
