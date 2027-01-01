@@ -1,0 +1,100 @@
+{
+ "bot": "Immigration",
+ "date": "2027-01-02",
+ "status": "已核查美、日、加、澳、新、英、德、荷、葡、丹、新加坡及中国官方信源；近 7 天日本对华签证与美国 2027 年 2 月排期均无新政。部分信源受限：travel.state.gov、mofa.go.jp、homeaffairs.gov.au、irishimmigration.ie 返回 403，make-it-in-germany.com 触发人机验证（已改用德国联邦政府与法律原文核实），Reddit 三路接口（JSON 403 / RSS 404·429 / arctic-shift 500）不可用。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "葡萄牙：2027 年法定最低月薪上调至 970 欧元，D8 数字游民签与 D7 被动收入签收入基数同步提高",
+   "summary": "葡萄牙《共和国公报》于 2026-12-31 颁布第 236-B/2026 号法令，自 2027-01-01 起将全国法定最低月薪（RMMG）上调 5.4% 至 970 欧元（2026 年为 920 欧元）。按现行移民法挂钩倍数，D8 数字游民签证（4 倍 RMMG）最低月收入门槛同步升至 3,880 欧元，D7 被动收入签证（主申 1 倍 RMMG，配偶加 50%）单人/双人门槛升至 970/1,455 欧元/月。来源与数字均已核实（官方公报原文），具体材料与存款审查以受理使领馆及 AIMA 实操为准。",
+   "url": "https://files.diariodarepublica.pt/gratuitos/1s/2026/12/25203.pdf",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Diário da República (Decreto-Lei n.º 236-B/2026)",
+     "platform": "diariodarepublica.pt",
+     "published": "2026-12-31",
+     "url": "https://files.diariodarepublica.pt/gratuitos/1s/2026/12/25203.pdf"
+    }
+   ],
+   "new_since": "相比 2026 年 RMMG（920 欧元）上调 5.4% 至 970 欧元，2027-01-01 起生效。"
+  },
+  {
+   "title": "葡萄牙 2027 年国家预算法修订黄金签证（ARI）：新增 25 万欧元社会设施投资路径，基金投葡企比例定为 70%",
+   "summary": "葡萄牙《2027 年国家预算法》（第 71-D/2026 号法）于 2026-12-31 刊登并自 2027-01-01 生效，其第 354 条修订黄金签证（ARI）合格路径，按第 383 条适用于 2027-05-01 后递交的新申请：新增至少 25 万欧元用于建设或修复社会支持或移民融合设施路径；保留 25 万欧元科研与 25 万欧元艺术/文化遗产路径；50 万欧元非房地产基金须至少 5 年期且至少 70% 投向总部设于葡萄牙企业的资本或准资本。来源与数字均已核实（官方公报原文），配套合格机构清单与细则尚待后续公布。",
+   "url": "https://diariodarepublica.pt/dr/detalhe/lei/71-d-2026-1208661855",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Assembleia da República (Lei n.º 71-D/2026)",
+     "platform": "diariodarepublica.pt",
+     "published": "2026-12-31",
+     "url": "https://diariodarepublica.pt/dr/detalhe/lei/71-d-2026-1208661855"
+    },
+    {
+     "author": "Diário da República n.º 252/2026 Suplemento",
+     "platform": "files.diariodarepublica.pt",
+     "published": "2026-12-31",
+     "url": "https://files.diariodarepublica.pt/gratuitos/1s/2026/12/25202.pdf"
+    }
+   ]
+  },
+  {
+   "title": "中国国家移民管理局：2027-01-01 起普通护照等证件“全程网办”试点扩至 102 城，新增过期失效重办",
+   "summary": "国家移民管理局 2026 年第 10 号公告（2026-12-28 发布）明确，自 2027-01-01 起普通护照、往来港澳通行证、往来台湾通行证“全程网办”试点由 50 城新增 52 城至 102 个城市（地区）；在原有换发补发基础上，新增过期失效后重新申办，以及申办港澳通行证同步办理旅游签注（个人游签注限开放城市户籍）。适用条件为试点地 16 周岁以上户籍居民（登记备案国家工作人员和现役军人除外）且人在中国境内，境外申办普通护照仍须向中国驻外使领馆申请。来源与数字均已核实。",
+   "url": "https://www.nia.gov.cn/n897453/c1833288/content.html",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "中国国家移民管理局",
+     "platform": "nia.gov.cn",
+     "published": "2026-12-28",
+     "url": "https://www.nia.gov.cn/n897453/c1833288/content.html"
+    }
+   ],
+   "new_since": "试点城市由 50 个扩至 102 个，并首次将证件过期失效后重新申办纳入全程网办。"
+  },
+  {
+   "title": "德国：2027 年欧盟蓝卡最低年薪门槛法定上调至 53,100 欧元（紧缺职业 48,108.60 欧元）",
+   "summary": "德国联邦政府公布的 2027 年法定一般养老保险缴费基数上限（BBG）自 2027-01-01 起由 101,400 欧元/年上调至 106,200 欧元/年（月薪 8,850 欧元）。按德国《居留法》第 18g 条法定比例（50% / 45.3%），2027 年欧盟蓝卡普通岗位最低税前年薪升至 53,100 欧元（2026 年为 50,700 欧元），IT、工程、医疗等紧缺职业及毕业 3 年内高校毕业生门槛升至 48,108.60 欧元（紧缺类需联邦劳工局审批）。来源与数字均已核实（德国联邦政府公告及法律原文）。",
+   "url": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Die Bundesregierung",
+     "platform": "bundesregierung.de",
+     "published": "2027-01-01",
+     "url": "https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638"
+    },
+    {
+     "author": "Bundesministerium der Justiz (§ 18g AufenthG)",
+     "platform": "gesetze-im-internet.de",
+     "published": "",
+     "url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html"
+    }
+   ],
+   "new_since": "相比 2026 年欧盟蓝卡普通门槛（50,700 欧元）上调 2,400 欧元至 53,100 欧元，2027-01-01 起生效。"
+  },
+  {
+   "title": "丹麦 SIRI：2027 年薪酬上限工签门槛升至 57.1 万丹麦克朗，工签及随行家属申请费下调",
+   "summary": "丹麦国际招聘与融合局（SIRI）2027-01-01 生效的新标准显示：2027-01-01 至 2027-12-31 首次递交的薪酬上限方案（Pay Limit Scheme）最低年薪由 55.2 万上调至 57.1 万丹麦克朗（月薪 47,583 丹麦克朗），补充薪酬上限方案（Supplementary Pay Limit Scheme）为 46.2 万丹麦克朗/年（常规审理 2 个月，补件最长 5 个月，续签沿用首签门槛）。同期 SIRI 下调部分申请费：工作类由 6,810 降至 6,395 丹麦克朗，随行家属由 3,080 降至 2,805 丹麦克朗，留学类由 3,060 降至 2,710 丹麦克朗。来源与数字均已核实。",
+   "url": "https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/12/Nye-gebyrsatser-2027",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Danish Agency for International Recruitment and Integration (SIRI)",
+     "platform": "nyidanmark.dk",
+     "published": "2027-01-01",
+     "url": "https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/12/Nye-gebyrsatser-2027"
+    },
+    {
+     "author": "SIRI (Beløbsgrænsen 2027)",
+     "platform": "nyidanmark.dk",
+     "published": "2027-01-01",
+     "url": "https://www.nyidanmark.dk/da/Ord-og-begreber/SIRI/Bel%C3%B8bsgr%C3%A6nserne/Bel%C3%B8bsgr%C3%A6nsen"
+    }
+   ],
+   "new_since": "相比 2026 年标准，薪酬上限由 55.2 万升至 57.1 万丹麦克朗，工作类与随行家属申请费分别下调 415 与 275 丹麦克朗。"
+  }
+ ]
+}
