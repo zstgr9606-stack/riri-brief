@@ -1,0 +1,68 @@
+{
+ "bot": "Startup News",
+ "date": "2027-01-02",
+ "status": "已检查 X、Hacker News、Product Hunt、Indie Hackers、YouTube 和 Reddit；Reddit 未读到可用热度分数（官方 JSON 403、RSS 跳转登录页、arctic-shift 500、PullPush 403），Indie Hackers 首页 403（已改用 WebSearch 补充）。收录 3 条。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "37signals 公开 Fizzy 75,868 名客户账单信息泄露复盘：开发与生产共用密钥开源一年后被利用",
+   "summary": "37signals 官方复盘 2026-12-30 安全事件：因 Fizzy 在 2025-06-19 将同一把账单密钥同时用于开发与生产、11-26 写入默认代码、12-02 开源仓库并在次日未经复核忽略密钥扫描告警，攻击者借此读取 75,868 个客户账户的姓名、邮箱、套餐及部分发票/卡号后四位（不含密码与完整卡号），其中 43,668 个为已关闭账户、37,707 个从未付费。官方称密钥不限内网 IP、可跨全部产品读取且长期留存已关闭账户放大了影响，目前已轮换密钥并限制仅内网访问。注：详细访问日志仅保留约 1 个月，更早访问无法排查。",
+   "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "37signals",
+     "platform": "官方公告",
+     "published": "2027-01-01",
+     "url": "https://37signals.com/notice/2026-12-30/post-mortem"
+    },
+    {
+     "author": "DHH (@dhh)",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/dhh/status/2139015616312861131"
+    }
+   ]
+  },
+  {
+   "title": "Command Code 创始人自报 8 个月从 0 做到 1,260 万美元 ARR：推 1 美元入门与 5 美元批发会员套餐",
+   "summary": "Command Code 创始人 Ahmad Awais 在 X 自述，2026 年 5 月转型公测后，靠 12 人团队与 500 万美元融资在 8 个月内做到 1,260 万美元 ARR（年化经常性收入）、5.5 万+付费客户、200 万开发者使用，全年发布 514 个版本。官网定价页已核实三档方案：Go（1 美元/月+手续费，含最高 10 美元额度）、MOAT（5 美元/月 Costco 式会员，按批发折扣价无限用且无 5 小时/周限额）和 GOAT（10 美元/月含 100 美元额度，设 5 小时与周限额）。注：ARR、付费客户数及毛利留存未经第三方审计。",
+   "url": "https://x.com/MrAhmadAwais/status/2138999434168184975",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Ahmad Awais (@MrAhmadAwais)",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/MrAhmadAwais/status/2138999434168184975"
+    },
+    {
+     "author": "Command Code",
+     "platform": "官网定价页",
+     "published": "",
+     "url": "https://commandcode.ai/pricing"
+    }
+   ]
+  },
+  {
+   "title": "独立开发者复盘 Show HN 冷启动失效：5 天涌入约 1,000 个项目，演示视频仅 8 次播放、1 人注册",
+   "summary": "开发者 Tim Jansen 复盘向 Show HN（Hacker News 开发者新品展示区）提交新项目的经历：近 5 天约有 1,000 个投稿（当天前 10 小时 45 个），其项目仅获 1–2 小时短暂流量，耗时一下午制作的 YouTube 演示视频仅 8 次播放，转化 1 个注册和 8 名匿名用户。他抽样同期上首页的少数项目（如 picgrep 214 分、Foxmot 45 分、Photobomb 3D 36 分、Uncraq 24 分），称共同点是落地页一眼解决具体痛点或支持一键在线试玩。注：为单项目复盘与作者人工抽样，未含商业付费数据。",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Tim Jansen",
+     "platform": "个人博客",
+     "published": "2027-01-01",
+     "url": "https://timjansen.id/p/feed/post/21"
+    },
+    {
+     "author": "Hacker News",
+     "platform": "Hacker News",
+     "published": "2027-01-01",
+     "url": "https://news.ycombinator.com/item?id=51147905"
+    }
+   ]
+  }
+ ]
+}
