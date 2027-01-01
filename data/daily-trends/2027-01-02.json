@@ -1,0 +1,104 @@
+{
+ "bot": "Daily Trends",
+ "date": "2027-01-02",
+ "status": "已检查 8 个来源，7 个正常；部分信源读取失败：Reddit（官方 JSON 403、RSS 429、old.reddit 返回 HTML、arctic-shift 500、pullpush/rsshub 403、redlib 429）",
+ "corrections": [],
+ "items": [
+  {
+   "title": "🔄 更新 Anthropic 承认过去两年半误将 Claude 聊天标题及部分位置发给第三方 Sift，涵盖所有计划（转述，未读到 Anthropic 原公告）",
+   "summary": "据 The Verge 与 The Hacker News 2027 年 1 月 1 日报道，Anthropic 承认自 2024 年 6 月至 2026 年 12 月，Claude 网页版与桌面版所有计划（含企业版）及 2026 年部分时段的 Claude Code 桌面版、Claude Duet，均误将聊天、项目与产物标题及预填提示词链接发给第三方反欺诈商 Sift；移动端在 2025 年 9 月至 2026 年 7 月若获位置授权亦可能共享位置。公司称完整对话未外发、API 与 Claude Code 命令行等不受影响，正与 Sift 合作删除数据，CTO Rahul Patil 已致歉并宣布审计供应商。注：目前仅读到媒体转述，相关范围及未用于训练说法均属公司单方声明。",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "label": "转述",
+   "sources": [
+    {
+     "author": "Emma Roth",
+     "platform": "The Verge",
+     "published": "2027-01-01",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+     "author": "Ravie Lakshmanan",
+     "platform": "The Hacker News",
+     "published": "2027-01-01",
+     "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    }
+   ],
+   "new_since": "相比 2026-12-29 仅确认关闭 Claude Desktop 的 Umber Finch 反滥用测试模块，Anthropic 于 2027-01-01 进一步承认过去两年半（2024 年 6 月至 2026 年 12 月）误将全计划用户的聊天/项目/产物标题及部分移动端位置信息发给第三方反欺诈商 Sift，并宣布启动供应商审计。",
+   "prior": [
+    {
+     "title": "2026-12-29 Anthropic 工程师证实 Claude Desktop 曾测试反滥用检测模块（网称 Umber Finch）",
+     "url": "https://x.com/addyosmani/status/2137276318526148657"
+    }
+   ]
+  },
+  {
+   "title": "美国纽约州《负责任 AI 安全与教育法》（RAISE Act）1 月 1 日生效：前沿 AI 开发者须注册并在 72 小时内上报重大安全事件",
+   "summary": "纽约州州长凯西·霍楚尔 2027 年 1 月 1 日宣布，该州《负责任 AI 安全与教育法》（RAISE Act）正式生效。在纽约州运营的大型前沿 AI 开发者须向隶属纽约州金融服务局的 DIGIT 办公室完成注册，并遵守安全、透明度及在 72 小时内通过 RAISE 门户上报重大安全事件的要求，公众也可通过该门户举报疑似事件。据 ZDNET 报道，违规罚款首次最高 100 万美元、屡犯最高 300 万美元（州长官网新闻稿未列明罚款金额，系转述自 ZDNET）。",
+   "url": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "Office of Governor Kathy Hochul",
+     "platform": "New York State",
+     "published": "2027-01-01",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect"
+    },
+    {
+     "author": "Radhika Rajkumar",
+     "platform": "ZDNET",
+     "published": "2026-12-31",
+     "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/"
+    }
+   ]
+  },
+  {
+   "title": "安全机构披露黑客正基于公开漏洞迭代 iOS 27 攻击工具包「d0wnp0ur」，未升级 iOS 27.3.1 设备存在风险",
+   "summary": "安全机构 iVerify 与 Report URI 于 2026 年 12 月 31 日联合发布报告称，在研究人员 12 月 27 日公开 Safari 漏洞利用代码约 14 小时后，攻击者便将其部署到真实网站并持续迭代至少 449 次，形成名为 d0wnp0ur 的攻击工具包，利用 CVE-2026-132519 与 CVE-2026-113897 针对 iOS 27.0 至 27.2.1 设备，用户仅访问网页即可触发。报告指出该工具包目前仍不稳定（测试中 21 次仅成功 3 次读取无害系统文件，尚未在野外成功窃取 Cookie），苹果已在两周前的 iOS 27.3 修复漏洞，研究团队呼吁尽快升级至 iOS 27.3.1 或更高版本。注：iVerify 原文仅称基于 11 月数据约三分之一、数亿台 iPhone 运行受影响版本，中文热搜所称「3.5 亿台」为媒体估算口径。",
+   "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "iVerify Threat Intelligence Team & Report URI",
+     "platform": "iVerify Blog",
+     "published": "2026-12-31",
+     "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+    }
+   ]
+  },
+  {
+   "title": "2027 年 1 月 1 日新版国家医保目录实施：129 万元 CAR-T 抗癌药瑞基奥仑赛首次纳入基本医保，降至 28.86 万元",
+   "summary": "据《长沙晚报》2026 年 12 月 31 日引述湖南省医疗保障局报道，2026 年版国家医保目录于 2027 年 1 月 1 日正式实施，原定价 129 万元/支的 CAR-T 药品瑞基奥仑赛注射液首次纳入基本医保，支付标准降至 28.86 万元，适用于经二线及以上治疗复发或难治的三类淋巴瘤患者。按湖南全省职工与居民医保分别报销 75% 和 65% 测算，患者自付分别为 7.22 万元和 10.1 万元（各地报销比例可能不同），且相关费用不纳入医院自费率、集采替代监测及按病种付费考核。",
+   "url": "http://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzqia4742540.shtml",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "长沙晚报（引述湖南省医疗保障局）",
+     "platform": "新浪财经",
+     "published": "2026-12-31",
+     "url": "http://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzqia4742540.shtml"
+    }
+   ]
+  },
+  {
+   "title": "🔄 更新 白宫发布总统备忘录：特朗普指示司法部长评估援引 1954 年《共产党管制法》追究涉古巴政权人员与组织责任",
+   "summary": "白宫 2026 年 12 月 31 日发布总统备忘录，特朗普指示美国司法部长在咨询国家安全事务助理及有关部门负责人后，评估是否可依据 1954 年《共产党管制法》（50 U.S.C. 841 等）追究与古巴政权有关的人员及组织的法律责任，并在符合宪法保障与现行法律前提下优先执法。",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+   "label": "官方自报",
+   "sources": [
+    {
+     "author": "The White House",
+     "platform": "白宫官网",
+     "published": "2026-12-31",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/"
+    }
+   ],
+   "new_since": "相比 2026-12-29 报道美军空袭古巴哈瓦那海军造船厂及古巴宣布断交，白宫于 12 月 31 日进一步发布总统备忘录，首次将美古冲突延伸至美国国内司法追责层面，指示司法部长评估援引 1954 年《共产党管制法》追究涉古巴政权人员与组织责任。",
+   "prior": [
+    {
+     "title": "2026-12-29 美军空袭古巴哈瓦那海军造船厂，古巴宣布与美断交",
+     "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
+    }
+   ]
+  }
+ ]
+}
