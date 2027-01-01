@@ -1,0 +1,54 @@
+{
+ "bot": "Life Hacks",
+ "date": "2027-01-02",
+ "status": "已检查 Reddit 8 个生活版块、HN 与 X；Reddit 官方直连 JSON 403、RSS 超时、arctic-shift 500，已通过备用方式完整读取，本期收录 2 条。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "点「分享」按钮复制链接未必更保护隐私：YouTube 移动端的分享链接默认会暴露频道信息，手动去尾巴时删错「?」还会让链接失效",
+   "summary": "r/YouShouldKnow 原帖建议用网站「分享」按钮代替直接复制地址栏以避免暴露用户名，但热评指出许多平台的分享按钮反而会注入追踪和账号信息。YouTube 官方帮助页证实，在支持视频分享与私信功能的地区（双方年满 18 岁且已登录频道），默认允许打开分享链接的用户直接向分享者发消息，需在隐私设置中关闭「channel visibility for shared links」。此外，手动清理 URL 参数时不可一刀切删除「?」及之后内容：例如 youtube.com/watch?v=视频ID&... 需从「&」处截断，否则链接会失效。",
+   "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yytbju/ysk_when_copying_the_url_to_share_a_link_to/",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "u/SAINTnumberFIVE",
+     "platform": "Reddit r/YouShouldKnow",
+     "published": "2027-01-01",
+     "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yytbju/ysk_when_copying_the_url_to_share_a_link_to/"
+    },
+    {
+     "author": "YouTube Help",
+     "platform": "Google 官方帮助",
+     "published": "",
+     "url": "https://support.google.com/youtube/answer/16650958?hl=en"
+    },
+    {
+     "author": "Emily Long",
+     "platform": "Lifehacker",
+     "published": "2026-12-29",
+     "url": "https://lifehacker.com/tech/youtube-may-doxx-you-when-you-share-links"
+    }
+   ]
+  },
+  {
+   "title": "手搓不锈钢勺子/水龙头真能去大蒜味吗？热评质疑只是口口相传，目前并无已发表科学研究证实它比肥皂水更有效",
+   "summary": "r/YouShouldKnow 帖子重提「冷水下搓不锈钢勺或水龙头 20–30 秒可去大蒜味」，但评论区有用户反驳称该说法缺乏可靠证据，没必要购买所谓不锈钢除味皂。公开资料显示目前尚无已发表的科学研究证实不锈钢皂的除味效果；《科学美国人》前博客专栏化学作者曾用不锈钢勺与木勺各搓抹蒜手掌 30 秒做非正式对比，两者同样残留明显蒜味、未见明显差异。不过目前也缺乏严格双盲对照实验，结论仍属「缺乏科学实证」而非绝对证伪。",
+   "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yz636t/ysk_rubbing_your_hands_on_a_stainless_steel_spoon/",
+   "label": "网友经验",
+   "sources": [
+    {
+     "author": "u/AfterMidnight_00",
+     "platform": "Reddit r/YouShouldKnow",
+     "published": "2027-01-01",
+     "url": "https://www.reddit.com/r/YouShouldKnow/comments/1yz636t/ysk_rubbing_your_hands_on_a_stainless_steel_spoon/"
+    },
+    {
+     "author": "See Arr Oh",
+     "platform": "Scientific American Blog",
+     "published": "2013-10-26",
+     "url": "https://www.scientificamerican.com/blog/food-matters/can-steel-stop-garlic-8217-s-stink/"
+    }
+   ]
+  }
+ ]
+}
