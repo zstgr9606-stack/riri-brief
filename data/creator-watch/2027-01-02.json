@@ -1,0 +1,84 @@
+{
+ "bot": "Creator Watch",
+ "date": "2027-01-02",
+ "status": "已检查 X（5 位）、YouTube（4 个频道）、B站（李厂长、木子、黄白，RSSHub）、小红书（黄白、李厂长、木子）、GitHub（黄白、Zara、Marc Lou）、Zara Substack、Marc Lou 周报、HN、Bluesky、Product Hunt @marclou。读取失败的信源：Reddit（arctic-shift，u/marclouv 与备用 u/marclouvion）帖子和评论接口均返回 HTTP 500，内容为 Technical difficulties，没有读到帖子或评论，不能视为无更新。其余信源读取成功。未单独成条的内容：李厂长、木子、黄白在 X 自上次位置后无新帖。Zara 在 X 只有四条短回复，分别是「So cool!」「Cool!!」「So cute!」和「谢谢！❤️」，不是新作品。李厂长、木子、Zara、Marc Lou 的 YouTube 无新视频。李厂长、木子、黄白的 B站无新作品。李厂长小红书最新仍为 12-24 的 Claude Opus 5.6，木子小红书最新仍为 12-29 的「现在老师备课已经进化到这种程度了？！」，黄白小红书最新仍为 12-31 的大闹天宫。Zara Substack 无新文章。Zara GitHub 的 follow-builders 在窗口内只有 github-actions 机器人提交，仓库列表未见新仓库。Marc Lou 周报最新仍是 12-30 的蚂蚁即时战略游戏一文。HN 无新内容。Bluesky 最新仍是 12-31 的 12 月收入同文。Product Hunt 主页在安全验证后打开，且处于已登录状态，最新发布仍为 2026 年 12 月的 MailCheap，可见论坛动态最新仍是约 18 天前的 MailCheap，无新发布。Marc Lou 另发了新年计划（工作上思考如何在 AGI 时代做出有用的东西，以及关系和健康），并在回复里写到被 AI 替代关乎身份而非财务、以及「I am who I decide to be」的身份变化；还有法语动态、健身截图和多条短回复，这些未再单列。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "黄白（GitHub）：继续更新公开仓库「向量森林项目工作台」，加入选题会记录、甘特图排期和技能库上传核对",
+   "summary": "1-1 12:54 至 1-2 03:55（北京时间），公开仓库 huangbai-AI/vector-forest-workbench（面向内容团队的项目协作、视频审片与封面工作台）有 31 次提交。功能类提交包括：统一三页项目状态，支持在甘特图按半天安排阶段完成节点；甘特图连续跨月浏览，并同步合作排期、联动飞书标题，增加已发布状态；运维监控改用分栏的规则设置与新建任务，分开保存选品和采集配置；落实走查中的 16 处工作台体验优化；选题会支持多人投屏接力记录、飞书妙记音视频时间轴对齐，以及结论一键写回；个人收藏夹同步取消点赞门槛，并暂隐 YouTube 同步选项；选题简报按待办提案自动展开或收起，支持多关联参考并排封面直接点播对照；选题列表增加已选条件标签条、勾选批量操作和老视频快捷隐藏；技能库落地安全上传二次核对、只读检查 GitHub；任务设置重构后合并选品入口，并统一收藏夹 0 赞与时间范围筛选。其余多为合并、布局和测试修复。",
+   "url": "https://github.com/huangbai-AI/vector-forest-workbench",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2027-01-02",
+     "url": "https://github.com/huangbai-AI/vector-forest-workbench"
+    }
+   ]
+  },
+  {
+   "title": "黄白（GitHub）：更新写稿技能，新增初稿节奏检查与调节点流程",
+   "summary": "1-2 02:48（北京时间）公开仓库 huangbai-AI/huangbai-script 提交「新增初稿节奏检查与调节点流程，对齐向量森林选题中台入口」，改动 SKILL.md 及 references 下的 examples、ideas-and-outline、style-guide、topic-selection，并新增 references/script-patterns.md，合计新增 142 行、删除 91 行。提交说明写明这次补上初稿节奏检查和调节点流程，并对齐向量森林选题中台入口。新增内容要求每次写完完整初稿后通读一遍，找出连续干讲的段落；需要调节节奏时，再看调节点与前后呼应。选题默认先用本机「向量森林」选题中台，未限定范围时同时查看选题库与参考视频库。",
+   "url": "https://github.com/huangbai-AI/huangbai-script/commit/e26ca32742",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "黄白",
+     "platform": "GitHub",
+     "published": "2027-01-02",
+     "url": "https://github.com/huangbai-AI/huangbai-script/commit/e26ca32742"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：发布视频「My 2026 wrapped」，并回复称被 AI 取代的两个应用是 ShipFast 和 CodeFast",
+   "summary": "1-1 18:53（北京时间）Marc Lou 在 X 发布带视频的帖子「My 2026 wrapped」。帖文列出：18 个创业项目带来 130 万美元收入、5 个新项目、AI 杀掉了他的 2 个应用、他投资了什么、第一本书、在 7 个城市的见面会、从巴厘岛搬到塞浦路斯、健身进展、与妻子结婚 10 年，以及 2027 年的计划。有人在这条帖子下问被 AI 杀掉的是哪两个应用，他回复「shipfast/codefast」。视频未观看、未转录，不能确认片中是否还有帖文之外的内容。",
+   "url": "https://x.com/marclou/status/2138951618116640982",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/marclou/status/2138951618116640982"
+    }
+   ],
+   "prior": [
+    {
+     "title": "12-31 YouTube 视频「I made $1,305,830 in 2026 (solo)」",
+     "url": "https://www.youtube.com/watch?v=hRAxPjo0TR0"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（X）：认为 2027 年会是直播展示新模型能力的一年",
+   "summary": "1-1 22:59（北京时间）Marc Lou 在 X 引用 @_MaxBlade 的帖子。他写道，很高兴看到 Max 起来，因为对方做得很好；他在 2025 年看过 Max 公开做实体产品，现在对方的直播越来越好，并因此拿到 Grok 5 等新模型的早期访问。他认为 Max 找到了兴趣、观众想看的内容和自身之间的匹配，并提到 Max 已婚，会让妻子在直播里测试他的 AI 游戏。他判断 2027 年会是直播展示新模型能力的一年，有人会因此赚到钱。被引用的帖子说，Max 上一场模型发布直播有超过 2000 人同时在线，YouTube 回顾视频超过 30 万次观看。",
+   "url": "https://x.com/marclou/status/2139013602413584881",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/marclou/status/2139013602413584881"
+    }
+   ]
+  },
+  {
+   "title": "Marc Lou（GitHub）：更新 mailcheap，解封后经 API 确认的新注册不再让发送进入审核",
+   "summary": "1-1 18:08（北京时间）Marc Lou 向公开仓库 marclou/mailcheap 提交「Sync from mailcheap-cloud e23bc8b: New signups an account confirms through the API after an unblock no longer put its sends in review」。提交改动 7 个文件，包括送达说明页、联系人状态处理、解封后的清理规则和测试，合计新增 108 行、删除 16 行。帮助页补充：解封后 30 天内，把 100 个或更多联系人恢复为活跃，会让发送先进入审核；此后新注册并完成确认的人不计入这个数量。代码把解封前已在名单上的人、以及解封期间被移出名单的人，与之后才注册并确认的新用户区分开。",
+   "url": "https://github.com/marclou/mailcheap/commit/a8980ca962a7dea537afec9e3628a8c02ac26f20",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "Marc Lou",
+     "platform": "GitHub",
+     "published": "2027-01-01",
+     "url": "https://github.com/marclou/mailcheap/commit/a8980ca962a7dea537afec9e3628a8c02ac26f20"
+    }
+   ]
+  }
+ ]
+}
