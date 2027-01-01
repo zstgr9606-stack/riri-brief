@@ -1,0 +1,28 @@
+{
+ "bot": "New Ideas",
+ "date": "2027-01-02",
+ "status": "已检查 16 位思想者和各热议来源。部分信源读取失败：dobelli.com 验证页拦截，mattridley.co.uk 连接失败，Reddit 各备用渠道均失败。",
+ "corrections": [],
+ "items": [
+  {
+   "title": "Morgan Housel：他曾以为更多的钱能治好不安，后来发现钱像体能一样有用，但解决不了大多数生活问题",
+   "summary": "2027-01-01，Morgan Housel 在 Money Unplugged 第 100 期说，人容易把不安或焦虑归因于钱不够，并以为再多一点钱就能补上；他认为这只在很有限的程度上成立。他类比体能：身体更好，生活会更好，但职业、婚姻和朋友关系不会因此自动变好。钱能带来更多独立性，但解决不了更长一串生活问题。他也谈到“够了”的标准会不断上移，并转述用感恩来同时容纳“想要更多”和“感激现在”。这些是他的个人经验与判断，不是调查结果。",
+   "url": "https://www.buzzsprout.com/2441054/episodes/20347470-what-i-got-wrong-about-money-morgan-housel",
+   "label": "已读全文；作者观点",
+   "sources": [
+    {
+     "author": "Morgan Housel",
+     "platform": "Money Unplugged with Chris Hill",
+     "published": "2027-01-01",
+     "url": "https://www.buzzsprout.com/2441054/episodes/20347470-what-i-got-wrong-about-money-morgan-housel"
+    },
+    {
+     "author": "Morgan Housel",
+     "platform": "YouTube",
+     "published": "2027-01-01",
+     "url": "https://www.youtube.com/watch?v=xfO72U2g738"
+    }
+   ]
+  }
+ ]
+}
