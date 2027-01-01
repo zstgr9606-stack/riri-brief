@@ -1,0 +1,91 @@
+{
+ "bot": "Invest",
+ "date": "2027-01-02",
+ "status": "已检查 5 位创作者公开源及雪球、小红书主页（Patreon 与文学城直连 403，已走备用渠道），收录 5 条；窗口内脑总雪球无新内容，硅谷居士小红书新笔记为 2026 指数收益纯数据表未另收，伯克希尔与 H&H 无新申报",
+ "corrections": [],
+ "items": [
+  {
+   "title": "段永平：基于公司价值股票太贵可以卖，但「控制回撤」似乎是基于市场而不是价值",
+   "summary": "2027-01-02 03:44（北京时间）在雪球转发网友《2026投资总结：先做加法，再做减法》并评论：「基于公司的价值，股票太贵了当然可以卖。但控制回撤的说法似乎是基于市场而不是价值。」注：已直读雪球原帖；被转发网友长文正文未全篇展开。",
+   "url": "https://xueqiu.com/1247347556/423124170",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "段永平",
+     "platform": "雪球",
+     "published": "2027-01-02",
+     "url": "https://xueqiu.com/1247347556/423124170"
+    }
+   ]
+  },
+  {
+   "title": "老雷：猜想美国政府、军方与美联储将长期联手维持「高通胀+紧缩政策+强美元」格局",
+   "summary": "2027-01-02 00:22（北京时间）老雷在 X 发帖并附笔记截图，称「我在之前的筆記中有過一個猜想：為了維護美元霸權、為了實現美國地緣政治方面的戰略收縮，美國政府（及軍方）和美聯儲將會聯手維護『高通膨+緊縮政策+強美元』的格局很長時間」，并称若该假设成立，则关税战、地缘动作与提高铜关税等举措逻辑自洽。属作者个人宏观猜想，并非官方政策表态。",
+   "url": "https://x.com/TheMarketMemo/status/2139034663846920304",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2027-01-02",
+     "url": "https://x.com/TheMarketMemo/status/2139034663846920304"
+    }
+   ]
+  },
+  {
+   "title": "老雷：称其 TQQQ 公开组合 2026 年自报回报 11.82% 的关键在于「风险对冲」",
+   "summary": "2027-01-01 10:46（北京时间）老雷在 X 晒出两个公开组合 2026 年自报回报：Hi5 组合 5.06%、TQQQ（纳斯达克 100 指数三倍做多 ETF，交易所交易基金）组合 11.82%。随后网友称 TQQQ 本身 2026 年跌 4.1%，组合正收益靠另一半资产与再平衡，老雷于 15:32 回复：「準確地說，是風險對沖。」收益率及网友所提 TQQQ 全年跌幅均未独立核实。",
+   "url": "https://x.com/TheMarketMemo/status/2138901047376834560",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/TheMarketMemo/status/2138901047376834560"
+    },
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2027-01-01",
+     "url": "https://x.com/TheMarketMemo/status/2138829131219640455"
+    }
+   ]
+  },
+  {
+   "title": "老雷：不要轻视自己不喜欢的人或观点，虽非川普支持者但不会低估他及其团队",
+   "summary": "2027-01-02 01:04（北京时间）老雷在 X 回复网友质疑川普是否具备长远战略眼光时表示：「Don't look down on people or views you dislike. Trump becoming US president shows he must have extraordinary qualities. His staff and the political elites in the US government are certainly no ordinary people either. I'm not a Trump fan, but I wouldn't underestimate him either.」核心观点为避免因个人好恶低估政策制定者及其团队。",
+   "url": "https://x.com/TheMarketMemo/status/2139045188790030717",
+   "label": "作者自报",
+   "sources": [
+    {
+     "author": "老雷 LEI",
+     "platform": "X",
+     "published": "2027-01-02",
+     "url": "https://x.com/TheMarketMemo/status/2139045188790030717"
+    }
+   ]
+  },
+  {
+   "title": "🔄 更新 硅谷居士：DDR5 内存现货价较上季末续跌至 -17.46%，合同价暂持平",
+   "summary": "2027-01-01 08:53（北京时间）硅谷居士在 Substack 更新存储芯片价格追踪，引述行情站 dramexchange.com 数据称：主流 DDR5（第五代双倍数据速率动态随机存取内存）16G 现货价 12 月 31 日报 47.73，较上周跌 2.93%、较上季末（9 月 29 日 57.83）跌 17.46%，称「显而易见，内存的现货价格在下降」；DDR5 8GB 合同价 11 月 29 日维持 165（月环比 0%，较上季末 +24%）。本轮未直查 dramexchange.com 原站，且文章后半在 RSS 中截断。",
+   "url": "https://svscholar.substack.com/p/1231",
+   "label": "已读原文",
+   "sources": [
+    {
+     "author": "硅谷居士",
+     "platform": "Substack",
+     "published": "2027-01-01",
+     "url": "https://svscholar.substack.com/p/1231"
+    }
+   ],
+   "new_since": "相比上期（12 月 24 日数据 49.17，较上季末跌 14.99%），12 月 31 日 DDR5 现货价续跌至 47.73，较上季末跌幅扩大至 17.46%",
+   "prior": [
+    {
+     "title": "12-26 存储芯片价格趋势追踪",
+     "url": "https://svscholar.substack.com/p/1224"
+    }
+   ]
+  }
+ ]
+}
